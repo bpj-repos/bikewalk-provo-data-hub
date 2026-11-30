@@ -423,6 +423,21 @@
       "dataset": "provo-crash-road-segments",
       "version": "1.5.0",
       "sha256": "375a582dc72dbeef3fc866d02e0a4e650b998d9617ae20c3e03cb426bb30ad61"
+    },
+    {
+      "dataset": "provo-crash-street-membership",
+      "version": "1.2.4",
+      "sha256": "b7318aab932db15b18be4207aaf01d6b4c3d5bb3f28774b52304c6a060f8601a"
+    },
+    {
+      "dataset": "provo-crash-occurrence-time",
+      "version": "1.2.4",
+      "sha256": "60be401fcc11d5e65a75f42b13b6b601216da492b3959a63144b57d6304819c1"
+    },
+    {
+      "dataset": "provo-crash-road-segments",
+      "version": "1.6.0",
+      "sha256": "a540489bb77f11f731514b660a757785fb9326d3225ea25f3f45dedc4d8f3698"
     }
   ],
   "withdrawn": [

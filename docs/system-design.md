@@ -200,6 +200,8 @@ The experimental source captures and review evidence are retained privately unde
 
 These proposals follow the verified implementation above. Default to existing tools, static files and zero incremental service cost. Each item needs its own scoped change and evidence before adoption.
 
+The December 4 [citizen data hub research](research/citizen-data-hub-opportunities.md) records owner-selected exploration of traffic volumes, parking, transit access, housing affordability and regional transportation investment. It preserves dated source/schema observations, possible shared measures, consumer applications and unresolved coverage/accounting questions. These remain proposals: documentation adds no acquisition job, transformation, dependency, dataset contract, hosted service, release or consumer adoption. Future implementations follow the existing ownership and publication boundaries and need their own source receipts, reviewed definitions and verification.
+
 | Priority | Proposed improvement | Yield and concrete acceptance check |
 |---|---|---|
 | 1 | Retain a current off-machine crash backup in an owner-approved private location, with checksummed inventory, producer commit and access instructions. Extend the existing recovery runbook and rehearse with a second authorized admin/agent on another laptop. | Addresses the largest recovery dependency. Restore current intake, reviewed links and historical map inputs into a new path, reproduce approved pins offline, repeat a receipt and roll back. Verify permissions and backup retrieval as part of the drill. |

@@ -232,7 +232,7 @@ def evaluate(rule, crashes, end, context):
         status = combine([combine([primary,combo],'any'),check('typical_day')])
         if primary == 'unknown': missing.extend(['hourly_vehicles','lane_counts_or_reduction'])
     elif key in ('signal.2','signal.4'):
-        if key == 'signal.2': status = check('signal_2_curve_hours',4,'ge')
+        if key == 'signal.2': status = combine([check('signal_2_curve_hours',4,'ge'),check('typical_day')])
         else: status = combine([combine([check('signal_4_four_hour_curve_hours',4,'ge'),check('signal_4_peak_curve_hours',1,'ge')],'any'),check('pedestrian_remedies_considered'),check('signal_spacing_review')])
     elif key == 'signal.3':
         lanes = c.get('minor_lanes'); legs = c.get('leg_count')

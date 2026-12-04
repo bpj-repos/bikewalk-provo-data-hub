@@ -77,3 +77,9 @@ The parking assessment commands are retained for historical reproduction only.
 
 - `bwp-update-crashes` is the installed spelling of `python -m scripts.update_crashes`; run it from the maintained Hub checkout. Both use the same producer, summary and road gates and exit status.
 - `python -m scripts.coordinate_crash_update prepare private/updates/YYYY-MM-DD-description --request REQUEST.json` prepares a resumable receipt review and the complete Streets Watch adoption. Repeat with the same run directory to resume. `status`, `register`, `publish`, `apply` and `verify-live` report distinct completion stages. See [the coordinator workflow](../docs/operations/crash-updates-and-recovery.md#resumable-crash-coordinator).
+
+## Traffic warrant assessments
+
+- `python -m scripts.traffic_warrants prepare|validate|explain|register --help`: private all-mode preparation, exact-pin validation and immutable registration.
+- `python -m scripts.reviews.warrant_studies capture|replay --help`: retained external source acquisition and independent historical count checks.
+- `python -m scripts.publish_warrant_update VERSION SHA256 --consumer PATH`: explicitly publish the registered release, verify stage/live catalog and complete ZIP, then automatically stage/apply the consumer pin. See [operations](../docs/operations/traffic-warrants.md).

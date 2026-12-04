@@ -453,6 +453,11 @@
       "dataset": "provo-crash-road-segments",
       "version": "1.7.0",
       "sha256": "05a877831656f738da57b605540749e6f0ca081ef518bcfe1994f253b096f2dd"
+    },
+    {
+      "dataset": "provo-traffic-warrant-assessments",
+      "version": "1.0.0",
+      "sha256": "4eccad6bd848f6978a924757b7944975f69897b84542e92e3a7c141379c00005"
     }
   ],
   "withdrawn": [

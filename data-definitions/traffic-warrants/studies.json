@@ -1,0 +1,2718 @@
+{
+  "schemaVersion": 1,
+  "auditScope": {
+    "reportedStudies": 58,
+    "reportedPositive": 21,
+    "reportedNegative": 37,
+    "selection": "All 2023 studies plus 2024 studies with no warrants met; not a representative sample.",
+    "matrixRowsExtracted": 58,
+    "caution": "Matrix includes repeat/revised or additional analyses; rows are not assumed to be 58 independent sites.",
+    "matrixPositiveRows": 20,
+    "matrixInterpretation": "58 transcribed matrix rows; 20 contain a parsed Met finding, versus 21 positive studies in the audit narrative. Preserve this unresolved distinction; do not force a 21/37 match."
+  },
+  "studies": [
+    {
+      "id": "provo-1847",
+      "site": "890 SOUTH / 1100 WEST",
+      "studyDate": "2024-12-04",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/1847",
+      "sourceSha256": "fbafd6ead88dffdc0ca170931a29dd2a214b64f1eb41be1f8fc045d9d7e9b3e7",
+      "findings": {
+        "all_way.A": "not_met",
+        "all_way.B": "not_met",
+        "all_way.C": "not_met",
+        "all_way.D": "not_met",
+        "all_way.E": "not_met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [],
+      "action": "Retain existing stop",
+      "locator": "Warrant findings and crash-history slides",
+      "crashWindow": {
+        "start": "2021-01-01",
+        "endExclusive": "2024-01-01"
+      },
+      "legCount": 3,
+      "totalCrashes": 0,
+      "correctableCrashes": 0,
+      "reportedOneYearCorrectable": null,
+      "locationGroup": "890 SOUTH / 1100 WEST",
+      "partition": "development"
+    },
+    {
+      "id": "provo-1845",
+      "site": "560 SOUTH / 2470 WEST",
+      "studyDate": "2024-12-12",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/1845",
+      "sourceSha256": "24d6f52e41963aee2e27584c38888faebd0c29c31e85e330c119e4a50da17249",
+      "findings": {
+        "all_way.A": "not_met",
+        "all_way.B": "not_met",
+        "all_way.C": "not_met",
+        "all_way.D": "not_met",
+        "all_way.E": "not_met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [],
+      "action": "Retain existing control",
+      "locator": "Warrant findings and crash-history slides",
+      "crashWindow": {
+        "start": "2021-01-01",
+        "endExclusive": "2024-01-01"
+      },
+      "legCount": 4,
+      "totalCrashes": 0,
+      "correctableCrashes": 0,
+      "reportedOneYearCorrectable": null,
+      "locationGroup": "560 SOUTH / 2470 WEST",
+      "partition": "development"
+    },
+    {
+      "id": "provo-1846",
+      "site": "560 SOUTH / 2470 WEST",
+      "studyDate": "2024-12-12",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/1846",
+      "sourceSha256": "efbd99221a0521da1fab7fd8dcdfc1d229ccf3cbfb60c04fdc8eb90bdc615685",
+      "findings": {
+        "all_way.A": "not_met",
+        "all_way.B": "not_met",
+        "all_way.C": "not_met",
+        "all_way.D": "not_met",
+        "all_way.E": "not_met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [],
+      "action": "Weekend volume analysis; same crash sample",
+      "locator": "Warrant findings and crash-history slides",
+      "crashWindow": {
+        "start": "2021-01-01",
+        "endExclusive": "2024-01-01"
+      },
+      "legCount": 4,
+      "totalCrashes": 0,
+      "correctableCrashes": 0,
+      "reportedOneYearCorrectable": null,
+      "locationGroup": "560 SOUTH / 2470 WEST",
+      "partition": "development"
+    },
+    {
+      "id": "provo-4517",
+      "site": "2950 NORTH / CANYON ROAD",
+      "studyDate": "2025-03-10",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/4517",
+      "sourceSha256": "b0d07e3165b31f509716372c1a2b8e3568c6fbe5743aa126f045ffbb3393bce4",
+      "findings": {
+        "all_way.A": "not_met",
+        "all_way.B": "not_met",
+        "all_way.C": "not_met",
+        "all_way.D": "not_met",
+        "all_way.E": "not_met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [],
+      "action": "Retain stops; trim bushes",
+      "locator": "Warrant findings and crash-history slides",
+      "crashWindow": {
+        "start": "2022-01-01",
+        "endExclusive": "2025-01-01"
+      },
+      "legCount": 4,
+      "totalCrashes": 2,
+      "correctableCrashes": null,
+      "reportedOneYearCorrectable": null,
+      "locationGroup": "2950 NORTH / CANYON ROAD",
+      "partition": "development"
+    },
+    {
+      "id": "provo-6534",
+      "site": "FIR CIRCLE / CHERRY LANE",
+      "studyDate": "2025-09-30",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/6534",
+      "sourceSha256": "34c6a5181703ed4bcce6160b1cc3ca92fd91878a03eaa422c3bfb23f8db7dd5e",
+      "findings": {
+        "all_way.A": "not_met",
+        "all_way.B": "not_met",
+        "all_way.C": "not_met",
+        "all_way.D": "not_met",
+        "all_way.E": "not_met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [],
+      "action": "Uncontrolled intersection sufficient",
+      "locator": "Warrant findings and crash-history slides",
+      "crashWindow": {
+        "start": "2022-01-01",
+        "endExclusive": "2025-01-01"
+      },
+      "legCount": 3,
+      "totalCrashes": 0,
+      "correctableCrashes": 0,
+      "reportedOneYearCorrectable": null,
+      "locationGroup": "FIR CIRCLE / CHERRY LANE",
+      "partition": "holdout"
+    },
+    {
+      "id": "provo-6804",
+      "site": "1460 NORTH / 1500 WEST",
+      "studyDate": "2025-10-08",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/6804",
+      "sourceSha256": "94dd655b96db8910b039c3399d22924255749b7dd27663cf8c707ff56a954cde",
+      "findings": {
+        "all_way.A": "met",
+        "all_way.B": "not_met",
+        "all_way.C": "not_met",
+        "all_way.D": "not_met",
+        "all_way.E": "not_met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [],
+      "action": "Warnings and flashers; restudy",
+      "locator": "Warrant findings and crash-history slides",
+      "crashWindow": {
+        "start": "2022-01-01",
+        "endExclusive": "2025-01-01"
+      },
+      "legCount": 4,
+      "totalCrashes": 7,
+      "correctableCrashes": 6,
+      "reportedOneYearCorrectable": null,
+      "locationGroup": "1460 NORTH / 1500 WEST",
+      "partition": "holdout"
+    },
+    {
+      "id": "provo-10913",
+      "site": "1460 NORTH / 1500 WEST",
+      "studyDate": "2026-12-02",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10913",
+      "sourceSha256": "312cc75c1a77cf60e5587b41999cafc417d82723fe55d398f14a1b793a915389",
+      "findings": {
+        "all_way.A": "met",
+        "all_way.B": "not_met",
+        "all_way.C": "not_applicable",
+        "all_way.D": "not_met",
+        "all_way.E": "met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [],
+      "action": "Add east/west stops and east crosswalk",
+      "locator": "Warrant findings and crash-history slides",
+      "crashWindow": {
+        "start": "2023-01-01",
+        "endExclusive": "2026-01-01"
+      },
+      "legCount": 4,
+      "totalCrashes": 9,
+      "correctableCrashes": 9,
+      "reportedOneYearCorrectable": 5,
+      "locationGroup": "1460 NORTH / 1500 WEST",
+      "partition": "holdout"
+    },
+    {
+      "id": "provo-4566",
+      "site": "100 SOUTH / 1000 WEST",
+      "studyDate": "2025-03-13",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/4566",
+      "sourceSha256": "70ddd8be7955920fe40b2f483f0ad0ab6cdc9cc10f6e3c334c827e0b89442e8d",
+      "findings": {
+        "minor_stop.view": "met",
+        "minor_stop.crash": "not_met",
+        "minor_stop.class": "not_met",
+        "minor_stop.conversion": "not_applicable"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [
+        "Positive visibility finding is not a positive crash criterion."
+      ],
+      "action": "Replace yield with stop; parking restrictions",
+      "locator": "Slides 4, 9, 11",
+      "legCount": 4,
+      "totalCrashes": 2,
+      "correctableCrashes": null,
+      "crashWindow": {
+        "start": "2022-01-01",
+        "endExclusive": "2025-01-01"
+      },
+      "locationGroup": "100 SOUTH / 1000 WEST",
+      "partition": "development"
+    },
+    {
+      "id": "provo-4505",
+      "site": "WINDSOR DRIVE / IMPERIAL DRIVE",
+      "studyDate": "2025-03-05",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/4505",
+      "sourceSha256": "f762701195646e2eb38dcf13ca8a19ebefa68abd952f03e5f9bbecebf7388325",
+      "findings": {
+        "yield.conditions": "not_met",
+        "yield.special": "met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [
+        "Three-year total does not supply preceding-year distribution.",
+        "City volume threshold 800/day differs from served federal text 1800/day."
+      ],
+      "action": "Install yield using special-problem option",
+      "locator": "Slides 10\u201312",
+      "totalCrashes": 2,
+      "locationGroup": "WINDSOR DRIVE / IMPERIAL DRIVE",
+      "partition": "development"
+    },
+    {
+      "id": "provo-4506",
+      "site": "WINDSOR DRIVE / MILE HIGH DRIVE",
+      "studyDate": "2025-03-05",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/4506",
+      "sourceSha256": "85973c19dc0b760c0e0ae5ac10d46f9a3f285e682a898763e4f0b4c589a375b7",
+      "findings": {
+        "yield.conditions": "not_met",
+        "yield.special": "met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [
+        "Three-year total does not supply preceding-year distribution.",
+        "City volume threshold 800/day differs from served federal text 1800/day."
+      ],
+      "action": "Install yield using special-problem option",
+      "locator": "Slides 10\u201312",
+      "totalCrashes": 2,
+      "locationGroup": "WINDSOR DRIVE / MILE HIGH DRIVE",
+      "partition": "development"
+    },
+    {
+      "id": "provo-7356",
+      "site": "TIMPVIEW DRIVE / 3650 NORTH",
+      "studyDate": "2026-01-21",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/7356",
+      "sourceSha256": "c096edbbbb82a8999a5101445dd4f4cecadbc231fad2814e2d253a310280a9aa",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "met",
+        "signal.6": "not_applicable",
+        "signal.7": "not_met",
+        "signal.8": "not_met",
+        "signal.9": "not_applicable"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [
+        "Underlying hourly worksheets unavailable; findings cannot be independently reproduced from crash data."
+      ],
+      "action": null,
+      "locator": "Signal warrant findings",
+      "locationGroup": "TIMPVIEW DRIVE / 3650 NORTH",
+      "partition": "development"
+    },
+    {
+      "id": "provo-10119",
+      "site": "700 EAST / 800 NORTH",
+      "studyDate": "2026-03-18",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10119",
+      "sourceSha256": "3f10c0ac9f457fc043155bed672b33cca4cffb7062d03148c607f10ba168a757",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "not_met",
+        "signal.6": "not_applicable",
+        "signal.7": "not_met",
+        "signal.8": "met",
+        "signal.9": "not_applicable"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [
+        "Underlying hourly worksheets unavailable; findings cannot be independently reproduced from crash data."
+      ],
+      "action": null,
+      "locator": "Signal warrant findings",
+      "locationGroup": "700 EAST / 800 NORTH",
+      "partition": "development"
+    },
+    {
+      "id": "provo-10582",
+      "site": "200 EAST / 800 NORTH",
+      "studyDate": "2026-09-28",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10582",
+      "sourceSha256": "06636fdf49c0f1b54758e6979cd2428119d0e5ad6e679036834e0f78fea78eb3",
+      "findings": {
+        "signal.1": "not_reported",
+        "signal.2": "not_reported",
+        "signal.3": "not_reported",
+        "signal.4": "met",
+        "signal.5": "not_reported",
+        "signal.6": "not_reported",
+        "signal.7": "not_reported",
+        "signal.8": "not_reported",
+        "signal.9": "not_reported"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [
+        "Underlying hourly worksheets unavailable; findings cannot be independently reproduced from crash data."
+      ],
+      "action": null,
+      "locator": "Signal warrant findings",
+      "locationGroup": "200 EAST / 800 NORTH",
+      "partition": "development"
+    },
+    {
+      "id": "provo-8471",
+      "site": "TIMPVIEW DRIVE / 3650 NORTH",
+      "studyDate": "2026-04-01",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/8471",
+      "sourceSha256": null,
+      "findings": {
+        "signal.5": "disputed"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [
+        "Minutes describe unmet warrants, conflicting with January W5 finding. No replacement calculation recovered."
+      ],
+      "action": "Do not install at this time",
+      "locator": "Amended minutes page 1",
+      "locationGroup": "TIMPVIEW DRIVE / 3650 NORTH",
+      "partition": "development"
+    },
+    {
+      "id": "provo-9101",
+      "site": "LAKESHORE DRIVE / 1280 NORTH",
+      "studyDate": "2026-05-06",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/9101",
+      "sourceSha256": "46250b2c6599176f5f8110f403f66b28650d0f5f7575ad0dbb06746eab8b0b07",
+      "findings": {
+        "crosswalk.score": "met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [
+        "Raw weighting, study extent and completed field review not independently verified."
+      ],
+      "action": null,
+      "locator": "Crosswalk scoring slides",
+      "score": 35,
+      "measurements": {
+        "weighted_peak_pedestrians": 40,
+        "usable_gaps": 113,
+        "transit_points": 0,
+        "land_use_points": 2,
+        "crossing_distance_feet": 585,
+        "nonmotorized_crashes": 1
+      },
+      "sightIssue": false,
+      "locationGroup": "LAKESHORE DRIVE / 1280 NORTH",
+      "partition": "development"
+    },
+    {
+      "id": "provo-9102",
+      "site": "LAKESHORE DRIVE / BULLDOG LANE",
+      "studyDate": "2026-05-06",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/9102",
+      "sourceSha256": "a6df87727889a9fea1f30f134e29adc9d8b2c8f425da615058661e02ba4f1993",
+      "findings": {
+        "crosswalk.score": "met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [
+        "Raw weighting, study extent and completed field review not independently verified."
+      ],
+      "action": null,
+      "locator": "Crosswalk scoring slides",
+      "score": 38,
+      "measurements": {
+        "weighted_peak_pedestrians": 47,
+        "usable_gaps": 70,
+        "transit_points": 0,
+        "land_use_points": 2,
+        "crossing_distance_feet": 415,
+        "nonmotorized_crashes": 2
+      },
+      "sightIssue": true,
+      "locationGroup": "LAKESHORE DRIVE / BULLDOG LANE",
+      "partition": "development"
+    },
+    {
+      "id": "provo-10580",
+      "site": "300 NORTH / FREEDOM BOULEVARD",
+      "studyDate": "2026-05-06",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10580",
+      "sourceSha256": "e934100ad9c1da9a6a0ec2d5749850a2b606b411497899b2af77f93044fa1e75",
+      "findings": {
+        "crosswalk.score": "not_met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [
+        "Raw weighting, study extent and completed field review not independently verified.",
+        "Summary says one pedestrian crash; scoring table says zero."
+      ],
+      "action": null,
+      "locator": "Crosswalk scoring slides",
+      "score": 13,
+      "measurements": {
+        "weighted_peak_pedestrians": 7,
+        "usable_gaps": 1,
+        "transit_points": 2,
+        "land_use_points": 2,
+        "crossing_distance_feet": 460,
+        "nonmotorized_crashes": 0
+      },
+      "sightIssue": false,
+      "locationGroup": "300 NORTH / FREEDOM BOULEVARD",
+      "partition": "development"
+    },
+    {
+      "id": "provo-10578",
+      "site": "200 NORTH / 400 EAST",
+      "studyDate": "2026-06-09",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10578",
+      "sourceSha256": "c745f6efed6b8ea55e1cbcb01c66192e604a5a34e1f791db60dbde02f2690405",
+      "findings": {
+        "crosswalk.score": "met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [
+        "Raw weighting, study extent and completed field review not independently verified."
+      ],
+      "action": null,
+      "locator": "Crosswalk scoring slides",
+      "score": 34,
+      "measurements": {
+        "weighted_peak_pedestrians": 27,
+        "usable_gaps": 165,
+        "transit_points": 0,
+        "land_use_points": 0,
+        "crossing_distance_feet": 915,
+        "nonmotorized_crashes": 0
+      },
+      "sightIssue": true,
+      "locationGroup": "200 NORTH / 400 EAST",
+      "partition": "development"
+    },
+    {
+      "id": "provo-10579",
+      "site": "200 NORTH / 900 WEST",
+      "studyDate": "2026-06-09",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10579",
+      "sourceSha256": "cd01a404b9cae329eeccdfc86862bde710d5370e0bcefa2784e5be3b45b52465",
+      "findings": {
+        "crosswalk.score": "met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [
+        "Raw weighting, study extent and completed field review not independently verified."
+      ],
+      "action": null,
+      "locator": "Crosswalk scoring slides",
+      "score": 31,
+      "measurements": {
+        "weighted_peak_pedestrians": 35,
+        "usable_gaps": 96,
+        "transit_points": 0,
+        "land_use_points": 0,
+        "crossing_distance_feet": 500,
+        "nonmotorized_crashes": 0
+      },
+      "sightIssue": false,
+      "locationGroup": "200 NORTH / 900 WEST",
+      "partition": "development"
+    },
+    {
+      "id": "provo-10072",
+      "site": "180 EAST / 3700 NORTH",
+      "studyDate": "2026-06-16",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10072",
+      "sourceSha256": "1c665298aa0962ba2f0f460622e85c2b4942f5b53f2defaafc36d6f305719c91",
+      "findings": {
+        "crosswalk.score": "met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [
+        "Raw weighting, study extent and completed field review not independently verified."
+      ],
+      "action": null,
+      "locator": "Crosswalk scoring slides",
+      "score": 35,
+      "measurements": {
+        "weighted_peak_pedestrians": 64,
+        "usable_gaps": 99,
+        "transit_points": 0,
+        "land_use_points": 0,
+        "crossing_distance_feet": 872,
+        "nonmotorized_crashes": 0
+      },
+      "sightIssue": false,
+      "locationGroup": "180 EAST / 3700 NORTH",
+      "partition": "development"
+    },
+    {
+      "id": "provo-10577",
+      "site": "100 WEST / 400 NORTH",
+      "studyDate": "2026-07-08",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10577",
+      "sourceSha256": "1868c6bd91c86592a6176ef0c2ab84c0ca63010ea3b6c8e4b18d05ef516cbc4d",
+      "findings": {
+        "crosswalk.score": "met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [
+        "Raw weighting, study extent and completed field review not independently verified."
+      ],
+      "action": null,
+      "locator": "Crosswalk scoring slides",
+      "score": 36,
+      "measurements": {
+        "weighted_peak_pedestrians": 32,
+        "usable_gaps": 132,
+        "transit_points": 0,
+        "land_use_points": 2,
+        "crossing_distance_feet": 925,
+        "nonmotorized_crashes": 0
+      },
+      "sightIssue": false,
+      "locationGroup": "100 WEST / 400 NORTH",
+      "partition": "holdout"
+    },
+    {
+      "id": "provo-10650",
+      "site": "2320 NORTH SCHOOL CROSSING",
+      "studyDate": "2025-06-30",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10650",
+      "sourceSha256": "af52a03b33e895cc96ca046622f0abcd5cecb5291efc0fec0d3c7f624a210b83",
+      "findings": {
+        "school.speed": "not_met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [],
+      "action": "Consider crossing guard",
+      "locator": "Slides 10\u201312",
+      "score": 5,
+      "measurements": {
+        "gap_minutes": 0.44,
+        "school_window_children": 12,
+        "speed_85": 32,
+        "demand_per_gap": 0.04,
+        "urban": true
+      },
+      "locationGroup": "2320 NORTH SCHOOL CROSSING",
+      "partition": "development"
+    },
+    {
+      "id": "provo-10416",
+      "site": "SUNSET VIEW / SHORELINE",
+      "studyDate": "2026-06-10",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10416",
+      "sourceSha256": "2b78ecf7f0125437a4000cecec254a70848e671bc3b3024f8e510551e7d20498",
+      "findings": {
+        "school.speed": "not_reported"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "limitations": [
+        "Full point analysis absent; stated blanket exclusions not established by recovered state manual."
+      ],
+      "action": "Remove reduced-speed zone, retain school crossing",
+      "locator": "Slide 15",
+      "locationGroup": "SUNSET VIEW / SHORELINE",
+      "partition": "development"
+    },
+    {
+      "id": "udot-west-point-2024",
+      "site": "SR-193 / 4500 WEST, WEST POINT",
+      "studyDate": "2024-09-03",
+      "studyNumber": "25-TS2398-01-SIG 0193",
+      "agency": "UDOT",
+      "source": "https://www.utah.gov/pmn/files/1202457.pdf",
+      "sourceSha256": "d93ffaff0f19ebc71fc4024142bc498f5b346b51c9e858ed7bc87007977e0939",
+      "locator": "PDF pages 16\u201320",
+      "findings": {
+        "signal.7": "not_met"
+      },
+      "profile": "utah-2011-study",
+      "evidenceLevel": "study-aggregate-inputs",
+      "legCount": 3,
+      "totalCrashes": 1,
+      "correctableCrashes": 0,
+      "crashWindow": {
+        "start": "2019-01-01",
+        "endExclusive": "2024-08-29"
+      },
+      "studyRadiusMeters": 76.2,
+      "limitations": [
+        "2024 explicitly incomplete.",
+        "Conflicting speed wording on duplicate page 2.",
+        "No case-level crash list supplied."
+      ],
+      "action": "Signal not recommended",
+      "locationGroup": "SR-193 / 4500 WEST, WEST POINT",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-5b178badcade",
+      "site": "SR - 209 & 1075 West, West Jordan",
+      "studyDate": "2023-03-06",
+      "studyNumber": "23-TS2100-02-SIG 0209",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 16, matrix row 1",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "not_met",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR - 209 & 1075 WEST, WEST JORDAN",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-2d2f997ee991",
+      "site": "SR - 209 & 1075 West, West Jordan",
+      "studyDate": "2024-10-18",
+      "studyNumber": "23-TS2100R-02-SIG 0209",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 16, matrix row 2",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "not_met",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR - 209 & 1075 WEST, WEST JORDAN",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-5a7da98a711e",
+      "site": "SR 68/Hardman Way, Lehi & Advanced Warning System Study for SR 68/Harvest Hills Boulevard, Saratoga Springs",
+      "studyDate": "2023-08-08",
+      "studyNumber": "24-TS2175-03- SIG,LT,AWS 0068",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 16, matrix row 3",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {
+        "signal.9": "AWS - Not Met"
+      },
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation.",
+        "Some findings are conditional; see findingQualifications before interpreting Met."
+      ],
+      "action": null,
+      "locationGroup": "SR 68/HARDMAN WAY, LEHI & ADVANCED WARNING SYSTEM STUDY FOR SR 68/HARVEST HILLS BOULEVARD, SARATOGA SPRINGS",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-71b8230fe117",
+      "site": "SR 68/Jordan Narrows Road/ Bluffdale",
+      "studyDate": "2023-08-28",
+      "studyNumber": "24-TS2185-02-SIG 0068",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 16, matrix row 4",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "not_evaluated",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 68/JORDAN NARROWS ROAD/ BLUFFDALE",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-812476066b0e",
+      "site": "SR 73/Mount Saratoga Boulevard, Saratoga Springs",
+      "studyDate": "2023-08-31",
+      "studyNumber": "24-TS2187-03-SIG,L 0073",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 16, matrix row 5",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "not_evaluated",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 73/MOUNT SARATOGA BOULEVARD, SARATOGA SPRINGS",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-28c552348126",
+      "site": "SR 147/1430 East, Spanish Fork",
+      "studyDate": "2023-09-21",
+      "studyNumber": "24-TS2199-03-SIG 0147",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 17, matrix row 1",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "not_evaluated",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "not_met",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 147/1430 EAST, SPANISH FORK",
+      "partition": "holdout"
+    },
+    {
+      "id": "udot-audit-3c52d26e931c",
+      "site": "SR 198/1900 South, Payson",
+      "studyDate": "2023-09-26",
+      "studyNumber": "24-TS2205-03-SIG,L 0198",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 17, matrix row 2",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 198/1900 SOUTH, PAYSON",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-639ed69c8f1a",
+      "site": "US 40/Commons Boulevard, Heber City",
+      "studyDate": "2024-12-13",
+      "studyNumber": "25-TS2469-03-SIG 0040",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 17, matrix row 3",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "US 40/COMMONS BOULEVARD, HEBER CITY",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-6a9b03882146",
+      "site": "SR 147/300 East, Spanish Fork",
+      "studyDate": "2024-12-05",
+      "studyNumber": "25-TS2460-03-SIG,L 0147",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 17, matrix row 4",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 147/300 EAST, SPANISH FORK",
+      "partition": "holdout"
+    },
+    {
+      "id": "udot-audit-d897bc0046bb",
+      "site": "US 40/3500 East, Ballard",
+      "studyDate": "2024-10-11",
+      "studyNumber": "25-TS2432-03-SIG,L 0040",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 17, matrix row 5",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {
+        "signal.3": "with right-turn volumes, not met without"
+      },
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation.",
+        "Some findings are conditional; see findingQualifications before interpreting Met."
+      ],
+      "action": null,
+      "locationGroup": "US 40/3500 EAST, BALLARD",
+      "partition": "holdout"
+    },
+    {
+      "id": "udot-audit-5e33d5985b6f",
+      "site": "SR 132/400 East, Nephi",
+      "studyDate": "2024-10-10",
+      "studyNumber": "25-TS2429-03- SIG,LT,PED 0132",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 18, matrix row 1",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 132/400 EAST, NEPHI",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-be8521af8fe6",
+      "site": "SR 113/950 East, Midway",
+      "studyDate": "2024-11-25",
+      "studyNumber": "25-TS2422R-03-SIG,L 0113",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 18, matrix row 2",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 113/950 EAST, MIDWAY",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-1586375f820a",
+      "site": "SR 198 (State Street)1550 South/Saddlebrook Drive",
+      "studyDate": "2024-01-10",
+      "studyNumber": "24-TS2254-03-SIG 0198 (MP 3.407)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 18, matrix row 3",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 198 (STATE STREET)1550 SOUTH/SADDLEBROOK DRIVE",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-83d751acab28",
+      "site": "SR 171/1400 West, West Valley City",
+      "studyDate": "2024-09-10",
+      "studyNumber": "25-TS2399-02-SIG,PE 0171",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 18, matrix row 4",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 171/1400 WEST, WEST VALLEY CITY",
+      "partition": "holdout"
+    },
+    {
+      "id": "udot-audit-a572e57d77b6",
+      "site": "SR 193/4500 West, West Point",
+      "studyDate": "2024-09-03",
+      "studyNumber": "25-TS2398-01-SIG 0193",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 18, matrix row 5",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "not_evaluated",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 193/4500 WEST, WEST POINT",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-087cd9a00d24",
+      "site": "SR 143 (Main Street)/Center Street",
+      "studyDate": "2024-01-23",
+      "studyNumber": "24-TS2260-04-SIG 0143 (MP 2.39-2.61",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 19, matrix row 1",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 143 (MAIN STREET)/CENTER STREET",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-cd41b5998631",
+      "site": "SR 143 (Main Street)/200 South",
+      "studyDate": "2024-01-23",
+      "studyNumber": "24-TS2260-04-SIG 0143 (MP 2.39-2.61",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 19, matrix row 2",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 143 (MAIN STREET)/200 SOUTH",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-96c9e264f122",
+      "site": "SR 143 (Main Street)/Center Street",
+      "studyDate": "2024-03-05",
+      "studyNumber": "24-TS2260R-04-SIG 0143 (MP 2.39-2.616 Revision",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 19, matrix row 3",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 143 (MAIN STREET)/CENTER STREET",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-339788b1231f",
+      "site": "SR 143 (Main Street)/200 South",
+      "studyDate": "2024-03-05",
+      "studyNumber": "24-TS2260R-04-SIG 0143 (MP 2.39-2.616 Revision",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 19, matrix row 4",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 143 (MAIN STREET)/200 SOUTH",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-5dc71b1cb2eb",
+      "site": "SR 167/Old Highway Road/Trapper's Loop Road",
+      "studyDate": "2024-01-25",
+      "studyNumber": "24-TS2261-01-SIG 0167 (MP 1.607)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 19, matrix row 5",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 167/OLD HIGHWAY ROAD/TRAPPER'S LOOP ROAD",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-d5ba2aa38a60",
+      "site": "SR 167 (Trappers Loop Road)/SR 226 (Snowbasin Road)",
+      "studyDate": "2024-01-24",
+      "studyNumber": "24-TS2262-01-SIG 0167 (MP 7.056)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 20, matrix row 1",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "not_evaluated",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 167 (TRAPPERS LOOP ROAD)/SR 226 (SNOWBASIN ROAD)",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-a43c615ce3c9",
+      "site": "SR 73/Canyon Wash Drive",
+      "studyDate": "2025-02-14",
+      "studyNumber": "24-TS2272-03-SIG,L 0073 (MP 31.38)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 20, matrix row 2",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 73/CANYON WASH DRIVE",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-e21bd6931543",
+      "site": "SR 115 (Main Street)/400 North",
+      "studyDate": "2024-04-11",
+      "studyNumber": "24-TS2312-03-SIG 0115 (MP 0.28)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 20, matrix row 3",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 115 (MAIN STREET)/400 NORTH",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-e796f39cb34e",
+      "site": "SR 68/US 6",
+      "studyDate": "2024-05-31",
+      "studyNumber": "24-TS2345-03-SIG,L 0068 (MP 0.00) (1)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 20, matrix row 4",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 68/US 6",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-4468e5f5f78d",
+      "site": "SR 198 (300 South)/300 East",
+      "studyDate": "2024-07-03",
+      "studyNumber": "25-TS2367-03-SIG,L 0198 (MP 12.646)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 20, matrix row 5",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 198 (300 SOUTH)/300 EAST",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-a82d3135ae1f",
+      "site": "US 191/Mill Creek Dr-Aggie Blvd, Moab",
+      "studyDate": "2023-04-18",
+      "studyNumber": "23-TS2113-04-SIG 0191",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 21, matrix row 1",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "US 191/MILL CREEK DR-AGGIE BLVD, MOAB",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-3b096d3d6dd6",
+      "site": "US 191/Mill Creek Dr-Aggie Blvd, Moab",
+      "studyDate": "2023-08-25",
+      "studyNumber": "23-TS2113R-04-SIG 0191",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 21, matrix row 2",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "US 191/MILL CREEK DR-AGGIE BLVD, MOAB",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-5a96a1bda239",
+      "site": "SR 68-Redwood Road/Harbor Parkway, Saratoga Springs",
+      "studyDate": "2023-10-19",
+      "studyNumber": "24-TS2217-03-SIG,L 0068",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 21, matrix row 3",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 68-REDWOOD ROAD/HARBOR PARKWAY, SARATOGA SPRINGS",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-d3b4e1c1cee6",
+      "site": "SR 9/Kolob Terrace Road, Virgin",
+      "studyDate": "2023-05-26",
+      "studyNumber": "23-TS2135-04-SIG 0009",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 21, matrix row 4",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 9/KOLOB TERRACE ROAD, VIRGIN",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-10f96603bd13",
+      "site": "SR 198-300 South/300 East, Spanish Fork",
+      "studyDate": "2023-06-01",
+      "studyNumber": "23-TS2137-03-SIG 0198",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 21, matrix row 5",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 198-300 SOUTH/300 EAST, SPANISH FORK",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-8df372d5fb77",
+      "site": "US 40/2500 East, Ballard",
+      "studyDate": "2023-06-08",
+      "studyNumber": "23-TS2138-03-SIG,L 0040",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 22, matrix row 1",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "US 40/2500 EAST, BALLARD",
+      "partition": "holdout"
+    },
+    {
+      "id": "udot-audit-a2196ae2e9b3",
+      "site": "US 40/23500 East, Ballard",
+      "studyDate": "2023-06-09",
+      "studyNumber": "23-TS2139-03-SIG,L 0040",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 22, matrix row 2",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "US 40/23500 EAST, BALLARD",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-f95e71972210",
+      "site": "US 91-Main Street/500 South, Logan",
+      "studyDate": "2023-06-19",
+      "studyNumber": "24-TS2152-01-SIG 0091",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 22, matrix row 3",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "US 91-MAIN STREET/500 SOUTH, LOGAN",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-2de79e150822",
+      "site": "US 40/800 South, Roosevelt",
+      "studyDate": "2023-07-31",
+      "studyNumber": "24-TS2162-03-SIG 0040",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 22, matrix row 4",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "US 40/800 SOUTH, ROOSEVELT",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-9e834ffa471a",
+      "site": "SR - 37 (4000 South) & 4300 West, West Haven",
+      "studyDate": "2024-09-19",
+      "studyNumber": "25-TS2414-01-SIG 0037",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 22, matrix row 5",
+      "findings": {
+        "signal.1": "met",
+        "signal.2": "met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR - 37 (4000 SOUTH) & 4300 WEST, WEST HAVEN",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-c80127b0ff07",
+      "site": "U.S. 91 (200 West) & 600 South/9800 North, Richmond",
+      "studyDate": "2024-02-26",
+      "studyNumber": "24-TS2278-01-SIG 0091 (MP 39.13)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 23, matrix row 1",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {
+        "signal.3": ", with Peak Hour Volumes Only"
+      },
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation.",
+        "Some findings are conditional; see findingQualifications before interpreting Met."
+      ],
+      "action": null,
+      "locationGroup": "U.S. 91 (200 WEST) & 600 SOUTH/9800 NORTH, RICHMOND",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-830effa0ee2d",
+      "site": "SR - 209 & 6400 West, West Jordan",
+      "studyDate": "2024-05-31",
+      "studyNumber": "24-TS2348-02-SIG 0209 (MP 4.186)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 23, matrix row 2",
+      "findings": {
+        "signal.1": "met",
+        "signal.2": "met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "not_met",
+        "signal.6": "omitted",
+        "signal.7": "met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR - 209 & 6400 WEST, WEST JORDAN",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-c45ecbd212b3",
+      "site": "SR - 111 (8400 West) & Cordero Drive, Magna",
+      "studyDate": "2024-05-06",
+      "studyNumber": "24-TS2326-02-SIG 0111 (MP 8.369)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 23, matrix row 3",
+      "findings": {
+        "signal.1": "met",
+        "signal.2": "met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR - 111 (8400 WEST) & CORDERO DRIVE, MAGNA",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-62625943e9ae",
+      "site": "U.S. 89 & 400 South, Mapleton",
+      "studyDate": "2024-09-12",
+      "studyNumber": "25-TS2409-03-SIG, L 0089 (MP 326.27)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 23, matrix row 4",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "U.S. 89 & 400 SOUTH, MAPLETON",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-f7f4a4d2c00b",
+      "site": "SR - 171 (3300 South) & Melbourne St (Honeycut Rd), Millcreek",
+      "studyDate": "2023-10-05",
+      "studyNumber": "24-TS2209-02-SIG 0171 (MP 13.338)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 23, matrix row 5",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR - 171 (3300 SOUTH) & MELBOURNE ST (HONEYCUT RD), MILLCREEK",
+      "partition": "holdout"
+    },
+    {
+      "id": "udot-audit-ed371db538b1",
+      "site": "SR - 68 & Hardman Way, Lehi",
+      "studyDate": "2023-08-08",
+      "studyNumber": "24-TS2175R-03- SIG,LT,AWS 0068 (M 33.609-34.323)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 24, matrix row 1",
+      "findings": {
+        "signal.1": "met",
+        "signal.2": "met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "not_evaluated",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR - 68 & HARDMAN WAY, LEHI",
+      "partition": "holdout"
+    },
+    {
+      "id": "udot-audit-fe7ebb5cc1e3",
+      "site": "U.S. 89 (State St) & 200 North, Lindon",
+      "studyDate": "2023-11-10",
+      "studyNumber": "24-TS2226-03-SIG,L 0089 (MP 343.68)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 24, matrix row 2",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "U.S. 89 (STATE ST) & 200 NORTH, LINDON",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-7e8fa8dad5f9",
+      "site": "SR - 209 (9000 South) & Old Bingham Hwy, West Jordan",
+      "studyDate": "2024-12-20",
+      "studyNumber": "25-TS2470-02-SIG,O 0209 (MP 6.854)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 24, matrix row 3",
+      "findings": {
+        "signal.1": "met",
+        "signal.2": "met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR - 209 (9000 SOUTH) & OLD BINGHAM HWY, WEST JORDAN",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-89c4a211d548",
+      "site": "SR - 113 (Main St) & 950 East (Michie Ln), Midway",
+      "studyDate": "2024-10-03",
+      "studyNumber": "25-TS2422-03-SIG,L 0113 (MP 5.026)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 24, matrix row 4",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {
+        "signal.2": "using existing lane configuration, but not if a right turn lane is installed",
+        "signal.3": "using existing lane configuration, but not if a right turn lane is installed"
+      },
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation.",
+        "Some findings are conditional; see findingQualifications before interpreting Met."
+      ],
+      "action": null,
+      "locationGroup": "SR - 113 (MAIN ST) & 950 EAST (MICHIE LN), MIDWAY",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-cd9b5e36d0d2",
+      "site": "Location 1: SR - 138 & Hale St, Location 2: SR - 138 & Quirk St, Location 3: SR - 138 & Willow St, Grantsville",
+      "studyDate": "2024-09-16",
+      "studyNumber": "25-TS2411-02-SIG 0138 (MP 9.00 - 13.00)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 25, matrix row 1",
+      "findings": {
+        "signal.1": "met",
+        "signal.2": "met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {
+        "signal.9": "Location 3:",
+        "signal.7": "(only need to increase volume by 1 vehicle to meet)"
+      },
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation.",
+        "Some findings are conditional; see findingQualifications before interpreting Met."
+      ],
+      "action": null,
+      "locationGroup": "LOCATION 1: SR - 138 & HALE ST, LOCATION 2: SR - 138 & QUIRK ST, LOCATION 3: SR - 138 & WILLOW ST, GRANTSVILLE",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-78425c390fa2",
+      "site": "SR - 73 & Mount Saratoga Boulevard, Saratoga Springs",
+      "studyDate": "2024-01-16",
+      "studyNumber": "24-TS2256-03-SIG L 0073",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 25, matrix row 2",
+      "findings": {
+        "signal.1": "met",
+        "signal.2": "met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR - 73 & MOUNT SARATOGA BOULEVARD, SARATOGA SPRINGS",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-bcf237775b1a",
+      "site": "SR - 145 (Pioneer Crossing) & Medical Dr, Saratoga Springs",
+      "studyDate": "2024-06-28",
+      "studyNumber": "24-TS2365-03-SIG,L 0145 (MP 0.337)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 25, matrix row 3",
+      "findings": {
+        "signal.1": "met",
+        "signal.2": "met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR - 145 (PIONEER CROSSING) & MEDICAL DR, SARATOGA SPRINGS",
+      "partition": "holdout"
+    },
+    {
+      "id": "udot-audit-e2038c0df3ce",
+      "site": "SR - 51 & Evergreen Dr, Springdale",
+      "studyDate": "2024-11-15",
+      "studyNumber": "25-TS2453-03- SIG,LT,AWS,0051 PM",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 26, matrix row 1",
+      "findings": {
+        "signal.1": "met",
+        "signal.2": "met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR - 51 & EVERGREEN DR, SPRINGDALE",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-8581e933cb45",
+      "site": "SR - 37 (4000 South) & 5100 West, West Haven/Hooper",
+      "studyDate": "2024-09-19",
+      "studyNumber": "25-TS2413-01-SIG 0037 (MP 9.506)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 26, matrix row 2",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR - 37 (4000 SOUTH) & 5100 WEST, WEST HAVEN/HOOPER",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-5755c5c6e34f",
+      "site": "U.S. 89 (State Street) & 8680 South, Sandy",
+      "studyDate": "2024-08-28",
+      "studyNumber": "25-TS2390-02- SIG,CT,Lt 0089 (MP 367.31)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 26, matrix row 3",
+      "findings": {
+        "signal.1": "met",
+        "signal.2": "met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "U.S. 89 (STATE STREET) & 8680 SOUTH, SANDY",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-dc622c07290a",
+      "site": "SR - 102 & I-84 Ramps in Tremonton",
+      "studyDate": "2024-08-02",
+      "studyNumber": "25-TS2382-01-SIG 0102 (MP 14.327)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 26, matrix row 4",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {
+        "signal.9": "SB RAMPS:"
+      },
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation.",
+        "Some findings are conditional; see findingQualifications before interpreting Met."
+      ],
+      "action": null,
+      "locationGroup": "SR - 102 & I-84 RAMPS IN TREMONTON",
+      "partition": "holdout"
+    },
+    {
+      "id": "udot-audit-cee49a4f804d",
+      "site": "Signal Study: SR - 68 (Redwood Rd) and Jordan Narrows Rd, Bluffdale Speed Study: SR - 68 MP 36.10 to MP 38.50, Bluffdale",
+      "studyDate": "2024-03-25",
+      "studyNumber": "24-TS2305-02-SIG,S 0068 (MP 36.676)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 27, matrix row 1",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SIGNAL STUDY: SR - 68 (REDWOOD RD) AND JORDAN NARROWS RD, BLUFFDALE SPEED STUDY: SR - 68 MP 36.10 TO MP 38.50, BLUFFDALE",
+      "partition": "holdout"
+    },
+    {
+      "id": "udot-audit-ec4f9140de84",
+      "site": "US 6 & Declaration Dr, Price",
+      "studyDate": "2024-11-14",
+      "studyNumber": "25-TS2449-04-SIG 0006 (MP 243.138)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 27, matrix row 2",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {
+        "signal.9": "1-3 WITH WB RIGHT TURN LANE (and exclusion of wb right turn volumes):"
+      },
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation.",
+        "Some findings are conditional; see findingQualifications before interpreting Met."
+      ],
+      "action": null,
+      "locationGroup": "US 6 & DECLARATION DR, PRICE",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-7acaae93093a",
+      "site": "SR - 68 (Redwood Rd) & 2400 N/1500 N, Saratoga Springs/Lehi",
+      "studyDate": "2024-06-27",
+      "studyNumber": "24-TS2363-03-SIG,L 0068 (MP 34.062)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 27, matrix row 3",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "met",
+        "signal.3": "met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {
+        "signal.9": "1-3 WITH FUTURE DEVELOPMENT:"
+      },
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation.",
+        "Some findings are conditional; see findingQualifications before interpreting Met."
+      ],
+      "action": null,
+      "locationGroup": "SR - 68 (REDWOOD RD) & 2400 N/1500 N, SARATOGA SPRINGS/LEHI",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-1849c0954bba",
+      "site": "US 40 (Main Street)/US 191 (100 West)",
+      "studyDate": "2024-05-09",
+      "studyNumber": "24-TS2329-03-SIG,L 0040 (MP 86.62- 86.72)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 27, matrix row 4",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "not_met",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "US 40 (MAIN STREET)/US 191 (100 WEST)",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-d87fdab69860",
+      "site": "SR 43/SR 44",
+      "studyDate": "2024-06-27",
+      "studyNumber": "24-TS2357-03- SIG,PED,ST 0043 (M 7.939)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 28, matrix row 1",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 43/SR 44",
+      "partition": "development"
+    },
+    {
+      "id": "udot-audit-82b5cc535802",
+      "site": "SR 38/SR 240",
+      "studyDate": "2024-06-10",
+      "studyNumber": "24-TS2351-01- SIG,ST,ICWS 0038 (M 8.298)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 28, matrix row 2",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 38/SR 240",
+      "partition": "holdout"
+    },
+    {
+      "id": "udot-audit-2953ec7a8ac5",
+      "site": "SR 115 (100 South)/630 West",
+      "studyDate": "2024-08-23",
+      "studyNumber": "25-TS2392-03-SIG,PE 0115 (MP 7.694)",
+      "agency": "UDOT",
+      "source": "https://le.utah.gov/interim/2025/pdf/00002824.pdf",
+      "sourceSha256": "3ef879884a1b9b6a747a9e1422853a3d391f18b478d1a08f789066a35e111452",
+      "locator": "PDF page 28, matrix row 3",
+      "findings": {
+        "signal.1": "not_met",
+        "signal.2": "not_met",
+        "signal.3": "not_met",
+        "signal.4": "not_met",
+        "signal.5": "omitted",
+        "signal.6": "omitted",
+        "signal.7": "not_met",
+        "signal.8": "omitted",
+        "signal.9": "not_evaluated"
+      },
+      "findingQualifications": {},
+      "profile": "historical-study-edition-needs-confirmation",
+      "evidenceLevel": "audit-summary-only",
+      "limitations": [
+        "Underlying full study inputs not recovered; not an independent calculation."
+      ],
+      "action": null,
+      "locationGroup": "SR 115 (100 SOUTH)/630 WEST",
+      "partition": "holdout"
+    },
+    {
+      "id": "udot-lindon-2023",
+      "site": "STATE STREET / 200 NORTH, LINDON",
+      "studyDate": "2023-11-10",
+      "agency": "UDOT",
+      "source": "https://www.utah.gov/pmn/files/1117829.pdf",
+      "sourceSha256": "cbd3e29a21d75b9deb5767ef0f407a6242537d547b8e3cbd4b44e14d2858b5e8",
+      "locator": "PDF pages 154\u2013156, 169; 2024 ICE report describing November 2023 study",
+      "findings": {
+        "signal.7": "met"
+      },
+      "profile": "utah-2011-study",
+      "evidenceLevel": "study-aggregate-inputs",
+      "legCount": 4,
+      "reportedOneYearCorrectable": 6,
+      "crashWindow": {
+        "start": "2022-03-26",
+        "endExclusive": "2023-03-26"
+      },
+      "firstLastReportedCrashDates": [
+        "2022-04-20",
+        "2023-03-25"
+      ],
+      "limitations": [
+        "Study reports six correctable crashes; case IDs and underlying full warrant worksheet not included in this packet.",
+        "Independent six-angle-crash match supports the component; headings and susceptibility remain unverified.",
+        "Selected 12-month replay window includes the reported first and last crash dates; it is not a supplied analysis-cutoff date."
+      ],
+      "action": "ICE analysis favors three-quarter access over a signal; warrant satisfaction does not determine the chosen treatment.",
+      "locationGroup": "STATE STREET / 200 NORTH, LINDON",
+      "partition": "holdout"
+    },
+    {
+      "id": "provo-1831",
+      "site": "300 NORTH / 1020 EAST",
+      "studyDate": "2024-02",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/1831",
+      "sourceSha256": "417b5c30e8ffd72eec947f8be1960fcb47ed9268ce8b4cbe71c547990fd3c528",
+      "findings": {
+        "old_all_way.A": "not_met",
+        "old_all_way.B": "not_met",
+        "old_all_way.C": "not_met",
+        "old_all_way.D": "not_reported"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "locator": "Slides 6\u201310",
+      "action": "Both remove east/west stops and retain current control presented as alternatives",
+      "limitations": [
+        "One reported crash described as nonqualifying; no independent crash eligibility review.",
+        "Older letter definitions differ from current A\u2013E profile. Installation outcome unknown."
+      ],
+      "locationGroup": "300 NORTH / 1020 EAST",
+      "partition": "reference"
+    },
+    {
+      "id": "provo-10142-1220",
+      "site": "1220 EAST / 960 SOUTH",
+      "studyDate": "2026-06-10",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10142",
+      "sourceSha256": "cbd21e7294479cd8cd4ddd2bf9938212210ce62bec4c819a624d6c2e30694f0a",
+      "findings": {
+        "school.crossing": "met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "locator": "Slides 7, 11\u201313, 20",
+      "action": "School crossing after ADA ramps",
+      "limitations": [
+        "17 students. Some district indexing calls the location 1150 East. Later observation dates appear within this dated deck."
+      ],
+      "locationGroup": "1220 EAST / 960 SOUTH",
+      "partition": "reference"
+    },
+    {
+      "id": "provo-10142-utah",
+      "site": "UTAH AVENUE / 460 SOUTH",
+      "studyDate": "2026-06-10",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10142",
+      "sourceSha256": "cbd21e7294479cd8cd4ddd2bf9938212210ce62bec4c819a624d6c2e30694f0a",
+      "findings": {
+        "school.crossing": "not_met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "locator": "Slides 14\u201320",
+      "action": "Retain school designation at only one nearby crossing",
+      "limitations": [
+        "Student and traffic counts met; spacing and exception reported unmet. Same-intersection exception applicability unresolved."
+      ],
+      "locationGroup": "UTAH AVENUE / 460 SOUTH",
+      "partition": "reference"
+    },
+    {
+      "id": "provo-10143-oregon",
+      "site": "OREGON AVENUE / NEVADA AVENUE",
+      "studyDate": "2026-06-11",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10143",
+      "sourceSha256": "9919fb227fd48a7ed5c5a7e915260df76975913185666769226fba9ac7a60cd1",
+      "findings": {
+        "school.crossing": "met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "locator": "Slides 7\u20138, 14\u201316",
+      "action": "Retain school crossing",
+      "limitations": [
+        "18 students; traffic threshold text names Slate Canyon instead of Oregon. Complete test not independently reproduced."
+      ],
+      "locationGroup": "OREGON AVENUE / NEVADA AVENUE",
+      "partition": "reference"
+    },
+    {
+      "id": "provo-10143-slate",
+      "site": "SLATE CANYON DRIVE / NEVADA AVENUE",
+      "studyDate": "2026-06-11",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10143",
+      "sourceSha256": "9919fb227fd48a7ed5c5a7e915260df76975913185666769226fba9ac7a60cd1",
+      "findings": {
+        "school.crossing": "not_met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "locator": "Slides 7\u20138, 14\u201316",
+      "action": "Retain subject to increased use or convert to ordinary crossings",
+      "limitations": [
+        "Five students at each separately observed crossing; observations cannot be combined across days."
+      ],
+      "locationGroup": "SLATE CANYON DRIVE / NEVADA AVENUE",
+      "partition": "reference"
+    },
+    {
+      "id": "provo-10416-crossing",
+      "site": "600 SOUTH / 1100 WEST",
+      "studyDate": "2026-06-10",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10416",
+      "sourceSha256": "2b78ecf7f0125437a4000cecec254a70848e671bc3b3024f8e510551e7d20498",
+      "findings": {
+        "school.crossing": "met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "locator": "Slides 7, 12\u201315",
+      "action": "Retain school crossing; remove reduced-speed zone",
+      "limitations": [
+        "11 students, ADT 4872. Crossing finding differs from speed-zone recommendation."
+      ],
+      "locationGroup": "600 SOUTH / 1100 WEST",
+      "partition": "reference"
+    },
+    {
+      "id": "provo-10583-700",
+      "site": "300 SOUTH / 700 WEST",
+      "studyDate": "2026-06-10",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10583",
+      "sourceSha256": "c604b661417b0e5880839262afffc36f49078606547916cc05c98b55602a7b3a",
+      "findings": {
+        "school.crossing": "not_met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "locator": "Slides 7, 13\u201316",
+      "action": "No change; retain one school-designated crossing and guard",
+      "limitations": [
+        "20 students; ordinary spacing unmet. Required sign separation for exception unmet. City recommendation does not mean every criterion met."
+      ],
+      "locationGroup": "300 SOUTH / 700 WEST",
+      "partition": "reference"
+    },
+    {
+      "id": "provo-10583-600",
+      "site": "300 SOUTH / 600 WEST",
+      "studyDate": "2026-06-10",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10583",
+      "sourceSha256": "c604b661417b0e5880839262afffc36f49078606547916cc05c98b55602a7b3a",
+      "findings": {
+        "school.crossing": "not_met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "locator": "Slides 7, 13\u201316",
+      "action": "Retain ordinary crossings at all-way stop",
+      "limitations": [
+        "19 students; nearby crossing 400 feet away. Exception sign separation unmet. Daily volume labels inconsistent."
+      ],
+      "locationGroup": "300 SOUTH / 600 WEST",
+      "partition": "reference"
+    },
+    {
+      "id": "provo-10584-700",
+      "site": "300 SOUTH / 700 EAST",
+      "studyDate": "2026-06-11",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10584",
+      "sourceSha256": "103bb6c9c0b268e70bf1e09656e664584f659eaff31e4a24ed2a8fe5dec070c3",
+      "findings": {
+        "school.crossing": "not_met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "locator": "Slides 7\u201311",
+      "action": "Convert to pedestrian crossing",
+      "limitations": [
+        "Seven students; slide says 10 whereas official criterion requires more than 10."
+      ],
+      "locationGroup": "300 SOUTH / 700 EAST",
+      "partition": "reference"
+    },
+    {
+      "id": "provo-10584-900",
+      "site": "900 EAST / CENTER STREET",
+      "studyDate": "2026-06-11",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10584",
+      "sourceSha256": "103bb6c9c0b268e70bf1e09656e664584f659eaff31e4a24ed2a8fe5dec070c3",
+      "findings": {
+        "school.crossing": "not_met"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "locator": "Slides 7\u201311",
+      "action": "Convert to pedestrian crossing",
+      "limitations": [
+        "Four students. Other quantitative conditions not independently demonstrated."
+      ],
+      "locationGroup": "900 EAST / CENTER STREET",
+      "partition": "reference"
+    },
+    {
+      "id": "provo-10914",
+      "site": "500 NORTH / 500 WEST / 900 WEST",
+      "studyDate": "2026-12-02",
+      "agency": "Provo",
+      "source": "https://www.provo.gov/DocumentCenter/View/10914",
+      "sourceSha256": "373138a9586df6ca396219ef6633210136c78a0cc056496097a796763d223208",
+      "findings": {
+        "school.crossing": "not_reported",
+        "left.protected": "not_reported"
+      },
+      "profile": "city-reported",
+      "evidenceLevel": "reported-finding",
+      "locator": "Slides 4, 9\u201310",
+      "action": "School crossing at 850 West; westbound left-turn lane at 900 West",
+      "limitations": [
+        "Corridor study; not uniquely linked to one intersection.",
+        "Slides report both 14 and 21 crashes for 2023\u20132025. No quantitative school-crossing or turn-lane warrant calculation shown.",
+        "Left-turn lane is not protected left-turn signal phasing. No computed phase recommendation."
+      ],
+      "locationGroup": "500 NORTH / 500 WEST / 900 WEST",
+      "partition": "reference"
+    }
+  ]
+}

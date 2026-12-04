@@ -75,6 +75,25 @@ The slides do not provide complete same-eight-hour approach tables or the underl
 
 The two 1460 N analyses are an actual change in reported findings, not evidence that the 2025 result should be relabeled. E changed from unmet to met, and the number of qualifying crashes increased. Neither deck supplies enough operational detail to independently explain every reason for the change. In particular, being a collector was already known in 2025.
 
+### How Northwest used crash movements to support correctability
+
+A December 4 visual review of **10913, slide 7**, adds evidence that text extraction misses: the December 2026 deck contains a schematic crash diagram with nine movement pairs, red conflict dots, a north arrow and two-digit year labels. Reading the arrows against the named streets gives the following transcription. These are depicted paths, not independently reconstructed trajectories or precise impact coordinates.
+
+| Depicted movement pair | Count | Year labels |
+|---|---:|---|
+| Northbound on 1500 W and westbound on 1460 N | 5 | 2023, 2024, 2025, 2025, 2025 |
+| Northbound on 1500 W and eastbound on 1460 N | 2 | 2024, 2025 |
+| Southbound on 1500 W and eastbound on 1460 N | 1 | 2024 |
+| Southbound path and a westbound path curving right toward northbound | 1 | 2025 |
+
+The year totals reproduce slide 6's 1/3/5 distribution. Seven of the nine diagrams involve a northbound path meeting an east–west path. Slide 3 establishes that north/south approaches already stop while east/west approaches do not. Slides 9 and 11 explicitly classify all nine as correctable by all-way control, meeting both the five-in-12-month and six-in-36-month branches. Slide 12 then adds stops on the east/west approaches. **The documented chain is movement pattern → correctable crash classification → qualifying count → control change.** The interpretation that stopping the east/west stream addresses those crossing conflicts explains the recommendation; the slides do not prove any particular historical collision would certainly have been prevented.
+
+This is an **all-way-stop** finding, not a demonstrated signal warrant. The deck separately finds E met partly because of left-turn conflicts; do not relabel the diagram's curved right-turn arrow as a left turn or assume it individually proves that E explanation. Slide 6 also mentions one pedestrian and only eight intersection-related crashes, while the summary counts all nine as correctable. The diagram lacks a participant-mode legend and case IDs, so those distinctions cannot be resolved from the arrows alone. It does not establish fault, stop compliance, exact lanes or an individual driver's behavior.
+
+The October 2025 deck instead shows a location map (slide 6), six angle crashes plus one same-direction sideswipe (slide 7), and six correctable crashes (slide 13). The matching counts support an inference that its angle-crash category supplied the qualifying six, but no case-by-case movement diagram is shown there. The directional traffic-volume percentages elsewhere in that deck describe traffic flow, not crash directions or preventability.
+
+For reuse, this local example supports a more specific assessment than a total-crash heatmap: identify repeated conflicting movements, evaluate whether the proposed control addresses those movements, and count qualifying events in the required window. Missing exact headings in our state export do not erase the value of collision-type and control evidence; they limit independently reconstructing this diagram and targeting a particular approach. See the [data-assessment method](traffic-warrant-data-feasibility.md#movement-specific-correctability-following-the-northwest-example).
+
 ### Older multi-way-stop criteria: 300 North / 1020 East
 
 The [February 2024 presentation](https://www.provo.gov/DocumentCenter/View/1831), slides 6–10, follows F09 §2B.07. Its letters **do not mean the same thing** as the A–E table above.

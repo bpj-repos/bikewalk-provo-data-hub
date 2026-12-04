@@ -62,6 +62,21 @@ Use field definitions before classifying mechanisms: the Portal collision-manner
 
 ## Warrant-by-warrant feasibility
 
+### Movement-specific correctability following the Northwest example
+
+The [1460 N/1500 W diagram analysis](provo-traffic-warrants.md#how-northwest-used-crash-movements-to-support-correctability) demonstrates that crash movements can support a specific intervention finding. Its nine depicted events, existing two-way control, explicit city correctability judgment and proposed east/west stops form a traceable example. It is stronger evidence than the aggregate count alone. The city need not claim certainty that each collision would have been prevented: the warrant concerns crash types susceptible to correction.
+
+To reproduce that reasoning at another site:
+
+1. Establish existing and historical control on each approach. Assemble deduplicated events for the required period and verify that they belong to the junction rather than a nearby driveway or road segment.
+2. Preserve collision type and each participant's documented movement, mode and source. The retained Portal export has vehicle maneuvers but lacks dedicated vehicle travel direction; its road `direction` field is route-milepoint direction. Obtain actual headings from a source diagram, narrative or additional verified delivery where needed. Never manufacture a compass heading from the crash point.
+3. Produce a movement-pair table with separate statuses: explicitly documented; inferred with stated basis; unknown/conflicting. Track injuries and dates separately. A public city diagram can supply attributed movement evidence even when its underlying case files are unavailable, but cannot by itself identify the matching state records without further reconciliation.
+4. For each candidate control, describe how it addresses the observed conflict: for example, adding stops to the currently uncontrolled cross-street approaches. Exclude clearly unrelated mechanisms and review uncertain cases; preserve lower/upper qualifying counts. Collision type plus verified control can support a useful screen even before exact directional reconstruction is complete. Do not declare every angle crash automatically correctable at every site.
+5. Apply the device's actual warrant and window. Record the city's judgment separately from our reproduced count and from a proposed intervention. A crash pattern qualifying for all-way consideration does not automatically establish the conjunctive signal crash warrant.
+6. Report the directional pattern with coverage, such as “seven of nine movements depicted in the city diagram involve a northbound path meeting east–west movement.” This is a concentration among those crashes, not an exposure-adjusted northbound risk, proof of fault or certainty of prevention. Prioritize remaining observations that could change the control choice.
+
+This is a proposed derivation workflow; no new crash-direction fields or assignments have been published. Streets Watch evidence can corroborate a movement or persistent conflict, while each submitted account remains distinct from a qualifying officially recorded crash.
+
 “Now” below means capability with held data after a reproducible derivation and review, not a claim that every site has already been evaluated. Exact definitions, thresholds and historical cases are in the companion reference. **PSW** means submitted reports, not the official crash records displayed by the application.
 
 ### All-way stops, including the older criteria

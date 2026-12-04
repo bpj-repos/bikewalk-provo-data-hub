@@ -4,6 +4,8 @@ Research snapshot: **December 4, 2026**. This reference records all warrant fami
 
 The companion [data feasibility, urgency and intervention assessment](traffic-warrant-data-feasibility.md) evaluates every criterion against our motorist/AT crash records, other known datasets and Streets Watch submissions, with confidence limits and a proposed site-assessment method.
 
+The [crash evidence and intervention crosswalk](crash-evidence-intervention-crosswalk.md) maps specific official provisions to actual crash columns, additional required evidence and assessment outputs. It also identifies supplemental treatment criteria separately from warrants found in the City presentations.
+
 ## Start with the requested Northwest / former District 4 meeting
 
 The latest meeting listed on the [Northwest District page](https://www.provo.gov/363/Northwest-District) was **December 2, 2026**. The city publishes its presentation as a [PDF slide deck](https://www.provo.gov/DocumentCenter/View/10905), with two separate traffic studies:

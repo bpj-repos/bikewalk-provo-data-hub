@@ -1,0 +1,84 @@
+# Connecting crash evidence, warrants and interventions
+
+Research snapshot: December 4, 2026. This is a **documented assessment specification**, not an implemented classifier or a new dataset. It connects the official provisions discussed in the research to actual crash-data fields, required additional evidence and defensible conclusions. Use it with the [Provo finding history](provo-traffic-warrants.md) and [confidence/urgency method](traffic-warrant-data-feasibility.md).
+
+The chain to preserve is **source field → reviewed crash mechanism → applicable provision → component result → intervention candidate**. A matching field alone does not establish correctability, the complete warrant or an installation requirement.
+
+## Authority and scope
+
+- **M2:** [MUTCD 11th edition, Revision 1, Chapter 2B](https://mutcd.fhwa.dot.gov/pdfs/11th_Editionr1/Chapter2br1.pdf), §§2B.11–13, 2B.17 and 2B.60.
+- **M4:** [MUTCD 11th edition, Revision 1, Part 4](https://mutcd.fhwa.dot.gov/pdfs/11th_Editionr1/part4r1.pdf), §§4B.02–03, 4C.01 and 4C.08.
+- **FH-A:** [FHWA Handbook for Designing Roadways for the Aging Population, Chapter 2](https://highways.dot.gov/safety/other/older-road-user/handbook-designing-roadways-aging-population/chapter-2-intersections), design element 8, left-turn control. This is treatment guidance with an aging-road-user context, not a MUTCD warrant or an independently established Utah adoption requirement.
+- **UT-G:** [UDOT Marked Pedestrian Crosswalks Guidelines](https://drive.google.com/file/d/1seJg_dI1jOdi7TwrwZUmFQhXhQ7oJMv3/view), July 15, 2024, Tables 1–6. See the companion reference for policy scope and field-review requirements.
+
+MUTCD **Standard / Guidance / Option / Support** distinguish mandatory provisions, recommended practice, permission and explanation. The provisions below are principally consideration criteria, not automatic installation orders. M2 §2B.12(05) expressly says satisfying an all-way warrant does not itself require installation. Federal publication and an exact textual match in a City slide do not resolve the [Utah/Provo adoption and modification history](provo-traffic-warrants.md#official-source-register-and-edition-history).
+
+The all-way, minor-stop and signal examples below connect directly to the Provo corpus. No-turn-on-red and protected-only phasing are **additional official treatment criteria identified during follow-up research**; they were not newly discovered warrant findings in those presentations. Their historical City result remains not assessed here.
+
+## Field crosswalk
+
+Names below are **source table and column names**, not a new public API. Canonical concepts and caveats come from the [maintained field catalog](../../data-definitions/crashes/catalog/incident-metadata/fields.yml). A documented field can contain unknown codes or be absent from a particular delivery; verify that delivery's schema and codebook. Published map labels can differ from source codes: use maintained decoding, not hard-coded numeric predicates.
+
+| Evidence key | Held field / canonical concept | Permitted use and limit |
+|---|---|---|
+| **ID** | `portal.crashes.Crash_ID` → `identity.state_crash_id`; `Crash_ID` on Persons/Vehicles | Identify and join one state crash; reconcile with managed AT identities. Do not count duplicate sources, joined persons or vehicles as additional crashes. Police case numbers are different identifiers. |
+| **TIME** | `portal.crashes.crashDateandTime` → `time.occurred_at` | Put a crash in a declared occurrence window. Use occurrence precision/status; submission or police report date is not a substitute. |
+| **SITE** | `portal.crashes.latitude`, `longitude`, `roadName`, `roadwayJunction` / `_label` → location concepts and `road.junction` | Review junction membership and nearby driveways/segments. Existing Hub intersection/segment assignments cover managed AT groups; full motorist mapping needs validation. Coordinates do not encode travel heading. |
+| **TYPE** | `portal.crashes.mannerCollision` / `_label` → `event.collision_manner` | Screen angle, rear-end, sideswipe and other recorded configurations. Definition concerns the initial collision between motor vehicles; it is not a standalone classifier of a pedestrian's path, fault or correctability. |
+| **MOVE** | `portal.vehicles.vehicleManeuver` / `_label` → `vehicle.maneuver`; `vehicleNumber` → `identity.vehicle_number` | Movement before the critical event, such as right turn, left turn or straight. Join each unit within its crash. Right turn does not mean right turn **on red**; left turn does not establish **permissive** phasing. |
+| **MODE** | `portal.persons.personType` / `_label` → `person.type`; `personNmLocation` / `_label` → `person.nonmotorist_location` | Establish participant role and documented nonmotorist setting where present. Check pedestrian versus bicycle/micromobility definitions. Location category is not a crossing direction or an action sequence. No exported person identifier exists; preserve row provenance. |
+| **HARM** | `portal.crashes.crashSeverity` / `_label` → `injury.crash_severity`; `portal.persons.injuryLevel` / `_label` → `person.injury_severity` | Select the source-defined injury branch and separately describe people injured. Do not substitute KSI-only crashes for a rule covering all fatal-and-injury crashes; do not attribute the crash's maximum severity to every participant. |
+| **LIGHT** | `portal.crashes.lightCondition` → `condition.light`, with TIME | Distinguish recorded darkness/daylight/lighting categories. Solar darkness derived from time is a separate measure. Neither establishes actual illuminance, glare, lamp condition or the cause of the collision. |
+| **CONTEXT** | `portal.crashes.weatherCondition`; `portal.persons.personDriverContribCircumstances1/2` and labels | Support mechanism review. Contributing-factor codes do not replace a narrative or prove fault, stop compliance, signal phase, or which control was disregarded. |
+| **DIRECTION — missing structured input** | `travel_direction` is a known gap in the retained Portal Vehicles export. `portal.crashes.direction` instead maps to `road.route_direction`. | Route direction means increasing/decreasing milepoints, **not a vehicle's compass heading**. Obtain headings from a diagram, narrative or verified additional source. |
+| **CONTROL/PHASE — missing event input** | Vehicle `traffic_control_device` and event sequence fields are cataloged gaps. State exports also lack full narrative and diagram. | Obtain dated control inventory and case-specific operational evidence when decisive. Today's signal plan alone does not prove the indication during an old crash. City diagrams and reviewed descriptions can support attributed findings without creating missing source fields. |
+
+Use the full all-mode workbook for motorist crash criteria, not just the AT map or a motorist-only annual aggregate. All joins must preserve event identity. Person and vehicle rows are one-to-many; qualify and count distinct crashes only after reviewing their combined evidence.
+
+## Intervention-to-warrant crosswalk
+
+Field keys refer to the table above. Confidence distinguishes an independently reproduced input/test from confidence that an official study reported a result.
+
+| Intervention / provision | Connection to warrants or guidance | Crash fields and qualifying mechanism | Additional evidence / confidence limit |
+|---|---|---|---|
+| **All-way stop — M2 §2B.13, Warrant A (Option)** | Four-leg: ≥5 correctable crashes/12 months **or** ≥6/36; three-leg: ≥4/12 **or** ≥5/36. | ID + TIME + SITE + TYPE + MOVE/MODE as needed; review whether additional stop control addresses the conflicting movements. | Leg count, historical/current controls, source coverage, and correctability judgment. A repeated angle pattern supports screening; not every angle crash automatically qualifies. Reviewed count can be high confidence, while independent correctability remains unresolved. [1460 N example](provo-traffic-warrants.md#how-northwest-used-crash-movements-to-support-correctability). |
+| **All-way stop — M2 §2B.17, Warrant E (Option)** | Left-turn conflicts are one explicit consideration; residential-collector operation and pedestrian/bicycle movements are others. **No fixed crash-count threshold.** | ID + SITE + MOVE + MODE; review direction and mechanism of recurring conflicts. | Engineering finding of need, operational context and movement observations. Crash evidence and reviewed PSW conflicts can support it; a sum of reports is not a numerical warrant. |
+| **Minor-road stop — M2 §2B.11(01)(B) (Guidance)** | Four-leg: ≥3 correctable crashes/12 months **or** ≥6/36; three-leg: ≥3/12 **or** ≥5/36. Separate sight/classification grounds also exist. | ID + TIME + SITE + TYPE + MOVE; identify conflicts that requiring the minor approach to stop could address. | Verify which approaches are minor and their existing controls. Adding a stop to an already stopped approach is not the same treatment. High count confidence needs site/type review; visibility grounds need field evidence. |
+| **No Turn on Red — M2 §2B.60(03)(E) (Guidance)** | Consider when an engineering study finds **more than three**, i.e. ≥4, RTOR crashes in 12 months **on the particular approach**. Other independent grounds include sight problems and unacceptable pedestrian conflicts. This is not signal Warrant 7. | ID + TIME + SITE + MOVE identifies candidate right-turn crashes; MODE and reviewed direction identify affected users/approach. | Must verify **red indication and right-turn-on-red maneuver**, not merely a right turn at a signal. Structured export lacks decisive phase/heading evidence. Full numerical determination is not assessable without supplementation; a verified lower bound ≥4 can support the crash branch. All other grounds remain separately assessable. |
+| **Traffic signal — M4 §4C.08, Warrant 7 (Guidance)** | Crash threshold **AND** unsuccessful adequate trial of alternatives with satisfactory observance/enforcement **AND** specified volume/pedestrian threshold. Modern 1-/3-year and injury alternatives are summarized in the [reference](provo-traffic-warrants.md#traffic-signals-all-nine-warrants-including-na-findings). | ID + TIME + SITE + TYPE + MODE + HARM; identify qualifying angle/pedestrian crashes. Tables define angle crashes as involving major- and minor-street vehicles; review movement/approach evidence. | Number of legs, applicable table/reductions, reportable-event eligibility, alternatives trial and paired volume evidence. High confidence in the crash component does not imply the whole warrant is met. Bicycle presence alone is not proof of the pedestrian branch. |
+| **Lighting — M4 §4B.03(02)(K) (Option)** | Lighting is listed among alternatives where crashes occur disproportionately at night. **No numerical warrant cutoff is supplied here.** | ID + SITE + LIGHT + TIME + HARM/MODE; describe nighttime concentration and relevant collision mechanisms. | Choose a defensible comparison: day/night exposure or suitable comparable sites, with uncertainty. A majority-at-night count alone does not establish disproportionate risk. Nighttime field/photometric assessment identifies treatment needs; crash records do not measure lighting adequacy or causation. |
+| **Protected-only left-turn phasing — FH-A, design element 8** | Guidance identifies a pattern of permissive-left-turn crashes as a reason for consideration; deficient sight distance is another. **Not a numbered MUTCD warrant and no universal count threshold imported here.** | ID + TIME + SITE + MOVE + TYPE + MODE/HARM; review left-turn versus opposing-through or pedestrian/bicycle conflicts separately. | Establish the affected approach and **permissive operation during the crashes**, plus current phasing, volumes and sight distance. A left-turn code alone is a lead. Engineering analysis must define which conflicts a proposed protected phase actually separates. Do not assume it solves every turning conflict. |
+
+The explicit crash thresholds above count **events**, not injured people or conflicting movement arrows. Thresholds for different devices are not interchangeable. A site can support several alternatives without establishing that all should be installed together.
+
+## Directional diagnosis and treatment selection beyond a threshold
+
+M4 §4C.01(18)(G), an **Option**, lists a collision diagram with type, location, movement direction, severity, weather and timing for at least one year as an engineering-study input. It does not mandate that every assessment contain a diagram. Our existing fields supply several components; heading, exact crossing leg and event control/phase often need supplementary evidence. Diagram arrow placement is schematic unless the source establishes measured impact positions.
+
+M4 §4B.02 explains that properly designed signals can address right-angle and vulnerable-road-user collisions, but improper/unjustified operation can increase rear-end crashes. Thus treatment selection should check both the targeted mechanism and potential adverse effects. §4B.03 also lists sight-distance improvements, approach-speed measures, geometry changes, refuges/curb extensions, movement restrictions, roundabouts and pedestrian devices as alternatives. These are options with context and device-specific prerequisites, not new automatic crash warrants.
+
+UT-G separately links nonmotorized crash history to crossing-score points and uses lanes, median, ADT and speed to select treatment level. A crash component is not the whole score; a qualifying marking score is not a PHB/signal warrant. The [existing treatment matrix](traffic-warrant-data-feasibility.md#a-reproducible-treatment-lookup-from-utah-guidance) preserves that chain and its field-review gates.
+
+## Recording an assessment without overstating the evidence
+
+For each site and proposed treatment, retain the following **proposed assessment fields**, distinct from delivered crash columns:
+
+| Assessment field | Required content |
+|---|---|
+| `source_rule` | Document, edition, section/paragraph, Standard/Guidance/Option/other guidance, and verified/unknown local applicability. |
+| `site_and_control` | Versioned geometry, approach/crossing leg, leg count and dated existing control. |
+| `crash_evidence` | Source IDs/pins, occurrence interval, participant/vehicle row references, movement pair, source fields, supplemental diagram/narrative references and conflicts. |
+| `qualifying_status` | Per event and per proposed treatment: eligible, ineligible or unresolved, with the mechanism and reason. Never one universal “preventable” flag. |
+| `component_result` | Definite count `L`, possible count `U` within recovered records, threshold, branch, met/unmet/unresolved, and coverage. `U` does not bound unreported crashes. |
+| `other_prerequisites` | Volume, phase, control, trial-of-alternatives, field review or other conditions; observed, failed or missing. |
+| `conclusion` | Candidate treatment, independently supported criterion, historical City finding or complete warrant result—explicitly distinguished. Confidence and next decisive evidence. |
+
+An illustrative RTOR assessment could say: “Five right-turn crashes located; two verified on red on this approach, three unresolved. `L=2`, `U=5`; the ≥4 crash branch is unresolved. Obtain event-phase/approach evidence. The separate pedestrian-conflict ground has not been evaluated.” It must not say “five right-turn crashes, so No Turn on Red warranted.” This is a hypothetical example, not a Provo site finding.
+
+For the Northwest case, the City's nine depicted collisions and explicit correctability finding provide high-confidence **attribution** of an all-way warrant result. Independently reproducing it requires linking the events and reviewing eligibility; predicting how many crashes an installation would prevent is a separate effectiveness analysis.
+
+PSW submissions may corroborate movement, obstruction, a visible indication or persistent conflict. Verify occurrence time, location and whether media depicts the same event before using it. A report about an officially recorded crash is supporting evidence, not an extra qualifying crash. Near misses can support qualitative grounds or urgent inspection; they do not become crash-threshold events.
+
+## Maintenance and verification
+
+This crosswalk changes no source meanings, release pins, dataset membership, consumer behavior or engineering status. The canonical field catalog remains authoritative; changes to source schemas or official provisions require a dated revision here. Federal PDF checksums are retained in the existing [research source register](provo-traffic-study-sources.json). Source provisions and field mappings were checked during this research; no site-wide classifier or new record-level directional derivation was run.

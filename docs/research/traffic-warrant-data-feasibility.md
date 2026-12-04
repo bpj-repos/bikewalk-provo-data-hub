@@ -2,6 +2,8 @@
 
 December 4, 2026. **Proposed assessment method, not an implemented ranking or an engineering approval.** Companion to [Provo warrant definitions and finding history](provo-traffic-warrants.md) and its [94-file source inventory](provo-traffic-study-inventory.md).
 
+For exact source-column mappings and intervention-specific qualification gates, use the [crash evidence and intervention crosswalk](crash-evidence-intervention-crosswalk.md). It distinguishes formal warrants from additional treatment guidance, including No Turn on Red and protected-only left-turn phasing.
+
 Our strongest near-term opportunities are to screen **crash-based stop-control criteria**, reproduce **crosswalk scores where the city has published the inputs**, and assemble evidence for **sight-distance, conflict and access problems**. Complete signal-volume, school-gap and reduced-speed-zone determinations usually need timed observations not contained in the citywide datasets. Motorist crash records can materially change a crash-warrant result; they cannot be recovered from the AT-only map.
 
 The intended output for each intersection, crossing or segment has three independent answers:

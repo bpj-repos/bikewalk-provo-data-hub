@@ -39,6 +39,8 @@ The companion [data-feasibility assessment](research/traffic-warrant-data-feasib
 
 Movement-specific research can transcribe a city's crash-diagram arrows with page, orientation, date and interpretation limits, as demonstrated at 1460 N/1500 W. Such attributed diagram evidence remains separate from verified record-level travel-direction fields and source-identity reconciliation. The proposed correctability workflow does not infer headings from crash coordinates or publish a new direction dataset.
 
+The [crash evidence/intervention crosswalk](research/crash-evidence-intervention-crosswalk.md) links delivered field names and canonical concepts to official treatment provisions and missing prerequisites. Proposed assessment fields are explicitly separate from source columns; no automatic correctability, phase inference or intervention classifier is implemented. Source-field definitions remain in the maintained crash catalog, while any future shared derivation requires its own reviewed contract and release.
+
 | Product and version or export schema | Input and maintained producer | Published scope and consumer |
 |---|---|---|
 | `annual-transportation-counts` 1.0.1 | `scripts/build_counts_releases.py` reads checksummed CSV/JSON Git blobs at the source commit in `data-definitions/annual-transportation-counts/sources.json`. `scripts/prepare_counts_candidate.py` accepts a receipt, unchanged delivery and reviewed normalized annual slice. | Series and per-year CSVs, dictionary, mapping, protocol and change notes. Known holdings cover 2019 and 2021–2026. Projects adopts 1.0.1. The 2026 all-mode and scooter totals are 6,186 and 283. |

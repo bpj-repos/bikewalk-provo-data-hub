@@ -458,6 +458,11 @@
       "dataset": "provo-traffic-warrant-assessments",
       "version": "1.0.0",
       "sha256": "4eccad6bd848f6978a924757b7944975f69897b84542e92e3a7c141379c00005"
+    },
+    {
+      "dataset": "provo-traffic-warrant-assessments",
+      "sha256": "084986d5227b03136bd33f8ac0630c99fe1a3654e9af94406237f5d9115d900d",
+      "version": "1.0.1"
     }
   ],
   "withdrawn": [

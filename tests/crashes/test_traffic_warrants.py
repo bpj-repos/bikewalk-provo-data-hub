@@ -84,6 +84,16 @@ class WarrantTests(unittest.TestCase):
         r=evaluate(RULES['rtor.crash'],rows,'2026-01-01',{'site_type':'approach'})
         self.assertEqual(r['branches'][0]['confirmed'],0)
 
+    def test_four_hour_curve_requires_typical_day(self):
+        c={'site_type':'intersection','signal_2_curve_hours':4,'engineering_review':True,
+           'local_rule_applicable':True,'dated_controls':True,'geometry_applicable':True}
+        r=evaluate(RULES['signal.2'],[],'2026-01-01',c)
+        self.assertEqual(r['status'],'unknown');self.assertIn('typical_day',r['missing'])
+        c['typical_day']=True
+        self.assertEqual(evaluate(RULES['signal.2'],[],'2026-01-01',c)['status'],'met')
+        c['typical_day']=False
+        self.assertEqual(evaluate(RULES['signal.2'],[],'2026-01-01',c)['status'],'not_met')
+
     def test_volume_requires_simultaneous_distinct_hours(self):
         c={'major_lanes':1,'minor_lanes':1,'reduction_eligible':False,'hourly_vehicles':[{'hour':h,'major':500,'minor':150} for h in range(8)]}
         self.assertEqual(signal_volume(c),'met')

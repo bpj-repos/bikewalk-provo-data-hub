@@ -16,3 +16,5 @@ Reference captures retain original relative names so existing hashes and locator
 Published package definitions are also retained verbatim in [releases](../releases/README.md). Edits to a shared meaning follow the [ownership contract](../docs/ownership.md) and release review.
 
 - `crashes/road-segments-v1.json` pins the reviewed Provo City source schema, disclosure exclusion, eligibility, length projection and crash-assignment tolerances. Changes invalidate the dependency-driven [segment package](../docs/datasets/crash-road-segments.md).
+
+`traffic-warrants/` holds versioned rule profiles, historical study findings and independent count benchmark definitions. The [dataset contract](../docs/datasets/traffic-warrant-assessments.md) defines their evidence limits.

@@ -48,3 +48,5 @@ Every available catalog release also provides a complete ZIP download: one folde
 - [Provo intersections](data-definitions/provo-intersections/README.md) documents signal records and partial timing coverage.
 
 The [Provo bike parking dataset contract](docs/datasets/provo-bike-parking.md) covers private candidate preparation and release review.
+
+Traffic warrant screening: [dataset contract](docs/datasets/traffic-warrant-assessments.md), [validation](docs/research/traffic-warrant-model-validation.md), and [update workflow](docs/operations/traffic-warrants.md).

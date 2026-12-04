@@ -1,0 +1,837 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "profile": "Federal 11th edition Revision 1 comparison; Utah guideline profiles",
+  "sources": {
+    "M2": {
+      "url": "https://mutcd.fhwa.dot.gov/pdfs/11th_Editionr1/Chapter2br1.pdf",
+      "edition": "11th edition Revision 1",
+      "sha256": "eafd9215b97da9f681fcc1bdb8ee31d36ef4ec340a15a0d28c8239f77a2ecd54",
+      "localApplicability": "not-verified",
+      "retrieved": "2026-12-04"
+    },
+    "M4": {
+      "url": "https://mutcd.fhwa.dot.gov/pdfs/11th_Editionr1/part4r1.pdf",
+      "edition": "11th edition Revision 1",
+      "sha256": "bd427184b2f0bf95d3474dfcb1c568744a246713b4f334aa630379890eddf6fc",
+      "localApplicability": "not-verified",
+      "retrieved": "2026-12-04"
+    },
+    "UTG": {
+      "url": "https://drive.google.com/file/d/1seJg_dI1jOdi7TwrwZUmFQhXhQ7oJMv3/view",
+      "edition": "2024-07-15",
+      "sha256": "0ba532eeaab79c418d0d275f61d3771af8a33919aa05deeed2481c0d3e4a809f",
+      "localApplicability": "not-verified",
+      "retrieved": "2026-12-04"
+    },
+    "UTS": {
+      "url": "https://drive.google.com/file/d/1zGP376Yz1-55LFCy6tn_B4gy-YGCQZSX/view",
+      "edition": "Utah 2009 Revision 2, 2015-11-30",
+      "sha256": "0210aaf9ea4e8ce3cc898c543a3bc506e6ddef33a9fb575101a5b063d28d003e",
+      "localApplicability": "not-verified",
+      "retrieved": "2026-12-04"
+    },
+    "FHA": {
+      "url": "https://highways.dot.gov/safety/other/older-road-user/handbook-designing-roadways-aging-population/chapter-2-intersections",
+      "edition": "Handbook for Designing Roadways for the Aging Population",
+      "localApplicability": "supplemental-guidance"
+    },
+    "M09": {
+      "url": "https://mutcd.fhwa.dot.gov/htm/2009/part2/part2b.htm",
+      "edition": "2009",
+      "localApplicability": "historical-study-profile"
+    }
+  },
+  "rules": [
+    {
+      "id": "all_way.A",
+      "title": "Crash experience",
+      "intervention": "all-way-stop",
+      "source": "M2",
+      "section": "2B.13",
+      "provision": "Option",
+      "requiredInputs": [
+        "leg_count",
+        "treatment_specific_crash_eligibility",
+        "dated_controls"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reviewed visibility, turning-conflict and pedestrian/bicycle reports can support field review; crash eligibility remains treatment-specific.",
+      "historicalOnly": false,
+      "evidenceFamily": "crash-history"
+    },
+    {
+      "id": "all_way.B",
+      "title": "Sight distance after stopping",
+      "intervention": "all-way-stop",
+      "source": "M2",
+      "section": "2B.14",
+      "provision": "Option",
+      "requiredInputs": [
+        "view_inadequate_after_minor_stop"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reviewed visibility, turning-conflict and pedestrian/bicycle reports can support field review; crash eligibility remains treatment-specific.",
+      "historicalOnly": false,
+      "evidenceFamily": "visibility"
+    },
+    {
+      "id": "all_way.C",
+      "title": "Transition control",
+      "intervention": "all-way-stop",
+      "source": "M2",
+      "section": "2B.15",
+      "provision": "Option",
+      "requiredInputs": [
+        "signal_or_circular_yield_transition"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reviewed visibility, turning-conflict and pedestrian/bicycle reports can support field review; crash eligibility remains treatment-specific.",
+      "historicalOnly": false,
+      "evidenceFamily": "engineering-context"
+    },
+    {
+      "id": "all_way.D",
+      "title": "Eight-hour volume",
+      "intervention": "all-way-stop",
+      "source": "M2",
+      "section": "2B.16",
+      "provision": "Option",
+      "requiredInputs": [
+        "hourly_units",
+        "major_85th_speed",
+        "typical_day"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reviewed visibility, turning-conflict and pedestrian/bicycle reports can support field review; crash eligibility remains treatment-specific.",
+      "historicalOnly": false,
+      "evidenceFamily": "traffic-volume"
+    },
+    {
+      "id": "all_way.E",
+      "title": "Other factors",
+      "intervention": "all-way-stop",
+      "source": "M2",
+      "section": "2B.17",
+      "provision": "Option",
+      "requiredInputs": [
+        "engineering_need_for_all_way"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reviewed visibility, turning-conflict and pedestrian/bicycle reports can support field review; crash eligibility remains treatment-specific.",
+      "historicalOnly": false,
+      "evidenceFamily": "engineering-context"
+    },
+    {
+      "id": "minor_stop.crash",
+      "title": "Correctable crash history",
+      "intervention": "minor-road-stop",
+      "source": "M2",
+      "section": "2B.11(01)(B)",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "leg_count",
+        "treatment_specific_crash_eligibility",
+        "dated_controls"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "crash-history"
+    },
+    {
+      "id": "minor_stop.view",
+      "title": "Restricted view",
+      "intervention": "minor-road-stop",
+      "source": "M2",
+      "section": "2B.11(01)(A)",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "minor_stop_improves_view"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "visibility"
+    },
+    {
+      "id": "minor_stop.class",
+      "title": "Road classification",
+      "intervention": "minor-road-stop",
+      "source": "M2",
+      "section": "2B.11(01)(C)",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "lower_meets_higher_class"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "engineering-context"
+    },
+    {
+      "id": "minor_stop.conversion",
+      "title": "Prior all-way need ended",
+      "intervention": "minor-road-stop",
+      "source": "M2",
+      "section": "2B.11(02)",
+      "provision": "Option",
+      "requiredInputs": [
+        "all_way_need_ended"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "engineering-context"
+    },
+    {
+      "id": "yield.conditions",
+      "title": "Six-condition yield route",
+      "intervention": "yield",
+      "source": "M2",
+      "section": "2B.10(02)",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "yield_sight",
+        "one_lane_no_turn_lanes",
+        "existing_control",
+        "entering_daily",
+        "entering_peak",
+        "angle_degrees",
+        "local_local_or_collector",
+        "treatment_specific_crash_eligibility"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "All six conditions; federal volume limit is 1800/day or 140/hour. City 2025 slides show 800/day, an unresolved discrepancy.",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "engineering-context"
+    },
+    {
+      "id": "yield.special",
+      "title": "Special-problem option",
+      "intervention": "yield",
+      "source": "M2",
+      "section": "2B.10(03)(C)",
+      "provision": "Option",
+      "requiredInputs": [
+        "yield_corrects_special_problem"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "engineering-context"
+    },
+    {
+      "id": "signal.1",
+      "title": "Eight-hour vehicle volume",
+      "intervention": "traffic-signal",
+      "source": "M4",
+      "section": "4C.02",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "hourly_vehicles",
+        "major_lanes",
+        "minor_lanes",
+        "reduction_eligible",
+        "typical_day",
+        "less_restrictive_remedies_failed"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "traffic-volume"
+    },
+    {
+      "id": "signal.2",
+      "title": "Four-hour vehicle volume",
+      "intervention": "traffic-signal",
+      "source": "M4",
+      "section": "4C.03",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "signal_2_curve_hours",
+        "typical_day"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "Curve inputs require a source-referenced engineering worksheet; no curve outcome is inferred from crash counts.",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "traffic-volume"
+    },
+    {
+      "id": "signal.3",
+      "title": "Peak hour",
+      "intervention": "traffic-signal",
+      "source": "M4",
+      "section": "4C.04",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "unusual_peak",
+        "peak_delay_vehicle_hours",
+        "peak_minor_vehicles",
+        "peak_total_vehicles",
+        "minor_lanes",
+        "leg_count",
+        "signal_3_curve_hours"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "Curve inputs require a source-referenced engineering worksheet; no curve outcome is inferred from crash counts.",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "traffic-volume"
+    },
+    {
+      "id": "signal.4",
+      "title": "Pedestrian volume",
+      "intervention": "traffic-signal",
+      "source": "M4",
+      "section": "4C.05",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "signal_4_four_hour_curve_hours",
+        "signal_4_peak_curve_hours",
+        "pedestrian_remedies_considered",
+        "signal_spacing_review"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "Curve inputs require a source-referenced engineering worksheet; no curve outcome is inferred from crash counts.",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "traffic-volume"
+    },
+    {
+      "id": "signal.5",
+      "title": "School crossing",
+      "intervention": "traffic-signal",
+      "source": "M4",
+      "section": "4C.06",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "school_crossing_established",
+        "school_peak_children",
+        "adequate_gaps",
+        "evaluation_minutes",
+        "school_signal_remedies_considered",
+        "signal_spacing_review"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "school-crossing"
+    },
+    {
+      "id": "signal.6",
+      "title": "Coordinated signal system",
+      "intervention": "traffic-signal",
+      "source": "M4",
+      "section": "4C.07",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "coordination_engineering_finding"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "network-operation"
+    },
+    {
+      "id": "signal.7",
+      "title": "Crash experience",
+      "intervention": "traffic-signal",
+      "source": "M4",
+      "section": "4C.08",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "leg_count",
+        "major_lanes",
+        "major_minor_angle_or_pedestrian_eligibility",
+        "alternatives_trial_failed",
+        "signal_7_volume_met"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "crash-history"
+    },
+    {
+      "id": "signal.8",
+      "title": "Roadway network",
+      "intervention": "traffic-signal",
+      "source": "M4",
+      "section": "4C.09",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "major_route_count",
+        "weekday_peak_entering",
+        "five_year_signal_projection",
+        "nonbusiness_hourly_entering"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "network-operation"
+    },
+    {
+      "id": "signal.9",
+      "title": "Near a grade crossing",
+      "intervention": "traffic-signal",
+      "source": "M4",
+      "section": "4C.10",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "rail_distance_feet",
+        "signal_9_curve_met",
+        "rail_alternatives_considered"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "Curve inputs require a source-referenced engineering worksheet; no curve outcome is inferred from crash counts.",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "network-operation"
+    },
+    {
+      "id": "crosswalk.score",
+      "title": "Marked crosswalk score",
+      "intervention": "marked-crosswalk",
+      "source": "UTG",
+      "section": "Tables 1\u20132; Field Review",
+      "provision": "Guideline",
+      "requiredInputs": [
+        "weighted_peak_pedestrians",
+        "usable_gaps",
+        "transit_points",
+        "land_use_points",
+        "crossing_distance_feet",
+        "nonmotorized_crashes",
+        "field_review_passed",
+        "sight_issue"
+      ],
+      "siteTypes": [
+        "crossing"
+      ],
+      "notes": "",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "pedestrian-crossing"
+    },
+    {
+      "id": "crosswalk.treatment",
+      "title": "Crossing enhancement level",
+      "intervention": "crossing-enhancements",
+      "source": "UTG",
+      "section": "Tables 3\u20136",
+      "provision": "Guideline",
+      "requiredInputs": [
+        "lanes",
+        "raised_median",
+        "adt",
+        "crossing_speed",
+        "existing_control",
+        "crossing_safety_concern"
+      ],
+      "siteTypes": [
+        "crossing"
+      ],
+      "notes": "High-level treatments must meet their own criteria; a marking score does not establish a PHB or signal warrant.",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "pedestrian-crossing"
+    },
+    {
+      "id": "school.crossing",
+      "title": "School crosswalk zone",
+      "intervention": "school-crosswalk",
+      "source": "UTS",
+      "section": "7A.03(02\u201312)",
+      "provision": "Standard",
+      "requiredInputs": [
+        "snap_route",
+        "school_window_children",
+        "adt",
+        "school_window_vehicles",
+        "school_spacing_compliant",
+        "school_sight_compliant"
+      ],
+      "siteTypes": [
+        "crossing"
+      ],
+      "notes": "",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "school-crossing"
+    },
+    {
+      "id": "school.speed",
+      "title": "Reduced-speed school zone",
+      "intervention": "reduced-speed-school-zone",
+      "source": "UTS",
+      "section": "7A.03(14\u201319a); Appendices B2/C",
+      "provision": "Standard",
+      "requiredInputs": [
+        "school_crossing_qualified",
+        "posted_speed",
+        "elementary",
+        "uncontrolled",
+        "urban",
+        "gap_minutes",
+        "school_window_children",
+        "speed_85",
+        "demand_per_gap",
+        "school_speed_exception"
+      ],
+      "siteTypes": [
+        "crossing"
+      ],
+      "notes": "",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "school-crossing"
+    },
+    {
+      "id": "school.guard",
+      "title": "Adult crossing guard",
+      "intervention": "crossing-guard",
+      "source": "UTS",
+      "section": "7D.02",
+      "provision": "Standard / Option",
+      "requiredInputs": [
+        "elementary",
+        "reduced_school_speed_zone",
+        "signalized",
+        "posted_speed",
+        "roundabout",
+        "guard_engineering_need"
+      ],
+      "siteTypes": [
+        "crossing"
+      ],
+      "notes": "",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "school-crossing"
+    },
+    {
+      "id": "rtor.crash",
+      "title": "Right-turn-on-red crash history",
+      "intervention": "no-turn-on-red",
+      "source": "M2",
+      "section": "2B.60(03)(E)",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "verified_rtor_approach_crashes",
+        "dated_controls"
+      ],
+      "siteTypes": [
+        "approach"
+      ],
+      "notes": "At least four verified right-turn-on-red crashes in 12 months on the particular approach; ordinary right turns do not establish the red indication.",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "crash-history"
+    },
+    {
+      "id": "rtor.other",
+      "title": "Other No Turn on Red grounds",
+      "intervention": "no-turn-on-red",
+      "source": "M2",
+      "section": "2B.60(03)(A\u2013D,F)",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "rtor_other_engineering_ground"
+      ],
+      "siteTypes": [
+        "approach"
+      ],
+      "notes": "",
+      "reportContribution": "Reviewed visibility, sight-line, pedestrian-conflict and signal-indication evidence may support the applicable engineering ground.",
+      "historicalOnly": false,
+      "evidenceFamily": "engineering-context"
+    },
+    {
+      "id": "left.protected",
+      "title": "Permissive-left-turn collision pattern",
+      "intervention": "protected-left-turn",
+      "source": "FHA",
+      "section": "Chapter 2, design element 8",
+      "provision": "Supplemental guidance",
+      "requiredInputs": [
+        "verified_permissive_left_pattern",
+        "left_phase_engineering_review"
+      ],
+      "siteTypes": [
+        "approach"
+      ],
+      "notes": "No universal crash-number threshold; aging-road-user design context.",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "engineering-context"
+    },
+    {
+      "id": "lighting",
+      "title": "Disproportionate nighttime crashes",
+      "intervention": "lighting",
+      "source": "M4",
+      "section": "4B.03(02)(K)",
+      "provision": "Option",
+      "requiredInputs": [
+        "night_disproportionate",
+        "lighting_field_review"
+      ],
+      "siteTypes": [
+        "segment",
+        "intersection",
+        "crossing",
+        "approach"
+      ],
+      "notes": "Nighttime counts alone are not exposure-adjusted risk or a numerical warrant.",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "engineering-context"
+    },
+    {
+      "id": "alternative.visibility",
+      "title": "Sight-distance improvements",
+      "intervention": "visibility",
+      "source": "M4",
+      "section": "4B.03",
+      "provision": "Option",
+      "requiredInputs": [
+        "visibility_engineering_need"
+      ],
+      "siteTypes": [
+        "segment",
+        "intersection",
+        "crossing",
+        "approach"
+      ],
+      "notes": "Treatment consideration, not a separately numbered numerical warrant.",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "engineering-context"
+    },
+    {
+      "id": "alternative.speed",
+      "title": "Approach-speed measures",
+      "intervention": "speed",
+      "source": "M4",
+      "section": "4B.03",
+      "provision": "Option",
+      "requiredInputs": [
+        "speed_engineering_need"
+      ],
+      "siteTypes": [
+        "segment",
+        "intersection",
+        "crossing",
+        "approach"
+      ],
+      "notes": "Treatment consideration, not a separately numbered numerical warrant.",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "engineering-context"
+    },
+    {
+      "id": "alternative.geometry",
+      "title": "Geometry changes, refuge or curb extension",
+      "intervention": "geometry",
+      "source": "M4",
+      "section": "4B.03",
+      "provision": "Option",
+      "requiredInputs": [
+        "geometry_engineering_need"
+      ],
+      "siteTypes": [
+        "segment",
+        "intersection",
+        "crossing",
+        "approach"
+      ],
+      "notes": "Treatment consideration, not a separately numbered numerical warrant.",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "engineering-context"
+    },
+    {
+      "id": "alternative.restriction",
+      "title": "Movement restrictions",
+      "intervention": "restriction",
+      "source": "M4",
+      "section": "4B.03",
+      "provision": "Option",
+      "requiredInputs": [
+        "restriction_engineering_need"
+      ],
+      "siteTypes": [
+        "segment",
+        "intersection",
+        "crossing",
+        "approach"
+      ],
+      "notes": "Treatment consideration, not a separately numbered numerical warrant.",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "engineering-context"
+    },
+    {
+      "id": "alternative.roundabout",
+      "title": "Roundabout consideration",
+      "intervention": "roundabout",
+      "source": "M4",
+      "section": "4B.03",
+      "provision": "Option",
+      "requiredInputs": [
+        "roundabout_engineering_need"
+      ],
+      "siteTypes": [
+        "segment",
+        "intersection",
+        "crossing",
+        "approach"
+      ],
+      "notes": "Treatment consideration, not a separately numbered numerical warrant.",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": false,
+      "evidenceFamily": "engineering-context"
+    },
+    {
+      "id": "old_all_way.A",
+      "title": "Signal transition",
+      "intervention": "all-way-stop",
+      "source": "M09",
+      "section": "2B.07",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "signal_transition"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": true,
+      "evidenceFamily": "engineering-context"
+    },
+    {
+      "id": "old_all_way.B",
+      "title": "Correctable crashes",
+      "intervention": "all-way-stop",
+      "source": "M09",
+      "section": "2B.07",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "treatment_specific_crash_eligibility"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": true,
+      "evidenceFamily": "crash-history"
+    },
+    {
+      "id": "old_all_way.C",
+      "title": "Volume and delay",
+      "intervention": "all-way-stop",
+      "source": "M09",
+      "section": "2B.07",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "old_allway_volume_delay"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": true,
+      "evidenceFamily": "traffic-volume"
+    },
+    {
+      "id": "old_all_way.D",
+      "title": "80-percent combination",
+      "intervention": "all-way-stop",
+      "source": "M09",
+      "section": "2B.07",
+      "provision": "Guidance",
+      "requiredInputs": [
+        "old_allway_combination"
+      ],
+      "siteTypes": [
+        "intersection"
+      ],
+      "notes": "",
+      "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
+      "historicalOnly": true,
+      "evidenceFamily": "engineering-context"
+    }
+  ],
+  "statusSemantics": {
+    "met": "All tested conditions established under the named profile; not an installation order.",
+    "not_met": "A required condition fails under the named profile and declared coverage.",
+    "unknown": "Missing or conflicting evidence can change the result.",
+    "not_applicable": "Rule does not apply to the recorded site/control context."
+  },
+  "commonPrerequisites": [
+    "engineering_review",
+    "local_rule_applicable",
+    "dated_controls",
+    "geometry_applicable"
+  ]
+}

@@ -1,0 +1,155 @@
+from copy import deepcopy
+from datetime import date
+import json
+from pathlib import Path
+import unittest
+
+from danger_zones.warrant_rules import (combine, months_before, window, count_result, bounds, evaluate,
+                                        crosswalk_points, treatment_level, signal_volume, school_speed_points)
+from danger_zones.warrant_data import category, reviewed_context
+from danger_zones.warrant_validation import replay
+
+ROOT=Path(__file__).resolve().parents[2]
+RULES={r['id']:r for r in json.loads((ROOT/'data-definitions/traffic-warrants/rules.json').read_bytes())['rules']}
+
+
+def crashes(n, rule='all_way.A', *, eligible=False, injury='No Injury/PDO'):
+    return [{'id':str(i),'date':'2025-06-01','manner':'Angle','modes':[], 'maneuvers':[], 'severity':injury,
+             'eligibility':{rule:'eligible'} if eligible else {}} for i in range(n)]
+
+
+class WarrantTests(unittest.TestCase):
+    def test_three_valued_logic(self):
+        self.assertEqual(combine(['met','unknown']),'unknown')
+        self.assertEqual(combine(['not_met','unknown']),'not_met')
+        self.assertEqual(combine(['met','unknown'],'any'),'met')
+        self.assertEqual(combine(['not_met','unknown'],'any'),'unknown')
+
+    def test_calendar_and_conflicting_dates(self):
+        self.assertEqual(months_before('2024-02-29',12),date(2023,2,28))
+        rows=[{'date':'2024-01-01'},{'date':'2025-01-01'}, {'date':'2023-01-01','dates':['2023-01-01','2024-07-01']}]
+        self.assertEqual(len(window(rows,'2025-01-01',12)),2)
+
+    def test_correctable_is_not_angle(self):
+        c={'site_type':'intersection','leg_count':4,'crash_coverage_complete':True}
+        r=evaluate(RULES['all_way.A'],crashes(6),'2026-01-01',c)
+        self.assertEqual(r['status'],'unknown')
+        self.assertEqual(r['branches'][0]['confirmed'],0)
+        self.assertEqual(r['branches'][0]['possible'],6)
+        self.assertTrue(r['branches'][0]['screeningThresholdReached'])
+
+    def test_threshold_branches_and_full_gates(self):
+        c={'site_type':'intersection','leg_count':4,'crash_coverage_complete':True}
+        r=evaluate(RULES['all_way.A'],crashes(5,eligible=True),'2026-01-01',c)
+        self.assertEqual(r['componentStatus'],'met');self.assertEqual(r['status'],'unknown')
+        c.update(engineering_review=True,local_rule_applicable=True,dated_controls=True,geometry_applicable=True)
+        self.assertEqual(evaluate(RULES['all_way.A'],crashes(5,eligible=True),'2026-01-01',c)['status'],'met')
+        self.assertEqual(evaluate(RULES['all_way.A'],crashes(4),'2026-01-01',c)['componentStatus'],'not_met')
+        c['leg_count']=3
+        self.assertEqual(evaluate(RULES['all_way.A'],crashes(4,eligible=True),'2026-01-01',c)['componentStatus'],'met')
+
+    def test_signal_injury_and_alternatives(self):
+        c={'site_type':'intersection','leg_count':4,'crash_coverage_complete':True,'reduction_eligible':False,
+           'signal_7_volume_met':True,'alternatives_trial_failed':True}
+        rows=crashes(3,'signal.7',eligible=True,injury='Possible Injury')
+        r=evaluate(RULES['signal.7'],rows,'2026-01-01',c)
+        self.assertEqual(r['componentStatus'],'met')
+        del c['alternatives_trial_failed']
+        self.assertEqual(evaluate(RULES['signal.7'],rows,'2026-01-01',c)['componentStatus'],'unknown')
+        c['alternatives_trial_failed']=False
+        self.assertEqual(evaluate(RULES['signal.7'],rows,'2026-01-01',c)['componentStatus'],'not_met')
+
+    def test_reduced_signal_tables_are_not_always_lower(self):
+        c={'site_type':'intersection','leg_count':4,'major_lanes':2,'crash_coverage_complete':True,'reduction_eligible':True,
+           'signal_7_volume_met':True,'alternatives_trial_failed':True}
+        r=evaluate(RULES['signal.7'],crashes(5,'signal.7',eligible=True),'2026-01-01',c)
+        self.assertEqual([b['threshold'] for b in r['branches']],[5,3,6,4,10,6,16,9])
+        self.assertEqual(r['componentStatus'],'met')
+
+    def test_unknown_coverage_does_not_prove_negative(self):
+        b=bounds([], 'all_way.A',12,'2026-01-01')
+        self.assertEqual(count_result(b,5,False)['status'],'unknown')
+        self.assertEqual(count_result(b,5,True)['status'],'not_met')
+
+    def test_membership_and_source_conflict_remove_confirmed_count(self):
+        rows=crashes(2,eligible=True);rows[0]['uncertainMembership']=True;rows[1]['conflicts']=['date']
+        b=bounds(rows,'all_way.A',12,'2026-01-01')
+        self.assertEqual((b['confirmed'],b['possible']),(0,2))
+
+    def test_right_turn_is_not_red_or_particular_approach(self):
+        rows=crashes(5,'rtor.crash')
+        for r in rows:r['maneuvers']=['Turning Right']
+        r=evaluate(RULES['rtor.crash'],rows,'2026-01-01',{'site_type':'intersection'})
+        self.assertEqual(r['status'],'unknown');self.assertIn('particular_approach',r['missing'])
+        r=evaluate(RULES['rtor.crash'],rows,'2026-01-01',{'site_type':'approach'})
+        self.assertEqual(r['branches'][0]['confirmed'],0)
+
+    def test_volume_requires_simultaneous_distinct_hours(self):
+        c={'major_lanes':1,'minor_lanes':1,'reduction_eligible':False,'hourly_vehicles':[{'hour':h,'major':500,'minor':150} for h in range(8)]}
+        self.assertEqual(signal_volume(c),'met')
+        c['hourly_vehicles'][7]['minor']=149
+        self.assertEqual(signal_volume(c),'not_met')
+        c['hourly_vehicles'][7]['hour']=6
+        with self.assertRaises(ValueError):signal_volume(c)
+
+    def test_crosswalk_scoring_and_field_review(self):
+        c={'site_type':'crossing','weighted_peak_pedestrians':40,'usable_gaps':113,'transit_points':0,'land_use_points':2,'crossing_distance_feet':585,'nonmotorized_crashes':1,'sight_issue':False}
+        self.assertEqual(crosswalk_points(c)[1],35)
+        r=evaluate(RULES['crosswalk.score'],[],'2026-01-01',c)
+        self.assertEqual(r['status'],'unknown');self.assertTrue(r['details']['specialFieldReview'])
+
+    def test_crosswalk_table_boundary_and_treatment_not_device(self):
+        c={'lanes':2,'adt':13000,'crossing_speed':40,'raised_median':False}
+        self.assertEqual(treatment_level(c),'H')
+        c['adt']=12000;self.assertIsNone(treatment_level(c))
+        c['adt']=8000;c['crossing_speed']=30;self.assertEqual(treatment_level(c),'C')
+        c['lanes']=3;self.assertEqual(treatment_level(c),'L')
+
+    def test_source_label_equivalence(self):
+        self.assertEqual(category('No injury'),category('No Injury/PDO'))
+        self.assertEqual(category('Possible injury'),'Possible Injury')
+        self.assertEqual(category('Sideswipe Same Dir'),category('Sideswipe Same Direction'))
+
+    def test_review_requires_source_and_dates(self):
+        e={'siteId':'a','field':'dated_controls','value':True,'validFrom':'2025-01-01','validUntil':'2026-01-01'}
+        with self.assertRaises(ValueError):reviewed_context([e],'a','2025-06-01')
+        e.update(source='https://example.org/study',sourceSha256='a'*64,locator='Page 1')
+        self.assertEqual(reviewed_context([e],'a','2025-06-01')[0],{'dated_controls':True})
+        self.assertEqual(reviewed_context([e],'a','2026-01-01')[0],{})
+
+    def test_yield_conversion_preserves_uncertain_membership(self):
+        rows=crashes(3)
+        for r in rows:r['uncertainMembership']=True
+        c={'site_type':'intersection','existing_control':'minor-stop','crash_coverage_complete':True}
+        result=evaluate(RULES['yield.conditions'],rows,'2026-01-01',c)
+        self.assertEqual(result['branches'][0]['confirmed'],0)
+        self.assertEqual(result['branches'][0]['status'],'unknown')
+
+    def test_school_rural_and_printed_band_gaps(self):
+        c={'school_window_children':25,'gap_minutes':1.255,'urban':False,'speed_85':32,'demand_per_gap':1}
+        self.assertEqual(school_speed_points(c),[None,4,3,0])
+        c['urban']=True
+        self.assertEqual(school_speed_points(c)[1],2)
+
+    def test_input_hash_fail_closed(self):
+        import tempfile
+        from danger_zones.warrant_data import checked_input,sha
+        with tempfile.TemporaryDirectory() as folder:
+            p=Path(folder)/'source';p.write_bytes(b'original');item={'path':str(p),'sha256':sha(p)}
+            self.assertEqual(checked_input(item),p)
+            p.write_bytes(b'changed')
+            with self.assertRaises(ValueError):checked_input(item)
+
+    def test_frozen_real_study_component_replays(self):
+        result=replay(json.loads((ROOT/'data-definitions/traffic-warrants/studies.json').read_bytes())['studies'])
+        self.assertEqual(result['failures'],[])
+        by_id={r['studyId']:r for r in result['studies']}
+        self.assertEqual(by_id['provo-6804']['checks'][0]['actual'],'met')
+        self.assertEqual(by_id['provo-1847']['checks'][0]['actual'],'not_met')
+        self.assertEqual(by_id['provo-4566']['checks'][0]['actual'],'not_met')
+        self.assertEqual(by_id['udot-west-point-2024']['checks'][0]['actual'],'not_met')
+        self.assertEqual(by_id['udot-lindon-2023']['checks'][0]['actual'],'met')
+        self.assertTrue(all(r['independentEligibility']=='not-validated' for r in result['studies']))
+
+
+if __name__=='__main__':unittest.main()

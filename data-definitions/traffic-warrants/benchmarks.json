@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "studyId": "provo-6804",
+      "siteName": "1460 NORTH / 1500 WEST",
+      "start": "2022-01-01",
+      "endExclusive": "2025-01-01",
+      "expectedTotal": 7,
+      "expectedAngle": 6,
+      "source": "portal",
+      "radiusMeters": 35,
+      "scopeBasis": "Analytical radius for sensitivity testing, not a recovered City study boundary."
+    },
+    {
+      "studyId": "provo-10913",
+      "siteName": "1460 NORTH / 1500 WEST",
+      "start": "2023-01-01",
+      "endExclusive": "2026-01-01",
+      "expectedTotal": 9,
+      "expectedAngle": 9,
+      "source": "portal",
+      "radiusMeters": 35,
+      "scopeBasis": "Analytical radius for sensitivity testing, not a recovered City study boundary."
+    },
+    {
+      "studyId": "provo-1847",
+      "siteName": "890 SOUTH / 1100 WEST",
+      "start": "2021-01-01",
+      "endExclusive": "2024-01-01",
+      "expectedTotal": 0,
+      "source": "portal",
+      "radiusMeters": 35,
+      "scopeBasis": "Analytical radius for sensitivity testing, not a recovered City study boundary."
+    },
+    {
+      "studyId": "provo-1845",
+      "siteName": "560 SOUTH / 2470 WEST",
+      "start": "2021-01-01",
+      "endExclusive": "2024-01-01",
+      "expectedTotal": 0,
+      "source": "portal",
+      "radiusMeters": 35,
+      "scopeBasis": "Analytical radius for sensitivity testing, not a recovered City study boundary."
+    },
+    {
+      "studyId": "provo-4566",
+      "siteName": "100 SOUTH / 1000 WEST",
+      "start": "2022-01-01",
+      "endExclusive": "2025-01-01",
+      "expectedTotal": 2,
+      "source": "portal",
+      "radiusMeters": 35,
+      "scopeBasis": "Analytical radius for sensitivity testing, not a recovered City study boundary."
+    },
+    {
+      "studyId": "udot-lindon-2023",
+      "source": "udot",
+      "coordinates": [
+        -111.720350790639,
+        40.342087997283
+      ],
+      "start": "2022-03-26",
+      "endExclusive": "2023-03-26",
+      "radiusMeters": 76.2,
+      "expectedAngle": 6,
+      "scopeBasis": "Geocoded named intersection; 250-foot analytical radius, underlying study boundary unavailable."
+    },
+    {
+      "studyId": "udot-west-point-2024",
+      "source": "external-udot",
+      "coordinates": [
+        -112.112511038833,
+        41.107475995602
+      ],
+      "start": "2019-01-01",
+      "endExclusive": "2024-08-29",
+      "radiusMeters": 76.2,
+      "expectedTotal": 1,
+      "scopeBasis": "Study specifies 250 feet; named-intersection geocode supplies center."
+    }
+  ]
+}

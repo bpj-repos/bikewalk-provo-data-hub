@@ -17,3 +17,5 @@
 - [Provo bicycle traffic stress usage](provo-bicycle-traffic-stress.md) covers usage; its [method](../../data-definitions/provo-bicycle-traffic-stress/method.md) reconciles native directional and whole-line scores with explicit coverage. [Maintenance](../operations/traffic-stress.md).
 
 - [Crash road-segment associations](crash-road-segments.md) provides every managed crash's assignment/status and complete reviewed Provo City segment metadata, including zero-crash inventory and explicit mileage/topology limits.
+
+- [Traffic warrant assessments](traffic-warrant-assessments.md): all-mode site evidence, threshold bounds and source-qualified study findings.

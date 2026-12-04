@@ -1,0 +1,1393 @@
+{
+  "retrieved": "2026-12-04",
+  "scope": "All traffic-study/reference links and currently linked meeting decks collected from the five neighborhood district pages; not an exhaustive all-time city archive. See companion inventory.",
+  "acquisition": "Exact official city downloads; hashes verified against retained originals. Metadata only; no original presentations redistributed.",
+  "city_file_count": 94,
+  "city_page_slide_count": 2047,
+  "ocr_pages_screened": 774,
+  "sources": [
+    {
+      "id": "10107",
+      "district": "North",
+      "download_name": "North District Mtg Slides 1.21.26.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10107",
+      "sha256": "f858ececfbb1e166c62871224cc6584b89fe60f2f1a05980c1afa114ccf75a89",
+      "bytes": 28309910,
+      "pages": 64,
+      "kind": "meeting-deck",
+      "warrant_coverage": "Iroquois speed study; no signal-warrant table here (separate 7356 PPTX)",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "8409",
+      "district": "North",
+      "download_name": "N District Mtg Slides 4.1.26.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/8409",
+      "sha256": "20d4694654c48536ea84c990dce7c95369ff46ca0df4232fb0641fa15aafe732",
+      "bytes": 33700395,
+      "pages": 64,
+      "kind": "meeting-deck",
+      "warrant_coverage": "2230/2200 N safety actions; no new numerical warrant finding",
+      "criterion_word_pages": [
+        30
+      ]
+    },
+    {
+      "id": "9438",
+      "district": "North",
+      "download_name": "N Timpview Mtg slides 6.1.26.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/9438",
+      "sha256": "5c17daba546ec6562426a18d0519ee1841fbd219bc7205440f7c021ecebe076b",
+      "bytes": 9595479,
+      "pages": 14,
+      "kind": "meeting-deck",
+      "warrant_coverage": "Vesper/amphitheater material",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "10075",
+      "district": "North",
+      "download_name": "N District Mtg Slides 7.29.26.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10075",
+      "sha256": "ed1dc450add538e026a8ed5eabad99e6c67e4f89c0240e3cfc6701f7aabb2d7c",
+      "bytes": 73676808,
+      "pages": 89,
+      "kind": "meeting-deck",
+      "warrant_coverage": "Repeats 180 E/3700 N and 2320 N reduced-speed-zone studies; Bannock/Cherokee speed studies",
+      "criterion_word_pages": [
+        31,
+        36,
+        37,
+        38,
+        49
+      ]
+    },
+    {
+      "id": "10632",
+      "district": "North",
+      "download_name": "N District Mtg slides 10.7.26.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10632",
+      "sha256": "4abf96785e8c836a94ee7a41b51dc09610ba9dcd409f20f407b4d6c961d9caf1",
+      "bytes": 14844686,
+      "pages": 28,
+      "kind": "meeting-deck",
+      "warrant_coverage": "No formal warrant finding located",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "10818",
+      "district": "North",
+      "download_name": "Vesper Amphitheater Neighborhood Mtg slides_202611101022321913.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10818",
+      "sha256": "5ed3b3ff890f827b1ccc5aef60ec56dc016996f7615e09b5d00f5a7a5e642385",
+      "bytes": 3015828,
+      "pages": 18,
+      "kind": "meeting-deck",
+      "warrant_coverage": "Vesper/amphitheater material",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1817",
+      "district": "North",
+      "download_name": "2200 North Traffic Study Presentation_202412301150243459.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1817",
+      "sha256": "ab1e8d784c9efe6cd69201067ea644ad7b816bcd0596ab2758f16811fcaa2685",
+      "bytes": 2226596,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1818",
+      "district": "North",
+      "download_name": "2320 N 750 E Traffic Study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1818",
+      "sha256": "5563eb661ce5a8cdbad2cc2571c1ba4ca321e9b311e09bd98fdcb5aab0c070c9",
+      "bytes": 1397308,
+      "pages": 10,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1819",
+      "district": "North",
+      "download_name": "3460 N Traffic Study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1819",
+      "sha256": "cbc30c75599c68b28da65b76136b38a5bec5120b0a72701ae65b6c5a8a4d631e",
+      "bytes": 1263153,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1820",
+      "district": "North",
+      "download_name": "4350 N Canyon Rd Traffic Study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1820",
+      "sha256": "ca53270cf641eac1ca48f9991e2425a5c2bc2529ba52568795be00bdb90fdb4c",
+      "bytes": 2258277,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1822",
+      "district": "North",
+      "download_name": "Foothill Dr Traffic Study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1822",
+      "sha256": "58b9f661e472631da99a379a296d32e3a0e6996c01f6defca9e19a90ca19e61e",
+      "bytes": 2170951,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "2858",
+      "district": "North",
+      "download_name": "Quail Valley Drive Traffic Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/2858",
+      "sha256": "5803d4413561a6c84c7ea3b12a4de5498a7a828b93e9b7c698219ad9176d3ee9",
+      "bytes": 1516855,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "4505",
+      "district": "North",
+      "download_name": "2025 Windsor Drive and Imperial Way Intersection Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/4505",
+      "sha256": "f762701195646e2eb38dcf13ca8a19ebefa68abd952f03e5f9bbecebf7388325",
+      "bytes": 1399012,
+      "pages": 13,
+      "kind": "study-or-reference",
+      "warrant_coverage": "Yield A–F plus special-problem option",
+      "criterion_word_pages": [
+        4,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "4506",
+      "district": "North",
+      "download_name": "2025 Windsor Drive and Mile High Drive Intersection Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/4506",
+      "sha256": "85973c19dc0b760c0e0ae5ac10d46f9a3f285e682a898763e4f0b4c589a375b7",
+      "bytes": 1480706,
+      "pages": 13,
+      "kind": "study-or-reference",
+      "warrant_coverage": "Yield A–F plus special-problem option",
+      "criterion_word_pages": [
+        4,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "4517",
+      "district": "North",
+      "download_name": "2025 - 2950 North Canyon Road Intersection Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/4517",
+      "sha256": "b0d07e3165b31f509716372c1a2b8e3568c6fbe5743aa126f045ffbb3393bce4",
+      "bytes": 1392007,
+      "pages": 16,
+      "kind": "study-or-reference",
+      "warrant_coverage": "All-way stop A–E",
+      "criterion_word_pages": [
+        4,
+        5,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "5829",
+      "district": "North",
+      "download_name": "2950 North Traffic Calming Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/5829",
+      "sha256": "2875c393dde8a3a0fc3b7c6fd9e95a87330ff04450f8d9d17efc7739fcf8ee07",
+      "bytes": 2624226,
+      "pages": 9,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "6088",
+      "district": "North",
+      "download_name": "Navajo Lane Traffic Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/6088",
+      "sha256": "600366e4bd0c40b03cb092596bd2d0c308db351608cc14f984b50bf937c29d79",
+      "bytes": 1176422,
+      "pages": 12,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "10650",
+      "district": "North",
+      "download_name": "2320 North RSSZ Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10650",
+      "sha256": "af52a03b33e895cc96ca046622f0abcd5cecb5291efc0fec0d3c7f624a210b83",
+      "bytes": 1507218,
+      "pages": 14,
+      "kind": "study-or-reference",
+      "warrant_coverage": "Reduced-speed-school-zone eligibility and points",
+      "criterion_word_pages": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "7355",
+      "district": "North",
+      "download_name": "Iroquois Drive Traffic Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/7355",
+      "sha256": "8d5b10dca6d5b1121b6ba97d6d990f251eeafe2478cb5648bd7f97a151af7af7",
+      "bytes": 1043155,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "7356",
+      "district": "North",
+      "download_name": "3650 North TImpview Drive Traffic Signal Presentation.pptx",
+      "url": "https://www.provo.gov/DocumentCenter/View/7356",
+      "sha256": "c096edbbbb82a8999a5101445dd4f4cecadbc231fad2814e2d253a310280a9aa",
+      "bytes": 21271284,
+      "pages": 13,
+      "kind": "study-or-reference",
+      "warrant_coverage": "Signal W1–W9",
+      "criterion_word_pages": [
+        3,
+        4,
+        12
+      ]
+    },
+    {
+      "id": "10073",
+      "district": "North",
+      "download_name": "Bannock Drive Traffic Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10073",
+      "sha256": "bebe6991af8ef60a982f14077b59597f3169dae2fbb4039d1d54d83a6f98e3f4",
+      "bytes": 1076164,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "10074",
+      "district": "North",
+      "download_name": "Cherokee Lane Traffic Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10074",
+      "sha256": "3feaeeffe020bb4c45c75f64a4db30aa00d894b01ded818fa51fc40a461a6c1c",
+      "bytes": 2598726,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "10072",
+      "district": "North",
+      "download_name": "180 East 3700 North Crosswalk Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10072",
+      "sha256": "1c665298aa0962ba2f0f460622e85c2b4942f5b53f2defaafc36d6f305719c91",
+      "bytes": 1997041,
+      "pages": 12,
+      "kind": "study-or-reference",
+      "warrant_coverage": "Marked-crosswalk seven-factor scoring",
+      "criterion_word_pages": [
+        4,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "10113",
+      "district": "East",
+      "download_name": "East District Mtg slides 2.4.26_1.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10113",
+      "sha256": "16988cd01df07e95f646c569cc62ed02c951412b6899a451f7f16be0293c1628",
+      "bytes": 7663221,
+      "pages": 35,
+      "kind": "meeting-deck",
+      "warrant_coverage": "No formal traffic-warrant finding located",
+      "criterion_word_pages": [
+        12
+      ]
+    },
+    {
+      "id": "9004",
+      "district": "East",
+      "download_name": "E District Mtg slides 4.29.26_202604291533318564.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/9004",
+      "sha256": "2a67fc26fb97434a7ccee4e371b07e6e3d806fabc4bd2ea42e72b694e4048526",
+      "bytes": 8125494,
+      "pages": 41,
+      "kind": "meeting-deck",
+      "warrant_coverage": "No formal warrant finding located",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "10140",
+      "district": "East",
+      "download_name": "East District Mtg Slides 8.5.26.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10140",
+      "sha256": "e2cfc9eb1a44b89a25bc9f764994dab822c9d0363eb34a704010ac75d956841b",
+      "bytes": 28001969,
+      "pages": 95,
+      "kind": "meeting-deck",
+      "warrant_coverage": "Repeats Provost and Spring Creek school-crossing studies",
+      "criterion_word_pages": [
+        18,
+        20,
+        21,
+        27,
+        28,
+        33,
+        34,
+        35,
+        40,
+        42,
+        43,
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "id": "10796",
+      "district": "East",
+      "download_name": "East District Mtg Slides 11.4.26.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10796",
+      "sha256": "ae829eccf691fd149aeeb68d9dd22eea712080d4a7879cb627cb37f1f3f31fd7",
+      "bytes": 10176014,
+      "pages": 45,
+      "kind": "meeting-deck",
+      "warrant_coverage": "No formal warrant finding located",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1832",
+      "district": "East",
+      "download_name": "2024.04 Slate Canyon Dr Speed Sign.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1832",
+      "sha256": "942f55b4b526a67a9b037cb7634e3cc593a591109d597f2cfcb5675a8b6453c5",
+      "bytes": 192017,
+      "pages": 4,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1830",
+      "district": "East",
+      "download_name": "2023.12 Cinnamon Rdg Traffic Study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1830",
+      "sha256": "af7d806b6f9417d2f26e7201d2bf5cb12792b185bd93edac21b2277fca42505b",
+      "bytes": 2557733,
+      "pages": 10,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1835",
+      "district": "East",
+      "download_name": "2024.07 1350 E Traffic Study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1835",
+      "sha256": "5902c59d8d4656d32edb777a78211a56a60e28504bbb6774af99c7869bdbb28e",
+      "bytes": 1299448,
+      "pages": 10,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1829",
+      "district": "East",
+      "download_name": "2023.10 Slate Canyon Dr Speed Sign.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1829",
+      "sha256": "696e6e1f21b92dcd218f072b6f2c83f0687d963b93ee08424e2165123df818f1",
+      "bytes": 173396,
+      "pages": 3,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1831",
+      "district": "East",
+      "download_name": "2024.02 300 N 1020 E Traffic Study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1831",
+      "sha256": "417b5c30e8ffd72eec947f8be1960fcb47ed9268ce8b4cbe71c547990fd3c528",
+      "bytes": 1212332,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "Older multi-way stop A–D",
+      "criterion_word_pages": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "1833",
+      "district": "East",
+      "download_name": "2024.05 560 N 900 E Crosswalk.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1833",
+      "sha256": "c5f5126063f413f0162d55bf421d9b760e6f0c927ae17ecc73f1d634c78e7711",
+      "bytes": 3429038,
+      "pages": 13,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1834",
+      "district": "East",
+      "download_name": "2024.05 No Left Turn 1550 N 900 E.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1834",
+      "sha256": "59bfce4ed5509ff1ee12f76718ef0716c05616409fc959314f41a5f918d0fe8e",
+      "bytes": 1564132,
+      "pages": 4,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1836",
+      "district": "East",
+      "download_name": "2024.12 Oregon Avenue Traffic Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1836",
+      "sha256": "a89ac0e27b50cf01e21029101099ca9df5d82fd840b4dc4978116f203170221f",
+      "bytes": 2932749,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "4039",
+      "district": "East",
+      "download_name": "2025.01 Briar Avenue Traffic Study Presentation_202502051041375240.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/4039",
+      "sha256": "f2dedbaeefb9dc96fd30d3c27b60ff91962e20ad9b29967247d950dcdc12ec0a",
+      "bytes": 1219616,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "4164",
+      "district": "East",
+      "download_name": "Locust Lane Traffic Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/4164",
+      "sha256": "300efc603cf54dcd22895b6d3ad37bc9c039731845ea38f68888e5efb75a6708",
+      "bytes": 1263481,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "4077",
+      "district": "East",
+      "download_name": "Oak Lane Traffic Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/4077",
+      "sha256": "7983e6b6c2ae8d89b15a3d489c722fa7d5ad455b114de85e5e0452b8961b1eed",
+      "bytes": 1544409,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "5830",
+      "district": "East",
+      "download_name": "2025.07 SLATE CANYON DRIVE TRAFFIC STUDY.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/5830",
+      "sha256": "779d07ea40552a6fe230fbb613c852e0ce8a87c8dbac53e0c370638dc12dc80a",
+      "bytes": 1156295,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "6534",
+      "district": "East",
+      "download_name": "Fir Circle and Cherry Lane Intersection Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/6534",
+      "sha256": "34c6a5181703ed4bcce6160b1cc3ca92fd91878a03eaa422c3bfb23f8db7dd5e",
+      "bytes": 1160805,
+      "pages": 16,
+      "kind": "study-or-reference",
+      "warrant_coverage": "All-way stop A–E",
+      "criterion_word_pages": [
+        4,
+        5,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "10141",
+      "district": "East",
+      "download_name": "300 South 1100 East Traffic Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10141",
+      "sha256": "5fdad957ec0cf95072d00291b4b2f2d1ce659696ba9bdf4ec3cc531b9db313d1",
+      "bytes": 1079932,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "10142",
+      "district": "East",
+      "download_name": "Provost Elementary Crosswalk Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10142",
+      "sha256": "cbd21e7294479cd8cd4ddd2bf9938212210ce62bec4c819a624d6c2e30694f0a",
+      "bytes": 2298153,
+      "pages": 22,
+      "kind": "study-or-reference",
+      "warrant_coverage": "School-crosswalk criteria",
+      "criterion_word_pages": [
+        3,
+        5,
+        6,
+        12,
+        13,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "id": "10143",
+      "district": "East",
+      "download_name": "Spring Creek Elementary Crosswalk Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10143",
+      "sha256": "9919fb227fd48a7ed5c5a7e915260df76975913185666769226fba9ac7a60cd1",
+      "bytes": 2188032,
+      "pages": 18,
+      "kind": "study-or-reference",
+      "warrant_coverage": "School-crosswalk criteria",
+      "criterion_word_pages": [
+        3,
+        5,
+        6,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "id": "10115",
+      "district": "West",
+      "download_name": "2026.02.19 West District Mtg - preparedness, Epic, Econ Dev, streets Sunset, rezone Lakewood, traffic studies.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10115",
+      "sha256": "e29e7db1ba9f38e663fa1e4066ce50f8b9f87c4faa805fa0ae2ab86b07c68f82",
+      "bytes": 14871621,
+      "pages": 34,
+      "kind": "meeting-deck",
+      "warrant_coverage": "No formal warrant table located",
+      "criterion_word_pages": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "9104",
+      "district": "West",
+      "download_name": "W District Mtg Slides 5.6.26.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/9104",
+      "sha256": "82b66929414786d181cb1be6dd527fa5745070260a272fd763eb33a473b0c14f",
+      "bytes": 11505932,
+      "pages": 95,
+      "kind": "meeting-deck",
+      "warrant_coverage": "Repeats Lakeshore/1280 N and Lakeshore/Bulldog scoring; 1560 S speed study",
+      "criterion_word_pages": [
+        18,
+        23,
+        28,
+        33,
+        38,
+        43
+      ]
+    },
+    {
+      "id": "10403",
+      "district": "West",
+      "download_name": "West District Mtg slides 9.2.26.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10403",
+      "sha256": "99cb8c033867ca5356144cee570e449159d747e94cf1a4ef239a11e448aa327f",
+      "bytes": 36063578,
+      "pages": 74,
+      "kind": "meeting-deck",
+      "warrant_coverage": "Repeats Sunset View/Shoreline school-crossing study; 1600 W speed study",
+      "criterion_word_pages": [
+        18,
+        20,
+        21,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "10852",
+      "district": "West",
+      "download_name": "W District Mtg slides 11.18.26.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10852",
+      "sha256": "4a90db1e82a8606499d22bdc1d28b37e63da517171e8188c9bf1509ff91e85e9",
+      "bytes": 5478599,
+      "pages": 27,
+      "kind": "meeting-deck",
+      "warrant_coverage": "No formal warrant finding located",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1841",
+      "district": "West",
+      "download_name": "2023.09 2050 W Traffic Study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1841",
+      "sha256": "044a82d234b798e1a1a2b7904c2a1a73bf037de6648d5a91ec6c2f2cd3907907",
+      "bytes": 2405306,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1843",
+      "district": "West",
+      "download_name": "2024.03 1020 S Traffic Study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1843",
+      "sha256": "2fb583824bede1d1cc4aa951f13469f92aa14448c5caf089c35d6763e25ebfd0",
+      "bytes": 1426527,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1842",
+      "district": "West",
+      "download_name": "2024.02 2671 W Center St Traffic Study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1842",
+      "sha256": "7080ecdf21ab8977529478a6016364622884d4391f315203967e20bbde47153f",
+      "bytes": 1357096,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1844",
+      "district": "West",
+      "download_name": "2024.04 500 W 1200 S Traffic Study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1844",
+      "sha256": "5cee77c62f9472c00583361cbb7ebbff890c970337c307e77063a5960c312fd0",
+      "bytes": 1309255,
+      "pages": 13,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1845",
+      "district": "West",
+      "download_name": "2024.10 560 South 2470 West Intersection Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1845",
+      "sha256": "24d6f52e41963aee2e27584c38888faebd0c29c31e85e330c119e4a50da17249",
+      "bytes": 695262,
+      "pages": 16,
+      "kind": "study-or-reference",
+      "warrant_coverage": "All-way stop A–E",
+      "criterion_word_pages": [
+        4,
+        5,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "1846",
+      "district": "West",
+      "download_name": "2024.10 560 South 2470 West Intersection Weekend Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1846",
+      "sha256": "efbd99221a0521da1fab7fd8dcdfc1d229ccf3cbfb60c04fdc8eb90bdc615685",
+      "bytes": 695015,
+      "pages": 16,
+      "kind": "study-or-reference",
+      "warrant_coverage": "All-way stop A–E",
+      "criterion_word_pages": [
+        4,
+        5,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "1847",
+      "district": "West",
+      "download_name": "2024.10 890 South 1100 West Intersection Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1847",
+      "sha256": "fbafd6ead88dffdc0ca170931a29dd2a214b64f1eb41be1f8fc045d9d7e9b3e7",
+      "bytes": 1543065,
+      "pages": 16,
+      "kind": "study-or-reference",
+      "warrant_coverage": "All-way stop A–E",
+      "criterion_word_pages": [
+        4,
+        5,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "9100",
+      "district": "West",
+      "download_name": "1560 South Traffic Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/9100",
+      "sha256": "4f2212ed1e05aa8839ef2c6b94bc8c76433f1e9a466a071b66d6200cb5cc6afe",
+      "bytes": 1421529,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "9101",
+      "district": "West",
+      "download_name": "Lakeshore Drive 1280 North Crosswalk Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/9101",
+      "sha256": "46250b2c6599176f5f8110f403f66b28650d0f5f7575ad0dbb06746eab8b0b07",
+      "bytes": 1351120,
+      "pages": 16,
+      "kind": "study-or-reference",
+      "warrant_coverage": "Marked-crosswalk seven-factor scoring",
+      "criterion_word_pages": [
+        5,
+        10,
+        15
+      ]
+    },
+    {
+      "id": "9102",
+      "district": "West",
+      "download_name": "Lakeshore Drive Bulldog Lane Crosswalk Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/9102",
+      "sha256": "a6df87727889a9fea1f30f134e29adc9d8b2c8f425da615058661e02ba4f1993",
+      "bytes": 1343071,
+      "pages": 16,
+      "kind": "study-or-reference",
+      "warrant_coverage": "Marked-crosswalk seven-factor scoring",
+      "criterion_word_pages": [
+        5,
+        10,
+        15
+      ]
+    },
+    {
+      "id": "10415",
+      "district": "West",
+      "download_name": "1600 West Traffic Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10415",
+      "sha256": "2a8f99e8ba373712d70d3ef1ddcc87be1f09ab5f2b486dbe57f929ed9e0db1f4",
+      "bytes": 721720,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "10416",
+      "district": "West",
+      "download_name": "Sunset View Elementary Crosswalk Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10416",
+      "sha256": "2b78ecf7f0125437a4000cecec254a70848e671bc3b3024f8e510551e7d20498",
+      "bytes": 1270298,
+      "pages": 17,
+      "kind": "study-or-reference",
+      "warrant_coverage": "School crossing; reduced-speed-zone removal recommendation",
+      "criterion_word_pages": [
+        3,
+        5,
+        6,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "10117",
+      "district": "Northwest",
+      "download_name": "2026.03.09 NW District Mtg - Provo River Trail, grant, Carterville twin homes, 2026 leadership, updates.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10117",
+      "sha256": "a06a0c2ecfb057aae5b540469c4fe73c000905638dcc1b039c5dff859eaec64f",
+      "bytes": 14839925,
+      "pages": 47,
+      "kind": "meeting-deck",
+      "warrant_coverage": "No formal warrant finding located",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "9454",
+      "district": "Northwest",
+      "download_name": "NW District Mtg Slides 6.3.26.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/9454",
+      "sha256": "889fd7981a944e8ad523a8440319917a5c764f00c0e6094f2968f93e2257f6d7",
+      "bytes": 35656362,
+      "pages": 100,
+      "kind": "meeting-deck",
+      "warrant_coverage": "No formal traffic-warrant finding located",
+      "criterion_word_pages": [
+        20
+      ]
+    },
+    {
+      "id": "10500",
+      "district": "Northwest",
+      "download_name": "NW District Mtg Slides 9.16.26.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10500",
+      "sha256": "c7cdb798ce44c0290af4fb7d8910ffb656e6d85f5bb310614b7124bc2de445b0",
+      "bytes": 6261261,
+      "pages": 24,
+      "kind": "meeting-deck",
+      "warrant_coverage": "No formal traffic-warrant finding located",
+      "criterion_word_pages": [
+        18
+      ]
+    },
+    {
+      "id": "10905",
+      "district": "Northwest",
+      "download_name": "NW District Mtg slides 12.2.26.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10905",
+      "sha256": "d05db085370f1a1c39d383d69b1cd2becfa93b8a263cb9a1b6d603a8ce8af619",
+      "bytes": 42644046,
+      "pages": 68,
+      "kind": "meeting-deck",
+      "warrant_coverage": "Repeats both December 2 Northwest studies",
+      "criterion_word_pages": [
+        8,
+        9,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "1852",
+      "district": "Northwest",
+      "download_name": "2023.12 Carterville Rd Traffic Study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1852",
+      "sha256": "e590ddeadce769631fd8ac0b129e0e2fc24fd0602592dc89244fda6a8ca17c21",
+      "bytes": 2242051,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1853",
+      "district": "Northwest",
+      "download_name": "2024.01 1450 N 300 W Traffic Study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1853",
+      "sha256": "0711c59ff3e75dc035f9d9ff5cff55f84daa208c297577b2a84e93d51371d739",
+      "bytes": 1131571,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1851",
+      "district": "Northwest",
+      "download_name": "2023.10 1460 N Jordan Ave intersection.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1851",
+      "sha256": "e53c93dff3778b03cd540499ae79793704179786bcfc6aebae561a4a7416a9fa",
+      "bytes": 340069,
+      "pages": 2,
+      "kind": "study-or-reference",
+      "warrant_coverage": "Photographs only; no warrant calculation",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1854",
+      "district": "Northwest",
+      "download_name": "2024.02 1975 N Traffic Study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1854",
+      "sha256": "2efbfde25993e2385b4a1c255eb1b94899fac4ae99700af154f1bfafff572384",
+      "bytes": 1267664,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1857",
+      "district": "Northwest",
+      "download_name": "2024.05 Provo River Bridge and Trail.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1857",
+      "sha256": "8bd690554ab323d09c7d5678cb646247b2063fd1dd86c2ad50a0a3d7df451c88",
+      "bytes": 7528004,
+      "pages": 30,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "4042",
+      "district": "Northwest",
+      "download_name": "2025 - 1750 West Traffic Study Presentation_202503061534448494.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/4042",
+      "sha256": "634cb085663e6856d318cf0c52fed9f331c671f3c303d37c5998e2fef35248d7",
+      "bytes": 1336450,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "6804",
+      "district": "Northwest",
+      "download_name": "2025 - 1460 North 1500 West Intersection Study Presentation_2.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/6804",
+      "sha256": "94dd655b96db8910b039c3399d22924255749b7dd27663cf8c707ff56a954cde",
+      "bytes": 1453449,
+      "pages": 17,
+      "kind": "study-or-reference",
+      "warrant_coverage": "All-way stop A–E",
+      "criterion_word_pages": [
+        4,
+        5,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "10914",
+      "district": "Northwest",
+      "download_name": "500 North Traffic Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10914",
+      "sha256": "373138a9586df6ca396219ef6633210136c78a0cc056496097a796763d223208",
+      "bytes": 1131619,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "Crosswalk/turn-lane recommendation; no warrant calculation",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "10913",
+      "district": "Northwest",
+      "download_name": "1460 North 1500 West Intersection Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10913",
+      "sha256": "312cc75c1a77cf60e5587b41999cafc417d82723fe55d398f14a1b793a915389",
+      "bytes": 930372,
+      "pages": 13,
+      "kind": "study-or-reference",
+      "warrant_coverage": "All-way stop A–E",
+      "criterion_word_pages": [
+        4,
+        5,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "10119",
+      "district": "Central",
+      "download_name": "2026.03.23 Central District Mtg - traffic signals, preparedness, rentals, Provo Towne Centre, elections, noise.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10119",
+      "sha256": "3f10c0ac9f457fc043155bed672b33cca4cffb7062d03148c607f10ba168a757",
+      "bytes": 8386571,
+      "pages": 45,
+      "kind": "meeting-deck",
+      "warrant_coverage": "700 E/800 N signal W1–W9; 500 N/Freedom existing-signal upgrade, no new warrant table",
+      "criterion_word_pages": [
+        3,
+        10,
+        11,
+        16
+      ]
+    },
+    {
+      "id": "9620",
+      "district": "Central",
+      "download_name": "C District Mtg slides 6.17.26.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/9620",
+      "sha256": "b901e7653fbe9928943b845a472c112201b102353a68c758cbc36bddb91aa7bf",
+      "bytes": 65808571,
+      "pages": 53,
+      "kind": "meeting-deck",
+      "warrant_coverage": "No formal warrant finding located",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "10549",
+      "district": "Central",
+      "download_name": "C District Mtg slides 9.30.26.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10549",
+      "sha256": "e3e170323c30a7cf008474e9fad361c1b8a213d03de95c9df7abb3af2a17700f",
+      "bytes": 70338388,
+      "pages": 79,
+      "kind": "meeting-deck",
+      "warrant_coverage": "Summaries: 800 N W4; four scored crosswalks; Franklin and Provo Peaks school crossings",
+      "criterion_word_pages": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        15
+      ]
+    },
+    {
+      "id": "1863",
+      "district": "Central",
+      "download_name": "2023.11 100 N 500 W-900 W traffic study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1863",
+      "sha256": "7fbc554e7f1507ee3c6482f7e8ef00ab13168e64420f5c650dafdb40bae641ec",
+      "bytes": 1182991,
+      "pages": 12,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1864",
+      "district": "Central",
+      "download_name": "2024.02 200 E 200 S Traffic Study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1864",
+      "sha256": "b44546e1880616fd409d947edefa0ae7fa9d31a447b910114e5410635ba73099",
+      "bytes": 1148635,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1865",
+      "district": "Central",
+      "download_name": "2024.02 500 S 550 E Traffic Study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1865",
+      "sha256": "2b321d39f10455ec820a9d77ae0e7d2d5186592d071f5c9858e08a09f1b70726",
+      "bytes": 952273,
+      "pages": 10,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1867",
+      "district": "Central",
+      "download_name": "2024.04 500 W 1200 S Traffic Study (1).pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1867",
+      "sha256": "5cee77c62f9472c00583361cbb7ebbff890c970337c307e77063a5960c312fd0",
+      "bytes": 1309255,
+      "pages": 13,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1868",
+      "district": "Central",
+      "download_name": "2024.06 560 N 900 E Crosswalk.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1868",
+      "sha256": "295d31cda623344586703eeea9437a0f4d7e5666cd8927a24683d41890144a80",
+      "bytes": 3429322,
+      "pages": 13,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1866",
+      "district": "Central",
+      "download_name": "2024.03 750 S 500 W Traffic Study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1866",
+      "sha256": "a83c2cf0022b20f84a6f240bed24a9a36ceb7f424b6bb96eec3011ed34f5a879",
+      "bytes": 938547,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1869",
+      "district": "Central",
+      "download_name": "2024.09 800 E Traffic Study.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1869",
+      "sha256": "2775ef3a9ac7b9e7f1eab8c1790744493864a749836f1785e64eac781469532b",
+      "bytes": 4490192,
+      "pages": 15,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "1871",
+      "district": "Central",
+      "download_name": "2024.06 Provo River Bridge and Trail.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/1871",
+      "sha256": "b68e96c7d0620c155cf1b178cbba3cc325965397bb1df61888cc98dc13ced30c",
+      "bytes": 7619335,
+      "pages": 30,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "4566",
+      "district": "Central",
+      "download_name": "2025 - 100 South 1000 West Intersection Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/4566",
+      "sha256": "70ddd8be7955920fe40b2f483f0ad0ab6cdc9cc10f6e3c334c827e0b89442e8d",
+      "bytes": 1223162,
+      "pages": 12,
+      "kind": "study-or-reference",
+      "warrant_coverage": "Minor-road stop: four grounds",
+      "criterion_word_pages": [
+        4,
+        9,
+        11
+      ]
+    },
+    {
+      "id": "5247",
+      "district": "Central",
+      "download_name": "2025.05 700 East Traffic Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/5247",
+      "sha256": "20e2f518ab4548ced5ced4fbb389543cb42986c0111ab2da41cd5a11286d53e3",
+      "bytes": 1117080,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "Future reduced-speed-school-zone study proposed; no result",
+      "criterion_word_pages": [
+        10
+      ]
+    },
+    {
+      "id": "10576",
+      "district": "Central",
+      "download_name": "100 South 500 West to 900 West Traffic Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10576",
+      "sha256": "4c1263330ab30f6265b05c82549105917038cdb00ea3f03031a710d4dea295c1",
+      "bytes": 1164705,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "10581",
+      "district": "Central",
+      "download_name": "350 North 600 East Traffic Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10581",
+      "sha256": "8a82e5d602a670e47b65ca6f9f5aa418942a3afc92ec7d50c0a6236cc9f0b2a8",
+      "bytes": 1132654,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "No explicit formal warrant finding located; retain as study/reference",
+      "criterion_word_pages": []
+    },
+    {
+      "id": "10582",
+      "district": "Central",
+      "download_name": "800 North Traffic Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10582",
+      "sha256": "06636fdf49c0f1b54758e6979cd2428119d0e5ad6e679036834e0f78fea78eb3",
+      "bytes": 1156249,
+      "pages": 11,
+      "kind": "study-or-reference",
+      "warrant_coverage": "Signal W4 positive finding only",
+      "criterion_word_pages": [
+        9
+      ]
+    },
+    {
+      "id": "10578",
+      "district": "Central",
+      "download_name": "200 North 400 East Crosswalk Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10578",
+      "sha256": "c745f6efed6b8ea55e1cbcb01c66192e604a5a34e1f791db60dbde02f2690405",
+      "bytes": 1114808,
+      "pages": 12,
+      "kind": "study-or-reference",
+      "warrant_coverage": "Marked-crosswalk seven-factor scoring",
+      "criterion_word_pages": [
+        4,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "10579",
+      "district": "Central",
+      "download_name": "200 North 900 West Crosswalk Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10579",
+      "sha256": "cd01a404b9cae329eeccdfc86862bde710d5370e0bcefa2784e5be3b45b52465",
+      "bytes": 587917,
+      "pages": 12,
+      "kind": "study-or-reference",
+      "warrant_coverage": "Marked-crosswalk seven-factor scoring",
+      "criterion_word_pages": [
+        4,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "10577",
+      "district": "Central",
+      "download_name": "100 West 400 North Crosswalk Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10577",
+      "sha256": "1868c6bd91c86592a6176ef0c2ab84c0ca63010ea3b6c8e4b18d05ef516cbc4d",
+      "bytes": 1204832,
+      "pages": 12,
+      "kind": "study-or-reference",
+      "warrant_coverage": "Marked-crosswalk seven-factor scoring",
+      "criterion_word_pages": [
+        4,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "10580",
+      "district": "Central",
+      "download_name": "300 North Freedom Boulevard Crosswalk Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10580",
+      "sha256": "e934100ad9c1da9a6a0ec2d5749850a2b606b411497899b2af77f93044fa1e75",
+      "bytes": 1915261,
+      "pages": 12,
+      "kind": "study-or-reference",
+      "warrant_coverage": "Marked-crosswalk seven-factor scoring",
+      "criterion_word_pages": [
+        4,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "10583",
+      "district": "Central",
+      "download_name": "Franklin Elementary Crosswalk Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10583",
+      "sha256": "c604b661417b0e5880839262afffc36f49078606547916cc05c98b55602a7b3a",
+      "bytes": 520634,
+      "pages": 18,
+      "kind": "study-or-reference",
+      "warrant_coverage": "School-crosswalk criteria",
+      "criterion_word_pages": [
+        3,
+        5,
+        6,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "10584",
+      "district": "Central",
+      "download_name": "Provo Peaks Elementary Crosswalks Study Presentation.pdf",
+      "url": "https://www.provo.gov/DocumentCenter/View/10584",
+      "sha256": "103bb6c9c0b268e70bf1e09656e664584f659eaff31e4a24ed2a8fe5dec070c3",
+      "bytes": 603785,
+      "pages": 12,
+      "kind": "study-or-reference",
+      "warrant_coverage": "School-crosswalk criteria",
+      "criterion_word_pages": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        11
+      ]
+    }
+  ],
+  "official_downloads": [
+    {
+      "source_key": "F23-2B",
+      "url": "https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/Chapter2b.pdf",
+      "retrieved": "2026-12-04",
+      "sha256": "730bc0a4b6f7a52916646d0b8fa6f3b50d0652d30de24cfed1a0f56fb986bebd",
+      "bytes": 2080054
+    },
+    {
+      "source_key": "F23-4",
+      "url": "https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/part4.pdf",
+      "retrieved": "2026-12-04",
+      "sha256": "3422038fc883491285bd32213fa40173f87b6667b2defed0a535411a0a0141d0",
+      "bytes": 1726232
+    },
+    {
+      "source_key": "F25-2B",
+      "url": "https://mutcd.fhwa.dot.gov/pdfs/11th_Editionr1/Chapter2br1.pdf",
+      "retrieved": "2026-12-04",
+      "sha256": "eafd9215b97da9f681fcc1bdb8ee31d36ef4ec340a15a0d28c8239f77a2ecd54",
+      "bytes": 3907454
+    },
+    {
+      "source_key": "F25-4",
+      "url": "https://mutcd.fhwa.dot.gov/pdfs/11th_Editionr1/part4r1.pdf",
+      "retrieved": "2026-12-04",
+      "sha256": "bd427184b2f0bf95d3474dfcb1c568744a246713b4f334aa630379890eddf6fc",
+      "bytes": 3690965
+    },
+    {
+      "source_key": "UT-S",
+      "url": "https://drive.google.com/file/d/1zGP376Yz1-55LFCy6tn_B4gy-YGCQZSX/view",
+      "retrieved": "2026-12-04",
+      "sha256": "0210aaf9ea4e8ce3cc898c543a3bc506e6ddef33a9fb575101a5b063d28d003e",
+      "bytes": 5343058
+    },
+    {
+      "source_key": "UT-C",
+      "url": "https://drive.google.com/file/d/17D5SjKkCrFNRYWLul9ney-1gpHBjwpZR/view",
+      "retrieved": "2026-12-04",
+      "sha256": "93a384866cc0792ee8187148a21ae0c2a7c5848e982b4dbf9bc3dc58a57ee5d0",
+      "bytes": 206817
+    },
+    {
+      "source_key": "UT-G",
+      "url": "https://drive.google.com/file/d/1seJg_dI1jOdi7TwrwZUmFQhXhQ7oJMv3/view",
+      "retrieved": "2026-12-04",
+      "sha256": "0ba532eeaab79c418d0d275f61d3771af8a33919aa05deeed2481c0d3e4a809f",
+      "bytes": 732315
+    }
+  ]
+}

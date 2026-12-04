@@ -6,5 +6,7 @@
 - [Datasets](datasets/README.md) explains product scope and where definitions live.
 - [Decisions](decisions/README.md) records reviewed interpretation and publication choices.
 - [History](history/README.md) preserves completed migrations and verification evidence.
+- [Provo traffic warrants](research/provo-traffic-warrants.md) records official definitions, presentation findings and their history; the [source inventory](research/provo-traffic-study-inventory.md) defines its coverage.
+- [Traffic-warrant data feasibility](research/traffic-warrant-data-feasibility.md) maps each criterion to available evidence, including Streets Watch reports, and proposes confidence, urgency and intervention assessments.
 
 Use the [scripts index](../scripts/README.md) to run a task. Private receipts remain outside tracked documentation.

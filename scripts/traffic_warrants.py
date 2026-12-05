@@ -14,6 +14,7 @@ from danger_zones.road_segments import encoded, digest
 from danger_zones.warrant_data import checked_input, ledger, sites_and_membership, burden, reviewed_context, sha
 from danger_zones.warrant_rules import evaluate, months_before
 from danger_zones.warrant_validation import replay
+from danger_zones.warrant_screening import study_screening
 from scripts.build_catalog import checked_package, download_zip
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -87,6 +88,7 @@ def prepare(receipt_path, output, version='1.0.0', previous=None):
         # A site-specific review can establish this prerequisite through evidence intake.
         assessments=[evaluate(rule,rows,end,base) for rule in rules['rules'] if not rule['historicalOnly'] and
                      (prop['siteType'] in rule['siteTypes'] or prop['siteType']=='intersection' and bool({'approach','crossing'} & set(rule['siteTypes'])))]
+        study_candidates=study_screening(rules['rules'],assessments,rows,end,prop,base)
         profile=burden(rows,end)
         supported={r['ruleId'] for r in assessments if r['componentStatus']=='met'}
         candidates={r['ruleId'] for r in assessments if any(b.get('screeningThresholdReached') for b in r['branches'])}
@@ -95,11 +97,12 @@ def prepare(receipt_path, output, version='1.0.0', previous=None):
                               not (prop['control']=='signal-roster' and r['intervention'] in ('traffic-signal','all-way-stop','minor-road-stop','yield'))})
         history=[{'asOfExclusive':months_before(end,n).isoformat(),**burden(rows,months_before(end,n).isoformat())} for n in range(60,-1,-1)]
         families={r['id']:r['evidenceFamily'] for r in rules['rules']}
-        prop.update(profile=profile,priority=tier,interventions=interventions,supportedCriteria=len(supported),candidateCriteria=len(candidates),
+        prop.update(studyInterventions=sorted({c['intervention'] for c in study_candidates}),studyCandidateCount=len(study_candidates),
+                    profile=profile,priority=tier,interventions=interventions,supportedCriteria=len(supported),candidateCriteria=len(candidates),
                     supportedGrounds=len({families[k] for k in supported}),candidateGrounds=len({families[k] for k in candidates}),detailShard=shard(sid),
                     studyIds=studies_by_site.get(sid,[]))
         shards[shard(sid)][sid]={'siteId':sid,'asOfExclusive':end,'assessments':assessments,'profile':profile,'priority':tier,
-                              'history':history,'studyIds':prop['studyIds'],'inputEvidence':refs,
+                              'studyCandidates':study_candidates,'history':history,'studyIds':prop['studyIds'],'inputEvidence':refs,
                               'connectedSegmentIds':prop['segmentIds'],'coverage':receipt['coverage']}
         status_counts.update(r['status'] for r in assessments);priority_counts[tier]+=1
     # Public evidence is a strict allowlist, not a dump of source person/vehicle records.

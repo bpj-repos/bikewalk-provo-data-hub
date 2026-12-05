@@ -31,7 +31,19 @@ class WarrantPackageTests(unittest.TestCase):
                 if not key.startswith('assessments-'):continue
                 for sid,detail in json.loads(value).items():
                     self.assertIn(sid,ids)
+                    for candidate in detail.get('studyCandidates',[]):
+                        self.assertIn(candidate['confidence'],('high','moderate','low'))
+                        evidence=candidate['evidence']
+                        self.assertEqual(evidence['assigned'],len(evidence['assignedIds']))
+                        self.assertEqual(evidence['possibleAdditional'],len(evidence['possibleIds']))
+                        self.assertTrue(set(evidence['assignedIds']+evidence['possibleIds'])<=crashes)
+                        self.assertTrue(candidate['questions'])
+                        self.assertTrue(candidate['confidenceReason'])
                     for a in detail['assessments']:
+                        for b in a.get('screeningBranches',[]):
+                            self.assertEqual(b['margin'],b['assigned']-b['threshold'])
+                            expected='reached' if b['assigned']>=b['threshold'] else 'possible' if b['assigned']+b['possibleAdditional']>=b['threshold'] else 'below'
+                            self.assertEqual(b['status'],expected)
                         self.assertIn(a['ruleId'],rule_ids)
                         self.assertIn(a['status'],('met','not_met','unknown','not_applicable'))
                         for b in a['branches']:

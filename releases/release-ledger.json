@@ -1,1 +1,572 @@
-{"approved":[{"dataset":"safe-routes-to-school","sha256":"05c1be8022b547c2f4f4aaae4758582f4340da1c7cfec041302cf6a7a506ab1c","version":"1.0.0"},{"dataset":"safe-routes-to-school","sha256":"aae54af7a1d4cfa9cb253512d7ab058b30aa329f05fa880286600626e6ff0c78","version":"1.1.0"},{"dataset":"annual-at-crash-aggregates","sha256":"af08b4fb7b7a9264a160d555341bab8fc791d26513de8c9933eb75574f8e1d19","version":"1.0.0"},{"dataset":"annual-motor-vehicle-crashes-without-nonmotorists","sha256":"909f7b37b708b434a7e301bd07d223769895c8c2b5ece46d52316ba98a8ab35e","version":"1.0.0"},{"dataset":"provo-active-transportation-fatal-crashes","sha256":"fcc243f1d113810bd8b7180a3f8283008f73b7986e9f3212afb565352cec1a58","version":"1.0.0"},{"dataset":"provo-active-transportation-fatal-crashes","sha256":"122e4f56a86b0a94f21eccbced54904754522493d1caa57f7a92a5f2623e73b0","version":"1.1.0"},{"dataset":"provo-active-transportation-incident-map","sha256":"e9fdbe0101380792235c2ff1c43bccf0645c220730cf6d0ab12e8f403ea9df8e","version":"1.0.0"},{"dataset":"safe-routes-to-school","sha256":"f651204769e1467f01149996212af4f1a368165fa74ca13d34bf48ede083d83c","version":"1.2.0"},{"dataset":"safe-routes-to-school","sha256":"fe827332f970f636d0b6ee4f3760ff10f9c6c8238f88a525ce269ae0469190c4","version":"1.3.0"},{"dataset":"annual-at-crash-aggregates","sha256":"cc215368c2041c2ed591e4eb014493d710e639a5e32dccf6f8811ed044b0fcf2","version":"1.1.0"},{"dataset":"provo-bicycle-traffic-stress","sha256":"fa704cf166a895cc4e829ec144f5e6701b9802ac523d0729a44e3c88c8b761f1","version":"1.0.0"},{"dataset":"salt-lake-city-annual-at-crash-aggregates","sha256":"ed2f26d5f1a075369fb75ff8b816d4106363fc7f866af9ceccd4878a1198f57c","version":"1.0.0"},{"dataset":"midvale-annual-at-crash-aggregates","sha256":"3d23af7d524c14786fa2d0f79b8bb4c9139d68d7b203da2785a6d6b1dfd6865e","version":"1.0.0"},{"dataset":"west-valley-city-annual-at-crash-aggregates","sha256":"5ffa15e72e4a5d8316c893af1bd93b03c459be1ee9a6b6168e429dfc0cf04338","version":"1.0.0"},{"dataset":"logan-annual-at-crash-aggregates","sha256":"a6d1f97bf5d49fc530f4f3c9e4a68ee81eb77ba32c844100fdac5459563633bb","version":"1.0.0"},{"dataset":"provo-annual-at-crash-aggregates","sha256":"8e1d589ff794fb88e9a36119ee146ec27c8d97a2eea5c319cdfef331ae220d18","version":"1.0.0"},{"dataset":"ogden-annual-at-crash-aggregates","sha256":"f1b68d7882d8b94eb7adc4b2d855ba0c2ae3f4a33cd3645b56b0dac3ce1edda6","version":"1.0.0"},{"dataset":"kearns-annual-at-crash-aggregates","sha256":"0ed5c22244923272f55f8fe34c3278ff74aef80044c7faa4e112252bb902c7b3","version":"1.0.0"},{"dataset":"clearfield-annual-at-crash-aggregates","sha256":"ad5e3a70f5c455f782382bd22abbf5111d66a92704cc62b4bbc8b5da04e1f580","version":"1.0.0"},{"dataset":"taylorsville-annual-at-crash-aggregates","sha256":"607c869658ff9fba7d67b7c416e5a2e01602358aca736464341c815dc422adae","version":"1.0.0"},{"dataset":"st-george-annual-at-crash-aggregates","sha256":"169d05bee8e2741e606dc6f6d136600ff8121064e0b2b3222d528936a906577c","version":"1.0.0"},{"dataset":"west-jordan-annual-at-crash-aggregates","sha256":"a2bfa957c61da9ff84775431cd13b49a343d1b7d9443c05b5bda146c81459c25","version":"1.0.0"},{"dataset":"layton-annual-at-crash-aggregates","sha256":"857d1030f3d1691f3cc156409338632da468fc3d9512b2a5c22545676df77279","version":"1.0.0"},{"dataset":"sandy-annual-at-crash-aggregates","sha256":"6bc5eab06c74c67f71c481584af07504c1c3e03bde729e92a0b5e5ad58ffcebf","version":"1.0.0"},{"dataset":"bountiful-annual-at-crash-aggregates","sha256":"9a4edbd053458b11cfedbf11ec5e55a45c894e36b29556060503dbc18e43bb0b","version":"1.0.0"},{"dataset":"millcreek-annual-at-crash-aggregates","sha256":"efbf45ee76e41285469dfc551a6b530d426842f344e59c0c09d57dcba73ab8d5","version":"1.0.0"},{"dataset":"murray-annual-at-crash-aggregates","sha256":"121461a56ff36425790d4b19d5bfdd2cb5729aeb2f3b0a71827cc66280bc423c","version":"1.0.0"},{"dataset":"orem-annual-at-crash-aggregates","sha256":"f0f3611a96e7632aa1388299f2f214a9783ec328e6406596276c5d7e161fbc3c","version":"1.0.0"},{"dataset":"lehi-annual-at-crash-aggregates","sha256":"83e551116eaf045edda4087ac6dcb34b679c566d6d07c881440482f56ccc4e02","version":"1.0.0"},{"dataset":"springville-annual-at-crash-aggregates","sha256":"73a9245c6c1ec6d3865cef045fcc100429d50d9f0895ce07ca1d514e24cccfdb","version":"1.0.0"},{"dataset":"spanish-fork-annual-at-crash-aggregates","sha256":"1b920cea9126779b0f1c7b8f22925388a81de511f78d7db3321784978bb37705","version":"1.0.0"},{"dataset":"south-jordan-annual-at-crash-aggregates","sha256":"fcebe4f5484cb5fc83808f2bcb3e58367ed51c0a7964096e870b1a7ae191c1e7","version":"1.0.0"},{"dataset":"south-salt-lake-annual-at-crash-aggregates","sha256":"265d929ce120ae5558ef22687ceb7bd6d173f79f0bfe80085e68123f9e075721","version":"1.0.0"},{"dataset":"springville-annual-at-crash-aggregates","sha256":"a0ac28030af174e78039e431463a1f7d7afb1bf09adc2668e14c1f3a2753dc13","version":"1.1.0"},{"dataset":"west-valley-city-annual-at-crash-aggregates","sha256":"325981326759d31414d6a5bc6ebc84a806b975669fbaa39330d414e9d27b3d6d","version":"1.1.0"},{"dataset":"salt-lake-city-annual-at-crash-aggregates","sha256":"862010c5b0d4d7ba896085be7916f41458833439e39df957fcfb08e99bd45c7e","version":"1.1.0"},{"dataset":"st-george-annual-at-crash-aggregates","sha256":"4ee0e1ad4199eaa1fd76292fdba42ba3ff9e1d4200933d09c2d79697d887da69","version":"1.1.0"},{"dataset":"provo-crash-street-membership","sha256":"c704827ea8286c9bc9d2d1f3dab02221f17d1382182e24a25411cd955b4a7598","version":"1.0.0"},{"dataset":"provo-crash-occurrence-time","sha256":"2752b89586b0627040d30fcbe9bcccf7ac7ef43165f10617f462786edbdda6bb","version":"1.0.0"},{"dataset":"provo-intersections","sha256":"e17fc8d183781e8f9ad07f9458bc03295106cef3909a45e3160effc9aec4816c","version":"1.0.0"},{"dataset":"provo-annual-at-crash-aggregates","sha256":"a948c7ff6ee6e14f2aff3bf5595f0c1b350fc0578c4bd4a2a94daa3e1ed60c44","version":"1.1.1"},{"dataset":"annual-at-crash-aggregates","sha256":"5c33ff980c4fa4da0993428f11c87c429e3bcc7e7ecd305d75fb4905a3d88dc3","version":"1.1.1"},{"dataset":"salt-lake-city-annual-at-crash-aggregates","sha256":"e3c96a9095517b8938414e40e965c75fcc60ff3e119429ec73aa714ac96d92c4","version":"1.1.1"},{"dataset":"west-valley-city-annual-at-crash-aggregates","sha256":"d48a16cd0259cb70efda65bd932ae004fb622acc2c768ec6d7916bb4187ba4c9","version":"1.1.1"},{"dataset":"bountiful-annual-at-crash-aggregates","sha256":"681f4e6f7315255c1c325f99ea19bd09b9acae10f18c13c5a53ffb6953e75a4d","version":"1.1.0"},{"dataset":"sandy-annual-at-crash-aggregates","sha256":"bfebaff430baaba093c626c846853728edfd1afb670433d97dabbc75f5b94c7b","version":"1.1.0"},{"dataset":"orem-annual-at-crash-aggregates","sha256":"299c64f976d899e855645af3c0e4b77bef647d9c782572975373b54017a55a18","version":"1.1.0"},{"dataset":"millcreek-annual-at-crash-aggregates","sha256":"ef3bb963f3893d895dc5389a54f02e30998e6170c335f0a5f0648b6ae182c238","version":"1.1.0"},{"dataset":"layton-annual-at-crash-aggregates","sha256":"0e851200dabbd7a5d948d612f829eebb4adda376a712913091c34af88d04fdc0","version":"1.1.0"},{"dataset":"south-salt-lake-annual-at-crash-aggregates","sha256":"6c3980139a4c5e466dc079dd45614af6c2bb1a8fc7e14693c4a21e1119e77215","version":"1.1.0"},{"dataset":"clearfield-annual-at-crash-aggregates","sha256":"d8493ad1d9dd90e0af294f7f9bfc4892ed7942ee95772d433abd5899f1336f15","version":"1.1.0"},{"dataset":"kearns-annual-at-crash-aggregates","sha256":"56fc638491811cb269fcdb8426f93a6c4b1104b89ebd9c4441e2dd84e8288307","version":"1.1.0"},{"dataset":"logan-annual-at-crash-aggregates","sha256":"4d9c4d8adacb2fc932dbe2bc0c1be5b4c506b409d26d62200b97c293894f2836","version":"1.1.0"},{"dataset":"south-jordan-annual-at-crash-aggregates","sha256":"920cc6973b13622a46f831eecb1a021cbc214dbee02a08078530355e7b148e97","version":"1.1.0"},{"dataset":"safe-routes-to-school","sha256":"ebe23b6bc175e91e74134249f8f8d0cf70ec78ba247a00f39c7a9ec5fd40c2d3","version":"1.3.1"},{"dataset":"provo-bicycle-traffic-stress","sha256":"37e2e608fd66fea74e4489d5516ef7e968a96810268b67fabb0143b84e4fb8e1","version":"1.1.0"},{"dataset":"provo-crash-occurrence-time","sha256":"792fed6e68c4687730ae1258b3b1092ea63bfc6d6590079d170af2a458910e9f","version":"1.1.0"},{"dataset":"provo-crash-street-membership","sha256":"cd6c4d3e73a675caa4330148773ece10a1817a5beaa9afcf83ce96c452e307a5","version":"1.1.0"},{"dataset":"provo-intersections","sha256":"55bb2313dab3e3999a88e5c3d4704f726830eb97a27edca90b58770f950ea93f","version":"1.1.0"},{"dataset":"provo-active-transportation-incident-map","sha256":"cc0992b6541e83137e64e0f8abd23650dbe47e5457b0bb2eefa00e17effc7a8c","version":"1.1.0"},{"dataset":"annual-at-crash-aggregates","sha256":"dee4609ddbb8a3b7ebe01671648c4896074591d5b29c4a1fd45edc4e41ad70a2","version":"1.1.2"},{"dataset":"provo-annual-at-crash-aggregates","sha256":"58aac04efb0480b88d1920a377fb9120101aa7053e15eb527591fa9820e69814","version":"1.1.2"},{"dataset":"provo-crash-street-membership","sha256":"2eb3c09a9ceb1429d9c0fa8b4e9465111a11d5d5ec06e538ae51e8129a6ed493","version":"1.1.1"},{"dataset":"provo-crash-occurrence-time","sha256":"9317514267b7e79a2735bf34b892fe5116a5e39f0053d1c9ced6d03891fcae7c","version":"1.1.1"},{"dataset":"provo-annual-at-crash-aggregates","sha256":"b1416c8e9b7e9c00a5b27a291a2a8e8bd3ba05b648ba8d8fba6519ff79a3b295","version":"1.1.3"},{"dataset":"annual-at-crash-aggregates","sha256":"0fbb71242b0711edf949ce4f0fbd3daa1f233ee184adb8f0a206ea0b69b37ee6","version":"1.1.3"},{"dataset":"provo-crash-street-membership","sha256":"161a6514089d1e0c6977ad6218769ce2e2d86aa3588fcb97cc42bebfe3338c43","version":"1.1.2"},{"dataset":"provo-crash-occurrence-time","sha256":"bcf4181b0a9542707357df66e811341b4f8761c14456297fe044c745d7019bf8","version":"1.1.2"},{"dataset":"provo-crash-street-membership","sha256":"9e7e18c2c960e8340f7df97d1f3760330a73200a2716c463d7a0d6884b031040","version":"1.1.3"},{"dataset":"provo-crash-occurrence-time","sha256":"ee92cf782c894c28c1504b9a881e6106863e31a73f2b8fb62ce0b7281e403ea2","version":"1.1.3"},{"dataset":"provo-crash-road-segments","sha256":"dc1d88b7a79435697b1b0c0fe9daf032a212de4365cc3abbeefeb403f5b54573","version":"1.0.0"},{"dataset":"provo-crash-street-membership","sha256":"9c371a7721e195b81973d6b553a3795e41fe4f7f34e44aeb56c726cbb9a35e01","version":"1.2.0"},{"dataset":"provo-crash-occurrence-time","sha256":"e2e3c24701ca6df64bafe8a0e15315dcd31a33584af091cbec37fb75983046ae","version":"1.2.0"},{"dataset":"provo-crash-road-segments","sha256":"f492b7205e51c9d3467f6a0840cb62d18ae964134532af107a1c06d37366c7c3","version":"1.1.0"},{"dataset":"provo-crash-road-segments","sha256":"0c298a195e7cdc5fa2ebeb502a7b2118fdec25912a204df345952f9d02f91f70","version":"1.2.0"},{"dataset":"provo-crash-street-membership","sha256":"37481c0e445ac4c1a273946b8561b7825b56146abb68c45cec02163c644acc57","version":"1.2.1"},{"dataset":"provo-crash-occurrence-time","sha256":"dd30680ab17357fee127679b6dbc5adbb938c42f7ed7ed73392c3000e8c18497","version":"1.2.1"},{"dataset":"provo-crash-road-segments","sha256":"7045d059b89188281d5f143f8e3be8446d293d9e22df3b17a29337c3fd6f9552","version":"1.3.0"},{"dataset":"provo-crash-street-membership","sha256":"8d9318e607abb1fdec1aa4d3337958779ca1918f609eb90c0359560f41de017b","version":"1.2.2"},{"dataset":"provo-crash-occurrence-time","sha256":"41b8a9a4645ed3515f7e56f5ed4dbb69a2ffbf9d7fb913a976c113e7081c2da3","version":"1.2.2"},{"dataset":"provo-crash-road-segments","sha256":"c7b94d19a4328e8fc14d0a9b71db1b7cdb4c21ef1538d576e555cdc3a99191a0","version":"1.4.0"},{"dataset":"provo-crash-street-membership","sha256":"57f9370844298f87f3afe9424184e8a40d141c0bf8b9313279e09c91aa2fc93e","version":"1.2.3"},{"dataset":"provo-crash-occurrence-time","sha256":"6253d30863bbc8e82f787bf314221e253336600667c339830d8ebaba49949a66","version":"1.2.3"},{"dataset":"provo-crash-road-segments","sha256":"375a582dc72dbeef3fc866d02e0a4e650b998d9617ae20c3e03cb426bb30ad61","version":"1.5.0"},{"dataset":"provo-crash-street-membership","sha256":"b7318aab932db15b18be4207aaf01d6b4c3d5bb3f28774b52304c6a060f8601a","version":"1.2.4"},{"dataset":"provo-crash-occurrence-time","sha256":"60be401fcc11d5e65a75f42b13b6b601216da492b3959a63144b57d6304819c1","version":"1.2.4"},{"dataset":"provo-crash-road-segments","sha256":"a540489bb77f11f731514b660a757785fb9326d3225ea25f3f45dedc4d8f3698","version":"1.6.0"},{"dataset":"provo-crash-street-membership","sha256":"f2a0c7029dfe64220361fceb6687c70ae3299e5eb413cb2847d32c7f1c35c9f1","version":"1.2.5"},{"dataset":"provo-crash-occurrence-time","sha256":"e6572d3a8281dc6808de9aceb4da8bec4df7d3eec557ac9c5a28c61c04c3bd00","version":"1.2.5"},{"dataset":"provo-crash-road-segments","sha256":"05a877831656f738da57b605540749e6f0ca081ef518bcfe1994f253b096f2dd","version":"1.7.0"},{"dataset":"provo-traffic-warrant-assessments","sha256":"4eccad6bd848f6978a924757b7944975f69897b84542e92e3a7c141379c00005","version":"1.0.0"},{"dataset":"provo-traffic-warrant-assessments","sha256":"084986d5227b03136bd33f8ac0630c99fe1a3654e9af94406237f5d9115d900d","version":"1.0.1"},{"dataset":"provo-traffic-warrant-assessments","sha256":"0ed48a4f3fcfb6207496f2f9504eee247eea826313c14e318645943de1bab4a2","version":"1.1.0"},{"dataset":"provo-traffic-warrant-assessments","sha256":"51851a57ee4401912cda5c13fcd00da3223977a57d8930c78cb52eb73e8f5248","version":"1.1.1"}],"publicCityReleases":[{"dataset":"springville-annual-at-crash-aggregates","version":"1.1.0"},{"dataset":"west-valley-city-annual-at-crash-aggregates","version":"1.1.0"},{"dataset":"salt-lake-city-annual-at-crash-aggregates","version":"1.1.0"},{"dataset":"st-george-annual-at-crash-aggregates","version":"1.1.0"},{"dataset":"salt-lake-city-annual-at-crash-aggregates","version":"1.1.1"},{"dataset":"west-valley-city-annual-at-crash-aggregates","version":"1.1.1"},{"dataset":"logan-annual-at-crash-aggregates","version":"1.1.0"},{"dataset":"kearns-annual-at-crash-aggregates","version":"1.1.0"},{"dataset":"clearfield-annual-at-crash-aggregates","version":"1.1.0"},{"dataset":"layton-annual-at-crash-aggregates","version":"1.1.0"},{"dataset":"sandy-annual-at-crash-aggregates","version":"1.1.0"},{"dataset":"bountiful-annual-at-crash-aggregates","version":"1.1.0"},{"dataset":"millcreek-annual-at-crash-aggregates","version":"1.1.0"},{"dataset":"orem-annual-at-crash-aggregates","version":"1.1.0"},{"dataset":"south-jordan-annual-at-crash-aggregates","version":"1.1.0"},{"dataset":"south-salt-lake-annual-at-crash-aggregates","version":"1.1.0"}],"retired":["provo-active-transportation-fatal-crashes","annual-motor-vehicle-crashes-without-nonmotorists"],"withdrawn":[{"dataset":"provo-active-transportation-incident-map","date":"2026-11-15","notice":"The bike-lane parking assessment was retired. Use the 1.0.0 incident map.","version":"1.1.0"}]}
+{
+  "approved": [
+    {
+      "dataset": "safe-routes-to-school",
+      "sha256": "05c1be8022b547c2f4f4aaae4758582f4340da1c7cfec041302cf6a7a506ab1c",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "safe-routes-to-school",
+      "sha256": "aae54af7a1d4cfa9cb253512d7ab058b30aa329f05fa880286600626e6ff0c78",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "annual-at-crash-aggregates",
+      "sha256": "af08b4fb7b7a9264a160d555341bab8fc791d26513de8c9933eb75574f8e1d19",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "annual-motor-vehicle-crashes-without-nonmotorists",
+      "sha256": "909f7b37b708b434a7e301bd07d223769895c8c2b5ece46d52316ba98a8ab35e",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "provo-active-transportation-fatal-crashes",
+      "sha256": "fcc243f1d113810bd8b7180a3f8283008f73b7986e9f3212afb565352cec1a58",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "provo-active-transportation-fatal-crashes",
+      "sha256": "122e4f56a86b0a94f21eccbced54904754522493d1caa57f7a92a5f2623e73b0",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "provo-active-transportation-incident-map",
+      "sha256": "e9fdbe0101380792235c2ff1c43bccf0645c220730cf6d0ab12e8f403ea9df8e",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "safe-routes-to-school",
+      "sha256": "f651204769e1467f01149996212af4f1a368165fa74ca13d34bf48ede083d83c",
+      "version": "1.2.0"
+    },
+    {
+      "dataset": "safe-routes-to-school",
+      "sha256": "fe827332f970f636d0b6ee4f3760ff10f9c6c8238f88a525ce269ae0469190c4",
+      "version": "1.3.0"
+    },
+    {
+      "dataset": "annual-at-crash-aggregates",
+      "sha256": "cc215368c2041c2ed591e4eb014493d710e639a5e32dccf6f8811ed044b0fcf2",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "provo-bicycle-traffic-stress",
+      "sha256": "fa704cf166a895cc4e829ec144f5e6701b9802ac523d0729a44e3c88c8b761f1",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "salt-lake-city-annual-at-crash-aggregates",
+      "sha256": "ed2f26d5f1a075369fb75ff8b816d4106363fc7f866af9ceccd4878a1198f57c",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "midvale-annual-at-crash-aggregates",
+      "sha256": "3d23af7d524c14786fa2d0f79b8bb4c9139d68d7b203da2785a6d6b1dfd6865e",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "west-valley-city-annual-at-crash-aggregates",
+      "sha256": "5ffa15e72e4a5d8316c893af1bd93b03c459be1ee9a6b6168e429dfc0cf04338",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "logan-annual-at-crash-aggregates",
+      "sha256": "a6d1f97bf5d49fc530f4f3c9e4a68ee81eb77ba32c844100fdac5459563633bb",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "provo-annual-at-crash-aggregates",
+      "sha256": "8e1d589ff794fb88e9a36119ee146ec27c8d97a2eea5c319cdfef331ae220d18",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "ogden-annual-at-crash-aggregates",
+      "sha256": "f1b68d7882d8b94eb7adc4b2d855ba0c2ae3f4a33cd3645b56b0dac3ce1edda6",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "kearns-annual-at-crash-aggregates",
+      "sha256": "0ed5c22244923272f55f8fe34c3278ff74aef80044c7faa4e112252bb902c7b3",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "clearfield-annual-at-crash-aggregates",
+      "sha256": "ad5e3a70f5c455f782382bd22abbf5111d66a92704cc62b4bbc8b5da04e1f580",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "taylorsville-annual-at-crash-aggregates",
+      "sha256": "607c869658ff9fba7d67b7c416e5a2e01602358aca736464341c815dc422adae",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "st-george-annual-at-crash-aggregates",
+      "sha256": "169d05bee8e2741e606dc6f6d136600ff8121064e0b2b3222d528936a906577c",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "west-jordan-annual-at-crash-aggregates",
+      "sha256": "a2bfa957c61da9ff84775431cd13b49a343d1b7d9443c05b5bda146c81459c25",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "layton-annual-at-crash-aggregates",
+      "sha256": "857d1030f3d1691f3cc156409338632da468fc3d9512b2a5c22545676df77279",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "sandy-annual-at-crash-aggregates",
+      "sha256": "6bc5eab06c74c67f71c481584af07504c1c3e03bde729e92a0b5e5ad58ffcebf",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "bountiful-annual-at-crash-aggregates",
+      "sha256": "9a4edbd053458b11cfedbf11ec5e55a45c894e36b29556060503dbc18e43bb0b",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "millcreek-annual-at-crash-aggregates",
+      "sha256": "efbf45ee76e41285469dfc551a6b530d426842f344e59c0c09d57dcba73ab8d5",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "murray-annual-at-crash-aggregates",
+      "sha256": "121461a56ff36425790d4b19d5bfdd2cb5729aeb2f3b0a71827cc66280bc423c",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "orem-annual-at-crash-aggregates",
+      "sha256": "f0f3611a96e7632aa1388299f2f214a9783ec328e6406596276c5d7e161fbc3c",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "lehi-annual-at-crash-aggregates",
+      "sha256": "83e551116eaf045edda4087ac6dcb34b679c566d6d07c881440482f56ccc4e02",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "springville-annual-at-crash-aggregates",
+      "sha256": "73a9245c6c1ec6d3865cef045fcc100429d50d9f0895ce07ca1d514e24cccfdb",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "spanish-fork-annual-at-crash-aggregates",
+      "sha256": "1b920cea9126779b0f1c7b8f22925388a81de511f78d7db3321784978bb37705",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "south-jordan-annual-at-crash-aggregates",
+      "sha256": "fcebe4f5484cb5fc83808f2bcb3e58367ed51c0a7964096e870b1a7ae191c1e7",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "south-salt-lake-annual-at-crash-aggregates",
+      "sha256": "265d929ce120ae5558ef22687ceb7bd6d173f79f0bfe80085e68123f9e075721",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "springville-annual-at-crash-aggregates",
+      "sha256": "a0ac28030af174e78039e431463a1f7d7afb1bf09adc2668e14c1f3a2753dc13",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "west-valley-city-annual-at-crash-aggregates",
+      "sha256": "325981326759d31414d6a5bc6ebc84a806b975669fbaa39330d414e9d27b3d6d",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "salt-lake-city-annual-at-crash-aggregates",
+      "sha256": "862010c5b0d4d7ba896085be7916f41458833439e39df957fcfb08e99bd45c7e",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "st-george-annual-at-crash-aggregates",
+      "sha256": "4ee0e1ad4199eaa1fd76292fdba42ba3ff9e1d4200933d09c2d79697d887da69",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "provo-crash-street-membership",
+      "sha256": "c704827ea8286c9bc9d2d1f3dab02221f17d1382182e24a25411cd955b4a7598",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "provo-crash-occurrence-time",
+      "sha256": "2752b89586b0627040d30fcbe9bcccf7ac7ef43165f10617f462786edbdda6bb",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "provo-intersections",
+      "sha256": "e17fc8d183781e8f9ad07f9458bc03295106cef3909a45e3160effc9aec4816c",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "provo-annual-at-crash-aggregates",
+      "sha256": "a948c7ff6ee6e14f2aff3bf5595f0c1b350fc0578c4bd4a2a94daa3e1ed60c44",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "annual-at-crash-aggregates",
+      "sha256": "5c33ff980c4fa4da0993428f11c87c429e3bcc7e7ecd305d75fb4905a3d88dc3",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "salt-lake-city-annual-at-crash-aggregates",
+      "sha256": "e3c96a9095517b8938414e40e965c75fcc60ff3e119429ec73aa714ac96d92c4",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "west-valley-city-annual-at-crash-aggregates",
+      "sha256": "d48a16cd0259cb70efda65bd932ae004fb622acc2c768ec6d7916bb4187ba4c9",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "bountiful-annual-at-crash-aggregates",
+      "sha256": "681f4e6f7315255c1c325f99ea19bd09b9acae10f18c13c5a53ffb6953e75a4d",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "sandy-annual-at-crash-aggregates",
+      "sha256": "bfebaff430baaba093c626c846853728edfd1afb670433d97dabbc75f5b94c7b",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "orem-annual-at-crash-aggregates",
+      "sha256": "299c64f976d899e855645af3c0e4b77bef647d9c782572975373b54017a55a18",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "millcreek-annual-at-crash-aggregates",
+      "sha256": "ef3bb963f3893d895dc5389a54f02e30998e6170c335f0a5f0648b6ae182c238",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "layton-annual-at-crash-aggregates",
+      "sha256": "0e851200dabbd7a5d948d612f829eebb4adda376a712913091c34af88d04fdc0",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "south-salt-lake-annual-at-crash-aggregates",
+      "sha256": "6c3980139a4c5e466dc079dd45614af6c2bb1a8fc7e14693c4a21e1119e77215",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "clearfield-annual-at-crash-aggregates",
+      "sha256": "d8493ad1d9dd90e0af294f7f9bfc4892ed7942ee95772d433abd5899f1336f15",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "kearns-annual-at-crash-aggregates",
+      "sha256": "56fc638491811cb269fcdb8426f93a6c4b1104b89ebd9c4441e2dd84e8288307",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "logan-annual-at-crash-aggregates",
+      "sha256": "4d9c4d8adacb2fc932dbe2bc0c1be5b4c506b409d26d62200b97c293894f2836",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "south-jordan-annual-at-crash-aggregates",
+      "sha256": "920cc6973b13622a46f831eecb1a021cbc214dbee02a08078530355e7b148e97",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "safe-routes-to-school",
+      "sha256": "ebe23b6bc175e91e74134249f8f8d0cf70ec78ba247a00f39c7a9ec5fd40c2d3",
+      "version": "1.3.1"
+    },
+    {
+      "dataset": "provo-bicycle-traffic-stress",
+      "sha256": "37e2e608fd66fea74e4489d5516ef7e968a96810268b67fabb0143b84e4fb8e1",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "provo-crash-occurrence-time",
+      "sha256": "792fed6e68c4687730ae1258b3b1092ea63bfc6d6590079d170af2a458910e9f",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "provo-crash-street-membership",
+      "sha256": "cd6c4d3e73a675caa4330148773ece10a1817a5beaa9afcf83ce96c452e307a5",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "provo-intersections",
+      "sha256": "55bb2313dab3e3999a88e5c3d4704f726830eb97a27edca90b58770f950ea93f",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "provo-active-transportation-incident-map",
+      "sha256": "cc0992b6541e83137e64e0f8abd23650dbe47e5457b0bb2eefa00e17effc7a8c",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "annual-at-crash-aggregates",
+      "sha256": "dee4609ddbb8a3b7ebe01671648c4896074591d5b29c4a1fd45edc4e41ad70a2",
+      "version": "1.1.2"
+    },
+    {
+      "dataset": "provo-annual-at-crash-aggregates",
+      "sha256": "58aac04efb0480b88d1920a377fb9120101aa7053e15eb527591fa9820e69814",
+      "version": "1.1.2"
+    },
+    {
+      "dataset": "provo-crash-street-membership",
+      "sha256": "2eb3c09a9ceb1429d9c0fa8b4e9465111a11d5d5ec06e538ae51e8129a6ed493",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "provo-crash-occurrence-time",
+      "sha256": "9317514267b7e79a2735bf34b892fe5116a5e39f0053d1c9ced6d03891fcae7c",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "provo-annual-at-crash-aggregates",
+      "sha256": "b1416c8e9b7e9c00a5b27a291a2a8e8bd3ba05b648ba8d8fba6519ff79a3b295",
+      "version": "1.1.3"
+    },
+    {
+      "dataset": "annual-at-crash-aggregates",
+      "sha256": "0fbb71242b0711edf949ce4f0fbd3daa1f233ee184adb8f0a206ea0b69b37ee6",
+      "version": "1.1.3"
+    },
+    {
+      "dataset": "provo-crash-street-membership",
+      "sha256": "161a6514089d1e0c6977ad6218769ce2e2d86aa3588fcb97cc42bebfe3338c43",
+      "version": "1.1.2"
+    },
+    {
+      "dataset": "provo-crash-occurrence-time",
+      "sha256": "bcf4181b0a9542707357df66e811341b4f8761c14456297fe044c745d7019bf8",
+      "version": "1.1.2"
+    },
+    {
+      "dataset": "provo-crash-street-membership",
+      "sha256": "9e7e18c2c960e8340f7df97d1f3760330a73200a2716c463d7a0d6884b031040",
+      "version": "1.1.3"
+    },
+    {
+      "dataset": "provo-crash-occurrence-time",
+      "sha256": "ee92cf782c894c28c1504b9a881e6106863e31a73f2b8fb62ce0b7281e403ea2",
+      "version": "1.1.3"
+    },
+    {
+      "dataset": "provo-crash-road-segments",
+      "sha256": "dc1d88b7a79435697b1b0c0fe9daf032a212de4365cc3abbeefeb403f5b54573",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "provo-crash-street-membership",
+      "sha256": "9c371a7721e195b81973d6b553a3795e41fe4f7f34e44aeb56c726cbb9a35e01",
+      "version": "1.2.0"
+    },
+    {
+      "dataset": "provo-crash-occurrence-time",
+      "sha256": "e2e3c24701ca6df64bafe8a0e15315dcd31a33584af091cbec37fb75983046ae",
+      "version": "1.2.0"
+    },
+    {
+      "dataset": "provo-crash-road-segments",
+      "sha256": "f492b7205e51c9d3467f6a0840cb62d18ae964134532af107a1c06d37366c7c3",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "provo-crash-road-segments",
+      "sha256": "0c298a195e7cdc5fa2ebeb502a7b2118fdec25912a204df345952f9d02f91f70",
+      "version": "1.2.0"
+    },
+    {
+      "dataset": "provo-crash-street-membership",
+      "sha256": "37481c0e445ac4c1a273946b8561b7825b56146abb68c45cec02163c644acc57",
+      "version": "1.2.1"
+    },
+    {
+      "dataset": "provo-crash-occurrence-time",
+      "sha256": "dd30680ab17357fee127679b6dbc5adbb938c42f7ed7ed73392c3000e8c18497",
+      "version": "1.2.1"
+    },
+    {
+      "dataset": "provo-crash-road-segments",
+      "sha256": "7045d059b89188281d5f143f8e3be8446d293d9e22df3b17a29337c3fd6f9552",
+      "version": "1.3.0"
+    },
+    {
+      "dataset": "provo-crash-street-membership",
+      "sha256": "8d9318e607abb1fdec1aa4d3337958779ca1918f609eb90c0359560f41de017b",
+      "version": "1.2.2"
+    },
+    {
+      "dataset": "provo-crash-occurrence-time",
+      "sha256": "41b8a9a4645ed3515f7e56f5ed4dbb69a2ffbf9d7fb913a976c113e7081c2da3",
+      "version": "1.2.2"
+    },
+    {
+      "dataset": "provo-crash-road-segments",
+      "sha256": "c7b94d19a4328e8fc14d0a9b71db1b7cdb4c21ef1538d576e555cdc3a99191a0",
+      "version": "1.4.0"
+    },
+    {
+      "dataset": "provo-crash-street-membership",
+      "sha256": "57f9370844298f87f3afe9424184e8a40d141c0bf8b9313279e09c91aa2fc93e",
+      "version": "1.2.3"
+    },
+    {
+      "dataset": "provo-crash-occurrence-time",
+      "sha256": "6253d30863bbc8e82f787bf314221e253336600667c339830d8ebaba49949a66",
+      "version": "1.2.3"
+    },
+    {
+      "dataset": "provo-crash-road-segments",
+      "sha256": "375a582dc72dbeef3fc866d02e0a4e650b998d9617ae20c3e03cb426bb30ad61",
+      "version": "1.5.0"
+    },
+    {
+      "dataset": "provo-crash-street-membership",
+      "sha256": "b7318aab932db15b18be4207aaf01d6b4c3d5bb3f28774b52304c6a060f8601a",
+      "version": "1.2.4"
+    },
+    {
+      "dataset": "provo-crash-occurrence-time",
+      "sha256": "60be401fcc11d5e65a75f42b13b6b601216da492b3959a63144b57d6304819c1",
+      "version": "1.2.4"
+    },
+    {
+      "dataset": "provo-crash-road-segments",
+      "sha256": "a540489bb77f11f731514b660a757785fb9326d3225ea25f3f45dedc4d8f3698",
+      "version": "1.6.0"
+    },
+    {
+      "dataset": "provo-crash-street-membership",
+      "sha256": "f2a0c7029dfe64220361fceb6687c70ae3299e5eb413cb2847d32c7f1c35c9f1",
+      "version": "1.2.5"
+    },
+    {
+      "dataset": "provo-crash-occurrence-time",
+      "sha256": "e6572d3a8281dc6808de9aceb4da8bec4df7d3eec557ac9c5a28c61c04c3bd00",
+      "version": "1.2.5"
+    },
+    {
+      "dataset": "provo-crash-road-segments",
+      "sha256": "05a877831656f738da57b605540749e6f0ca081ef518bcfe1994f253b096f2dd",
+      "version": "1.7.0"
+    },
+    {
+      "dataset": "provo-traffic-warrant-assessments",
+      "sha256": "4eccad6bd848f6978a924757b7944975f69897b84542e92e3a7c141379c00005",
+      "version": "1.0.0"
+    },
+    {
+      "dataset": "provo-traffic-warrant-assessments",
+      "sha256": "084986d5227b03136bd33f8ac0630c99fe1a3654e9af94406237f5d9115d900d",
+      "version": "1.0.1"
+    },
+    {
+      "dataset": "provo-traffic-warrant-assessments",
+      "sha256": "0ed48a4f3fcfb6207496f2f9504eee247eea826313c14e318645943de1bab4a2",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "provo-traffic-warrant-assessments",
+      "sha256": "51851a57ee4401912cda5c13fcd00da3223977a57d8930c78cb52eb73e8f5248",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "provo-crash-street-membership",
+      "version": "1.2.6",
+      "sha256": "07a988838063ad11669401120dc1ce1501d2362b5a54f72ba354bc0ba3de6f46"
+    },
+    {
+      "dataset": "provo-crash-occurrence-time",
+      "version": "1.2.6",
+      "sha256": "cae98c042bf0e7d0d27c9174f9fbff25efb7e834c228f80a2ce0e6b0623378cb"
+    },
+    {
+      "dataset": "provo-crash-road-segments",
+      "version": "1.8.0",
+      "sha256": "7db2c251da33d8938d889e7d78f315ea9b5e00380b5c4f07b64d89c73bee59c8"
+    },
+    {
+      "dataset": "annual-at-crash-aggregates",
+      "version": "1.1.4",
+      "sha256": "8bc4a850fa4e7b1fbf020399bcba699ab7996b7fdf985cdd04e66b5555078ab9"
+    }
+  ],
+  "publicCityReleases": [
+    {
+      "dataset": "springville-annual-at-crash-aggregates",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "west-valley-city-annual-at-crash-aggregates",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "salt-lake-city-annual-at-crash-aggregates",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "st-george-annual-at-crash-aggregates",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "salt-lake-city-annual-at-crash-aggregates",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "west-valley-city-annual-at-crash-aggregates",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "logan-annual-at-crash-aggregates",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "kearns-annual-at-crash-aggregates",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "clearfield-annual-at-crash-aggregates",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "layton-annual-at-crash-aggregates",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "sandy-annual-at-crash-aggregates",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "bountiful-annual-at-crash-aggregates",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "millcreek-annual-at-crash-aggregates",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "orem-annual-at-crash-aggregates",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "south-jordan-annual-at-crash-aggregates",
+      "version": "1.1.0"
+    },
+    {
+      "dataset": "south-salt-lake-annual-at-crash-aggregates",
+      "version": "1.1.0"
+    }
+  ],
+  "retired": [
+    "provo-active-transportation-fatal-crashes",
+    "annual-motor-vehicle-crashes-without-nonmotorists"
+  ],
+  "withdrawn": [
+    {
+      "dataset": "provo-active-transportation-incident-map",
+      "date": "2026-11-15",
+      "notice": "The bike-lane parking assessment was retired. Use the 1.0.0 incident map.",
+      "version": "1.1.0"
+    }
+  ]
+}

@@ -371,3 +371,13 @@ Version 1.1.1 corrects study-request confidence across every candidate family us
 
 
 The December 7 scheduled crash refresh exercises the existing changed-annual path: Portal annual AT 1.1.4 and the complete PSW map/Trends/concern bundle are prepared together, then published and handed to their independent consumers. Provisional 2026 annual membership advances to 87 while mapped Provo membership stays at 1,363. This is a source-data refresh, with no new interface or matching policy. The operations guide and retained coordinator receipt distinguish publication, consumer prompts and separately verified adoption.
+
+
+## Independent development hosts
+
+The December 7 GEEKOM setup adds a second development checkout and a verified,
+independent private workspace. It reuses existing historical-path restoration,
+changes only the host's mutable active pointer, and leaves immutable packages,
+publication ownership and Mac schedules unchanged. Host-specific paths live in
+ignored configuration. See the [private workspace guide](operations/private-workspace.md)
+for snapshot provenance, dependency setup and handoff behavior.

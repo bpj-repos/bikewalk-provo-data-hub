@@ -21,3 +21,17 @@ Anyone may submit a pull request. Other contributors need @brycepj's explicit ap
 When a consumer requests a crash summary by state crash ID or Provo Police case number, follow the [reviewed summary workflow](docs/operations/crash-updates-and-recovery.md#request-or-backfill-a-summary). Return the stored result and its release ID. A new-summary request includes generating, checking and applying the wording. For a backfill, give workers disjoint single-record inputs and let one maintainer apply the finished batch.
 
 Routine crash updates include summary generation and review, not only ingestion. If `scripts.update_crashes` exits 2, finish the returned summary assignments with the documented single-record worker workflow and apply them before consumer adoption. Run `scripts.crash_summaries status` and require ready; report ambiguous identities separately.
+
+## Working across Mac and GEEKOM
+
+Both hosts remain active. Start by checking hostname, checkout, Git status,
+branch and remote; fetch origin before choosing a branch and integrate upstream
+without overwriting another chat's work. Coordinate overlapping files and use
+separate branches/worktrees for independent changes. Share unfinished code only
+on an explicit handoff, with the branch, commit, remaining changes, checks and
+next step. Use repository-relative paths or configured roots. Transfer private
+inputs separately from Git; a fresh clone does not contain ignored local data.
+
+On GEEKOM, use `.venv/bin/python` and set `BWP_SOURCE_REPO` to the sibling
+`bikewalk-provo` checkout. Local path overrides belong in ignored
+`config/paths.local.json`; consult the retained snapshot date before acquisition.

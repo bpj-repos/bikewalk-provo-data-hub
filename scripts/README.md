@@ -85,3 +85,5 @@ The parking assessment commands are retained for historical reproduction only.
 - `python -m scripts.publish_warrant_update VERSION SHA256 --consumer PATH`: explicitly publish the registered release, verify stage/live catalog and complete ZIP, then automatically stage/apply the consumer pin. See [operations](../docs/operations/traffic-warrants.md).
 
 - `python3 -m scripts.mock_study_evidence find|extract --help`: read-only, checksum-verified site lookup and deduplicated 12/36/60-month all-mode evidence for the [mock-study playbook](../docs/research/mock-traffic-study/README.md). No publication or full-warrant classification.
+
+- `.venv/bin/python -m scripts.mock_study_context --site SITE_ID [--as-of YYYY-MM-DD]`: read-only hashed school-route, plan-feature and bicycle-context lookup for the mock-study playbook; uses the existing Shapely/pyproj environment.

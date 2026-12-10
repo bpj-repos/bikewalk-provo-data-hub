@@ -32,6 +32,12 @@ These are engineering study grounds, not invented warrants. Admission does not r
 
 For P3, LPI separates the start of pedestrian crossing from vehicle release; it is not a solution for every turn-on-red conflict. Protected-only phasing requires documented phase-specific evidence before recommending that exact operating mode. Without it, request a turning-conflict study and give alternatives, not a phase diagnosis. FHWA's [older-road-user intersection guidance](https://highways.dot.gov/safety/other/older-road-user/handbook-designing-roadways-aging-population/chapter-2-intersections), design element 8, supports considering permissive-left-turn crash patterns, but this package does not invent missing phase evidence.
 
+P3 also permits examining no-turn-on-red alternatives under the non-count grounds in §2B.60 when the reported/prepared mechanism specifically supports them. School-route presence alone is insufficient. Use [the context screen](context-and-coverage.md) for precise admission and temporal limits.
+
+**P8 — Device maintenance concern:** a specific PSW narrative identifies a damaged, obscured, illegible or malfunctioning traffic-control device at the site. Request inspection and restoration of the named device under [MUTCD §1D.10](https://mutcd.fhwa.dot.gov/pdfs/11th_Editionr1/part1r1.pdf). Retain reported wording; no photo analysis, installation warrant or compliance determination. This official-guidance pathway has no separately validated Provo maintenance decision in the test set.
+
+School-plan routes, crossings, guards and loading/pickup/dropoff points must be screened through the [fixed context decisions](context-and-coverage.md#apply-fixed-scope-decisions). They locate and refine P1–P7 study scopes; they do not create a warrant from proximity. Existing matched bicycle comfort annotations are optional, labeled context only.
+
 ## Fixed conclusion language
 
 - **Criterion supported:** necessary inputs are prepared and the branch holds; identify the period, source and criterion. For a copied agency result say “the City found,” not “independently proved.”

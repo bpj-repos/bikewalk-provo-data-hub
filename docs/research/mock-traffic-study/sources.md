@@ -75,6 +75,10 @@ Replace only the output path. Run using `PYTHONPATH=.:pipelines/crashes/src .ven
 
 This private recipe adds time/conditions only; retain the public package's identity and membership selections. It does not make a 35 m circle into an official study boundary. If private access is absent, omit hourly diagnosis and use recorded light plus the public evidence; do not pursue a criterion requiring the missing field. Prepared study cards remain usable offline.
 
+## Required school and bicycle-route context
+
+Run `scripts.mock_study_context` using [the verified pin, schema and temporal/spatial rules](context-and-coverage.md#retrieve-the-context). It reads the existing Safe Routes 1.3.1 package and requires the repository GIS environment. This lookup is required for each new location; images and unprepared plan narratives remain excluded.
+
 ## Signals and street attributes
 
 `releases/datasets/provo-intersections/1.1.0/sites.geojson` contains 123 ATSPM roster sites. `properties.siteId/primary/secondary/provider/reportFailed/observedTerminations/reportedPlans` identify sites and short observed reports. Per-controller JSON filenames use the numeric provider identifier. The retained data cover short November 2026 intervals, not all-day schedules. The [signal structure guide](../../../data-definitions/provo-intersections/README.md) gives report endpoint, parameters, phase-event fields and time windows. Use it to identify a signal and describe the observed interval only. No runtime warrant here depends on undocumented phase-to-crossing mapping or detector volumes.

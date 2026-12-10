@@ -49,3 +49,20 @@ Maintain fixed source excerpts, pre-analyzed visual facts and dated study outcom
 5. Run both Hub and crash test groups for shared changes. Record results and differences here, update the operations/system-design pointers, and preserve published release bytes.
 
 Acceptance means a new agent can produce a completed, bounded brief from the package: traceable findings, explicit applicable rule or pattern, relevant approaches/elements, and an officially supported intervention range. Formal criteria remain narrower than qualitative study candidates. Missing private access removes optional hour/weather analysis; it does not create an unfinished warrant. No dataset, signal configuration, City request or PSW message is modified by this procedure.
+
+
+## Context coverage correction, December 9, 2026
+
+The [coverage audit](context-and-coverage.md) added routine Safe Routes source retrieval, fixed scope decisions for plan features and bicycle context, non-count turn-on-red explanations, and a separate maintenance pathway. These extend scope selection; no new full school warrant is claimed.
+
+Actual pinned-data checks:
+
+- 1460 N/1500 W returns three Westridge route records, two mapped crosswalk points, eight nearby route-stress segment records and four crossing annotations. They are plan/context records, not numbers of children or independent crossings. Existing historical crash/control conclusions remain separate.
+- 500 N/Freedom returns one nearby route and one signal plan point, with school labels Timpanogos and Provo Peaks attached to their respective records. Do not claim each school's route crosses there merely because a plan point is nearby.
+- The same 1460 N query as of 2025-01-01 returns no future-snapshot context. Historical prepared cards remain the source for that period.
+- Real mapped guard, pickup/dropoff and bus-loading points were recovered near sites `provo-city:265260`, `provo-city:263957` and `provo-city:262703` respectively. A nearby planned Treeside route at `provo-city:262831` was correctly excluded.
+- All five school-context resources passed manifest checksum verification. The live manifest matched local SHA-256 `ebe23b6bc175e91e74134249f8f8d0cf70ec78ba247a00f39c7a9ec5fd40c2d3`.
+
+Five new automated tests exercise route joins/duplicate site scope, future/planned-campus exclusion, distant/unapproved features, null stress dates and checksum rejection. Actual-data testing caught nullable `sourceDate`; the helper now omits that undated annotation without losing the underlying approved route. Retained receipts: `private/reviews/2026-12-09-mock-study-context/`. The added maintenance/turn-on-red guidance is an official-source extension, not an independently reproduced Provo installation decision.
+
+After this correction, all 65 Hub tests and 260 crash tests passed with no skips in the existing virtual environment. Relative documentation links and Git whitespace checks passed. No published dataset bytes changed.

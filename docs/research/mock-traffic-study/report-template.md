@@ -25,6 +25,8 @@ List at most three core study items, then optional extensions only when supporte
 
 Ask the engineer to evaluate supported alternatives; do not ask them to repair the agent's missing-source work. Do not demand the original study's chosen treatment just because a similar site used it.
 
+Include a brief school-route/context sentence when the dated lookup returns relevant records. Name mapped crossings, guards or loading interfaces in the applicable scope item; do not convert plan presence or modeled bicycle comfort into a warrant.
+
 ## Evidence and coverage
 
 Cite prepared cards and official rules, plus dataset version, query IDs and source dates. State at most one concise coverage limitation if it changes interpretation. “Only criteria supported by the available sources are included; omitted warrants were not found to fail” is sufficient where applicable. Exact signal compliance, exposure-adjusted risk and current construction status are not implied by historical findings.

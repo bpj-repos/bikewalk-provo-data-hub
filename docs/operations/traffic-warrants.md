@@ -21,3 +21,5 @@ For 1.1.1 confidence corrections, verify all candidate families at zero, one, tw
 ## Count-free neighborhood mock studies
 
 Use the [agent playbook](../research/mock-traffic-study/README.md) for informal neighborhood study requests. Its `scripts.mock_study_evidence` helper reads the pinned all-mode package without mutation. Prepared historical inputs, runtime admission rules, public PSW narrative access and validation are separate from the broader published classifier. Updating this documentation does not update releases or consumers. Follow its maintenance checklist before changing source pins or admitting a new criterion.
+
+For each new mock-study location, run the [context/coverage screen](../research/mock-traffic-study/context-and-coverage.md). Recheck the five Safe Routes resource schemas and future/planned-campus exclusion cases when changing that pin; source-backed context does not authorize count-dependent school warrants.

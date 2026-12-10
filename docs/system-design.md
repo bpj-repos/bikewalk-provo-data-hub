@@ -372,6 +372,8 @@ Version 1.1.1 corrects study-request confidence across every candidate family us
 
 The December 7 scheduled crash refresh exercises the existing changed-annual path: Portal annual AT 1.1.4 and the complete PSW map/Trends/concern bundle are prepared together, then published and handed to their independent consumers. Provisional 2026 annual membership advances to 87 while mapped Provo membership stays at 1,363. This is a source-data refresh, with no new interface or matching policy. The operations guide and retained coordinator receipt distinguish publication, consumer prompts and separately verified adoption.
 
+The December 10 owner-requested refresh uses the same coordinator, required summary review and complete-download pipeline. Annual AT 1.1.5 advances provisional 2026 membership to 90, and the prepared PSW map gains one crash for 1,364. Street/time 1.2.7 and road 1.9.0 accompany the complete map/Trends bundle. The guarded concern plan preserves 203 listings across 14 histories. No population definition, matching rule or processing interface changes. The [refresh record](operations/crash-updates-and-recovery.md#december-10-2026-full-refresh) separates source review, publication and verified consumer adoption.
+
 
 ## Independent development hosts
 

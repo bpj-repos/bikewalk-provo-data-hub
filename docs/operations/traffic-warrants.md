@@ -17,3 +17,7 @@ Release policy: corrections under the same definitions are patches; compatible e
 For study-screening updates, check assigned versus possible threshold matches, unknown leg-count scenarios, right-turn phase uncertainty, signal-roster treatment routing, qualitative leads and severe-harm-only sites. Verify old full assessments remain unchanged when only screening changes. Confidence is study merit, never installation approval. A copied request is a user-reviewed draft; the pipeline does not contact the city.
 
 For 1.1.1 confidence corrections, verify all candidate families at zero, one, two and three assigned records, severe versus uncertain severe records, phase/geometry questions and the displayed pattern. Reaching an assigned comparison count supports a study even when treatment-selection evidence is missing. Preserve all prior candidate evidence IDs, threshold branches, full assessments and histories. The recurrence guide is a local screening rubric, not a historical-study validation claim.
+
+## Count-free neighborhood mock studies
+
+Use the [agent playbook](../research/mock-traffic-study/README.md) for informal neighborhood study requests. Its `scripts.mock_study_evidence` helper reads the pinned all-mode package without mutation. Prepared historical inputs, runtime admission rules, public PSW narrative access and validation are separate from the broader published classifier. Updating this documentation does not update releases or consumers. Follow its maintenance checklist before changing source pins or admitting a new criterion.

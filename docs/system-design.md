@@ -381,3 +381,7 @@ changes only the host's mutable active pointer, and leaves immutable packages,
 publication ownership and Mac schedules unchanged. Host-specific paths live in
 ignored configuration. See the [private workspace guide](operations/private-workspace.md)
 for snapshot provenance, dependency setup and handoff behavior.
+
+## Count-free mock traffic study instructions
+
+The [neighborhood playbook](research/mock-traffic-study/README.md) provides an agent-facing procedure with criterion admission, verified source routes, prepared historical diagrams/narratives, study-scope mappings and a report template. `scripts.mock_study_evidence` verifies pinned resource hashes and retrieves site geometry plus deduplicated 12/36/60-month recorded-pattern evidence. It adds no classifier, publication, schedule, network dependency or change to released bytes. PSW remains owner of reports; runtime analysis reads only relevant public narratives and never media. Historical control/geometry evidence stays dated. Unsupported criteria are excluded before analysis rather than emitted as incomplete warrants. [Validation](research/mock-traffic-study/validation.md) distinguishes independent source replay, prepared-input reasoning and fresh-agent runs; no engineering-outcome accuracy is claimed.

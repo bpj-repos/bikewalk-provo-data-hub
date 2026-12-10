@@ -1,0 +1,49 @@
+# Mock traffic study instructions
+
+Use this package to prepare a neighborhood request for a Provo traffic study. Start with a location, intersection name, or corridor endpoints. No traffic-engineering background is assumed. Return completed evidence-based findings and a specific study scope. Do not send the request.
+
+Read [the rules](rules.md), [data access](sources.md), and [prepared study evidence](prepared-evidence.md), in that order. Use [the report format](report-template.md). Maintainers use [validation and maintenance](validation.md); do not read its expected results during a test replay.
+
+## What the terms mean
+
+- **Warrant:** a published set of conditions supporting consideration of a traffic-control device. Meeting one does not require installation.
+- **Criterion or branch:** an individual test. An independent alternative can stand alone; every necessary condition in an AND test must hold.
+- **Approach:** the direction from which traffic enters an intersection. A **leg** is a road arm; an approach is not the whole road.
+- **Movement pair:** two paths that meet, such as northbound through traffic and westbound through traffic.
+- **Correctable crash:** an event whose mechanism the proposed treatment could address. This is treatment-specific; collision type alone is insufficient.
+- **Influence area:** the part of adjoining road affected by an intersection. A map search radius is not automatically this area.
+- **Study candidate:** a supported reason to ask the engineer to examine a location, mechanism or treatment. It need not establish a formal warrant.
+- **Count-free:** no pedestrian or vehicle traffic-volume measurements. Counting recorded crashes is allowed.
+- **Pin:** the specific version and checksum of an input. It makes the analysis repeatable.
+
+## Execute in this order
+
+1. **Fix the request.** Use the named intersection or endpoints. Normalize street names using the source lookup; never choose the first of several matches silently. For a corridor, select its named segments between the endpoints and their intersecting junctions. Split at changes in lanes, speed, median or control. Use actual geometry, not a street-name substring, to limit the corridor. The default end date is the evidence package's `asOfExclusive`, not today's date. State it once. A request for a later date uses the pinned period with a clear date label; it does not pretend the data are current.
+2. **Retrieve evidence using sources.md.** Find exact site IDs, extract the pinned all-mode records, and use prepared evidence only for its named site and historical period. Read PSW narratives for this location if available through the documented route. Do not inspect images, maps rendered as images, video, or unprepared study/crash narratives. GIS coordinates and attributes are structured data and may be processed.
+3. **Select only assessable rules.** Follow the admission column in rules.md. Do this before calculation. No documented input route means no pursuit of that rule. A missing decisive heading, red indication or measured sight distance excludes the dependent rule; it does not generate a request to find that input. Use a supported broader pattern rule only when its own admission conditions hold.
+4. **Establish the population.** Keep motorist-only and AT events, join by state crash ID, and count each crash once. Preserve assigned versus possible membership. Use the geography and time instructions below. School routes, PSW reports and overlapping mode groups are context, not additional crashes.
+5. **Evaluate admitted criteria and patterns.** Apply only the formulas and treatment links in rules.md. Use the movement table where supplied. Otherwise state collision type and maneuver without inventing compass direction or signal phase. Rank findings by fatal/serious harm first, then supported numerical criterion, then repeated mechanism. This ordering is a presentation convention, not an official safety score.
+6. **Assemble the study scope.** For each supported finding choose the corresponding scope row in rules.md. Name the affected approach/crossing/segment when evidence identifies it; otherwise name the intersection rather than guess a leg. Include adjacent sites only if they share the documented mechanism, crossing route or access operation; give the connecting evidence and bounded endpoints. Keep optional extensions separate.
+7. **Write the neighborhood brief.** Use the template. Before saving, reconcile every quoted type/severity/light partition to its population total and every window/endpoint figure to the helper output. Do not sum overlapping mode groups or membership rows. Lead with supported results and concrete questions the engineer can investigate. Omit unassessable warrants from the findings. A single coverage sentence may explain that the screen covers only criteria supported by the named sources. Do not append a catalogue of missing data. If no admitted rule supports an intervention, say that the available evidence supplies no supported recommendation under this procedure; do not declare the road safe.
+
+## Geography and time
+
+Use a study's stated boundary for its historical replay. Prepared cards identify when the original boundary is unavailable. The older independent replay uses a 35 m analytical circle and 15/35/60/76.2 m sensitivity checks; these are not recovered Provo boundaries.
+
+For a new analysis, [UDOT's influence-area method](https://sites.google.com/utah.gov/udot-safety-standards/training-tools-and-resources/intersection-influence-area) measures outward along each road leg: signals 250 ft; minor-road stops 150 ft; all-way stops, yield and uncontrolled junctions 100 ft; roundabouts 300 ft. Intersection classification also requires the recorded intersection-related indication. Site-specific extents can differ. Use a prepared site extent where available; otherwise the pinned Hub assignment supports a **recorded-pattern screen**, not a claim of reproducing UDOT attribution. Do not relabel the Hub's 250-ft nearby context as qualifying intersection crashes. Keep uncertain membership outside definite counts.
+
+Use `[start, endExclusive)` local calendar dates in America/Denver: 12 and 36 months for the admitted crash criteria; 60 months for broader pattern context. Compare the latest 12 months to the preceding two years without treating the partial current year as a complete year. UDOT generally examines five years for historic diagnosis and considers changes to the road during that period ([historic method](https://sites.google.com/utah.gov/udot-safety-standards/safety-evaluations/historic-and-predictive-safety-analysis)). Split before/after a dated change; never transfer an old control finding into present conditions. Do not search every possible window and report only the peak.
+
+For numerical rules, `L` is the definitely eligible recorded events; `U` adds uncertain candidates in the acquired records. `L >= threshold` supports the numerical branch. If uncertainty crosses the threshold, omit a full-warrant conclusion and report only another independently supported pattern. If `U < threshold`, say “below this threshold in the examined records”; do not claim comprehensive absence unless the prepared population establishes it. An upper count does not bound unreported crashes.
+
+## Pattern extraction without improvisation
+
+Use the same 36-month population for collision type, severity, light and mode summaries; show 12-month and 60-month context separately. With exact local times from the private source recipe, tabulate 00–05:59, 06–09:59, 10–14:59, 15–18:59 and 19–23:59, plus weekday/weekend and calendar month. These bins are descriptive conventions, not warrants. Select at most the two largest repeated bins for study scheduling, show numerator/known-time denominator, and show ties. One severe event may justify examining its conditions without being a recurring pattern. Unknown or date-only records cannot supply hours. A midnight value alone does not prove a precise midnight event.
+
+Preserve inconsistent source fields separately: for example, a dawn label and an afternoon occurrence time must not become a combined dawn-hour pattern. Exclude the conflicting observation from that combined inference; retain its event in unrelated crash totals. Use recorded light conditions for nighttime patterns; clock time alone does not establish darkness. Cross-tab movement/type with light, weather/surface and severity where those fields exist. A pattern is descriptive, not an exposure-adjusted risk. For direction, use only prepared movement pairs; do not derive vehicle heading from coordinates, route direction, traffic-flow percentages or vehicle maneuver alone.
+
+## PSW narrative rubric
+
+Keep a report only when its text identifies this location (or a connected feature explicitly inside scope) and an observable mechanism: blocked sight, blocked bike/foot access, turning/crossing conflict, recurring failure to yield, darkness/visibility, damaged control, or an access barrier. Extract the explicit place, affected movement, occurrence time/window, observed condition and reported outcome. Preserve “reported” wording. Separate firsthand facts from a proposed cause. A statement such as “dangerous road” alone supplies no mechanism and is not a finding.
+
+A recurrence claim is one claim, not a count of events. Merge duplicate accounts of the same occurrence for analysis, preserving their references. Do not add PSW accounts to official crash totals. Estimated speeds are not measured speeds. Omit vague direction or time instead of guessing. Reports can support the relevant qualitative study-scope row; they cannot by themselves establish a numerical crash warrant, measured sight-distance violation or historical signal indication. Do not inspect media or treat its filename/caption as analysis of the image.

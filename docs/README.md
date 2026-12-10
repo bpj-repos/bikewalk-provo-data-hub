@@ -12,3 +12,5 @@
 - [Citizen data hub opportunities](research/citizen-data-hub-opportunities.md) preserves the selected traffic, parking, transit, housing and regional-investment ideas, source fields, proposed analyses and verification gaps.
 
 Use the [scripts index](../scripts/README.md) to run a task. Private receipts remain outside tracked documentation.
+
+- [Mock traffic study instructions](research/mock-traffic-study/README.md): self-contained neighborhood study scope, admitted criteria, verified data access, prepared evidence and test runs.

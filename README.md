@@ -50,3 +50,5 @@ Every available catalog release also provides a complete ZIP download: one folde
 The [Provo bike parking dataset contract](docs/datasets/provo-bike-parking.md) covers private candidate preparation and release review.
 
 Traffic warrant screening: [dataset contract](docs/datasets/traffic-warrant-assessments.md), [validation](docs/research/traffic-warrant-model-validation.md), and [update workflow](docs/operations/traffic-warrants.md).
+
+For neighborhood study requests, use the [count-free mock traffic study instructions](docs/research/mock-traffic-study/README.md), including verified source pointers and prepared local study evidence.

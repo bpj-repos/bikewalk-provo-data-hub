@@ -83,3 +83,5 @@ The parking assessment commands are retained for historical reproduction only.
 - `python -m scripts.traffic_warrants prepare|validate|explain|register --help`: private all-mode preparation, exact-pin validation and immutable registration.
 - `python -m scripts.reviews.warrant_studies capture|replay --help`: retained external source acquisition and independent historical count checks.
 - `python -m scripts.publish_warrant_update VERSION SHA256 --consumer PATH`: explicitly publish the registered release, verify stage/live catalog and complete ZIP, then automatically stage/apply the consumer pin. See [operations](../docs/operations/traffic-warrants.md).
+
+- `python3 -m scripts.mock_study_evidence find|extract --help`: read-only, checksum-verified site lookup and deduplicated 12/36/60-month all-mode evidence for the [mock-study playbook](../docs/research/mock-traffic-study/README.md). No publication or full-warrant classification.

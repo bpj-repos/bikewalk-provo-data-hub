@@ -168,7 +168,7 @@ class ActivityTests(unittest.TestCase):
         s,_,_=fixture()
         with tempfile.TemporaryDirectory() as tmp:
             p=Path(tmp);r=receipt(p/'source',s)
-            args=SimpleNamespace(workspace=p/'workspace',receipt=[r],offline=True,version='1.0.0')
+            args=SimpleNamespace(workspace=p/'workspace',receipt=[r],offline=True,version='2.0.0')
             first=update(args);args.offline=False;args.run=p/'run';args.source=['counter-observations'];args.since=None;args.until='2026-12-10'
             with patch('scripts.activity.capture',side_effect=RuntimeError('provider unavailable')):
                 with self.assertRaises(RuntimeError):update(args)

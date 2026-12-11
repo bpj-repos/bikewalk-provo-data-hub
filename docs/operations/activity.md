@@ -146,3 +146,38 @@ was verified. The source audit and method explicitly retain these empirical limi
 Exact candidate for release review: version `1.0.0`, manifest SHA256
 `29ad489c56f4786c3724db1f89b26271ae5990b194066952784dbb6c833374df`; complete ZIP SHA256
 `1326f68b0780a34979f879551af7ab849be6fcd07a178991e38b14f13fa1eb61`. No release decision has been recorded.
+
+## Missing-source method 2.0.0
+
+The default prepare/update release version now follows `method.json.methodVersion` (2.0.0).
+The candidate's index meaning has changed, so do not overwrite or re-register the earlier
+1.0.0 package. An explicit version must match the method's major version. Rebuild with:
+
+```sh
+.venv/bin/python -m scripts.activity update --offline --version 2.0.0
+```
+
+The update retains current receipts and rebuilds the new manifest, complete ZIP and four
+additional resources: contribution rows, model/selection evidence, validation summary and
+held-out case rows. Existing approval/publication rules are unchanged. The old 1.0.0 exact
+pin above records the historical candidate; it is not approval of 2.0.0.
+
+Partial-period observations take precedence over a wholly missing-source prediction. The
+method separates 2023 model selection, January–June 2025 calibration and July 2025–April
+2026 evaluation; it rejects overlapping windows and baseline-year validation leakage.
+Estimates start May 2026. Review the exact `availability`, `estimated_weight`,
+`prediction_interval_kind` and `quality_warnings` fields; the historical-error envelope
+is a descriptive trend aid, not a nominal-confidence guarantee. All native records remain
+unchanged. An entirely absent panel or a detected configuration change remains unavailable.
+Changing these rules is a new method/version decision, not an automatic relaxation on failure.
+
+Verified 2.0.0 candidate: manifest `7803a6180ca867438b5a0e50691898f561dbcaa0cfb327a8ad52c3ab70f1b9c8`, ZIP `055f748431a67c52b67656588df154bb3186d793c501b499fd7ce67a97da72bc`.
+All 89 Hub and 260 crash tests passed. The complete 20-file package and ZIP reproduced
+byte for byte, unchanged preparation reused the candidate, and fresh-path backup restoration
+reproduced it. The local catalog verifier checked all 1,010 files and headers; all 989 prior
+files/pins remained unchanged. Native observations/sites/periods/coverage/revisions and every
+previously available index value/range equal the retained 1.0.0 candidate. Only May's bicycle
+component and combined index gain estimated values. No public candidate deployment occurred.
+Evidence: `private/activity/verification/7803a6180ca8/`; verified local backup:
+`private/backups/activity/2026-12-10-7803a6180ca8/`. Verification server stopped; no temporary
+worktree or browser tab was created. Source reuse/exact release approval remains pending.

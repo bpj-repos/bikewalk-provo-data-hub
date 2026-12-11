@@ -9,6 +9,7 @@ from pathlib import Path
 from .acquire import atomic, checked, encoded, read, sha, verify_source
 from .normalize import normalize, periods
 from .analysis import coverage_audit, index_outputs, validation
+from .missing import complete_index
 from scripts.build_catalog import checked_package, download_zip
 from scripts.build_demo_counts import check_version
 
@@ -71,15 +72,17 @@ def replay(receipts,method,boundary):
     return sorted(sites.values(),key=lambda s:(s['site_id'],s['epoch'])),sorted(observations.values(),key=lambda r:r['observation_id']),revisions,source_pins
 
 
-def prepare(receipts,output,version='1.0.0',previous=None,definitions=DEFINITIONS):
+def prepare(receipts,output,version='2.0.0',previous=None,definitions=DEFINITIONS):
     output=Path(output);definitions=Path(definitions)
     if not re.fullmatch(r'[1-9]\d*\.\d+\.\d+',version):raise ValueError('Invalid semantic version')
     method=read(definitions/'method.json');registry=read(definitions/'sources.json')
+    if version.split('.')[0]!=method['methodVersion'].split('.')[0]:raise ValueError('Release major must match the index method major')
     boundary_path=ROOT/method['boundary']['path'];raw=boundary_path.read_bytes()
     if sha(raw)!=method['boundary']['sha256']:raise ValueError('Boundary pin mismatch')
     sites,rows,revisions,pins=replay(receipts,method,read(boundary_path))
     if not rows:raise ValueError('No usable retained measurements')
     activity=periods(rows);index,sensitivity=index_outputs(rows,sites,method)
+    index,contributions,missing_validation,holdouts,models=complete_index(index,rows,sites,method)
     checks=validation(rows,activity,sites,method);coverage=coverage_audit(rows)
     historical=[]
     for receipt in receipts:
@@ -102,16 +105,20 @@ def prepare(receipts,output,version='1.0.0',previous=None,definitions=DEFINITION
     resources={
         'sites.csv':csv_bytes(sites),'observations.csv':csv_bytes(rows),'site-period-activity.csv':csv_bytes(activity),
         'index.csv':csv_bytes(index),'sensitivity.csv':csv_bytes(sensitivity),'validation.csv':csv_bytes(checks),
+        'index-contributions.csv':csv_bytes(contributions),
+        'missing-source-validation.csv':csv_bytes(missing_validation),
+        'missing-source-holdouts.csv':csv_bytes(holdouts,['site_id','peer','method','outage_months','block_start','period','outage_position','scenario','truth','prediction','error','combined_error','half_width','covered','split']),
+        'missing-source-models.json':encoded(models),
         'coverage.csv':csv_bytes(coverage),'revisions.csv':csv_bytes(revisions,['observation_id','previous_value','value','previous_source_sha256','source_sha256']),
         'method.json':encoded(method),'sources.json':encoded(registry),'boundary.geojson':raw,
         'provenance.json':encoded(dict(sourceContentPins=pins,producer=producer,privateReceiptsRequired=True,
              note='Retrieval timestamps and response headers remain in immutable private receipts, outside deterministic derived outputs.')),
         'field-dictionary.json':(definitions/'field-dictionary.json').read_bytes(),
         'usage.md':(definitions/'contract.md').read_bytes(),
-        'change-notes.json':encoded(dict(version=version,scope='Initial distinct activity dataset; no consumer adoption.',
+        'change-notes.json':encoded(dict(version=version,scope='Validated missing-source estimates and separate uncertainty; prior candidate preserved; no consumer adoption.',
              rows=len(rows),revisions=len(revisions),headline='experimental-monitored-sites;citywide-withheld',limitations=method['citywideReadiness']['reasons']))}
     rights=[k for k in pins if registry['sources'][k]['redistribution']!='verified']
-    manifest=dict(name=DATASET,version=version,title='Provo active transportation activity',schemaVersion=1,
+    manifest=dict(name=DATASET,version=version,title='Provo active transportation activity',schemaVersion=2,
         dependencyFingerprint=fingerprint,publicationReadiness=dict(ready=not rights,reasons=['reuse-unverified:'+k for k in rights]),
         indexReadiness=method['citywideReadiness'],reuse='Source-specific reuse review required; no blanket license applies to provider observations.',resources=[])
     for name,body in sorted(resources.items()):manifest['resources'].append(dict(name=name.rsplit('.',1)[0],path=name,bytes=len(body),hash='sha256:'+sha(body)))

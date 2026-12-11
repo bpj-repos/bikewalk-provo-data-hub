@@ -79,3 +79,24 @@ responses remain unavailable even when a response summary says zero.
   contact, fieldwork or recurring schedule occurred. Exact package/reuse approval is the
   remaining publication gate. No temporary worktree or browser tab was created; temporary
   local verification servers were stopped.
+
+## Owner-authorized missing-source extension
+
+The owner requested missing periods not mechanically depress activity, then clarified that
+reasonable trend lines matter more than perfect data. Implement method 2.0.0 with unchanged
+panel/baseline, separate observed/estimated contributions, explicit partial-period estimates,
+and a comparison of seasonal versus peer-supported whole-source estimates. Keep chronological
+selection/calibration/evaluation separate, retain actual held-out results, and expose wider
+historical-error envelopes and warnings where a confidence claim is unsupported. Preserve
+credible zeros, malfunction exclusions, old candidate bytes and source reuse/release gates.
+
+After verification and commit/push, create the explicitly requested Provo Streets Watch
+planning task: how to show activity alongside crashes, compare their association, communicate
+relative crash-to-activity trends and handle date-filter/coverage mismatch. Consider static
+summaries next to existing last-month/year counts. This is a planning handoff, not authority
+to implement a consumer, publish the candidate or claim a population exposure rate.
+
+The extension is implemented and verified: 89 Hub/260 crash tests, native-data parity,
+unchanged prior observed indices, deterministic complete ZIP, local catalog verification and
+backup restore passed. May now has a partial-period estimate; later complete outages remain
+unavailable. The separate PSW planning handoff follows code commit/push.

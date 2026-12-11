@@ -1,5 +1,5 @@
 {
-  "adjustments": "No imputation, weather correction, annualization or modeled replacement of observed activity. PEDAT is a separate provider-modeled measurement.",
+  "adjustments": "No replacement of native observations. Separately exported monthly missing-source index contributions may be estimated only by held-out-tested methods. No weather correction or annualization.",
   "allowUnverifiedContinuity": true,
   "baselineCandidates": [
     2023,
@@ -63,7 +63,44 @@
     "42": "100038866",
     "43": "100038865"
   },
-  "methodVersion": "1.0.0",
+  "methodVersion": "2.0.0",
+  "missingSources": {
+    "calibration": [
+      "2025-01",
+      "2025-06"
+    ],
+    "deployFrom": "2026-05",
+    "evaluation": [
+      "2025-07",
+      "2026-04"
+    ],
+    "maximumCombinedBias": 5,
+    "maximumCombinedHalfWidth": 50,
+    "maximumCombinedMAE": 15,
+    "maximumMissingWeight": 0.5,
+    "minimumCalibrationBlocks": 5,
+    "minimumEvaluationBlocks": 5,
+    "minimumPeerCorrelation": 0.5,
+    "minimumPeerImprovement": 0.1,
+    "minimumSelectionMonths": 6,
+    "nominalCoverage": 0.8,
+    "outageMonths": [
+      1,
+      2,
+      3
+    ],
+    "partialMinimumCoverage": 0.35,
+    "partialPolicy": "Prefer current partial-month stratified means when each day-type/bucket has at least 35% coverage and baseline remains fully supported. Publish a historical-error envelope covering calibration and evaluation mask errors; it is not an independently validated confidence interval. Label performance warnings rather than demand perfect data. Still require five calibration/evaluation months and bounded width.",
+    "rationale": "Thresholds fixed before evaluation: at most half the panel estimated; 80% empirical block coverage, <=5 index-point absolute combined bias, <=15 combined MAE and <=50 combined prediction half-width. At least five disjoint calibration/evaluation blocks per outage length. These small-sample screening gates are not citywide accuracy guarantees.",
+    "selectionTest": [
+      "2023-07",
+      "2023-12"
+    ],
+    "selectionTrain": [
+      "2023-01",
+      "2023-06"
+    ]
+  },
   "monitoringScope": "Experimental two-location monitoring panel, trail at 1300 W and northbound University Ave bicycle counter. No citywide inference; rolling/walking remain combined where source mode is undefined. SB is excluded from the entire headline panel, not replaced after malfunction. Signals and regional annual references remain separate measurements.",
   "panel": [
     {
@@ -93,5 +130,5 @@
   },
   "timestampPolicy": "Counter calendar columns are preserved as provider dates interpreted provisionally as America/Denver dates. ArcGIS UTC metadata applies to typed date fields and does not prove the meaning of calendar columns. Named AM/PM/Other buckets have unknown boundaries, so no fabricated UTC intervals are assigned. Signal offset-free report timestamps use America/Denver; ambiguous/nonexistent local instants are rejected. Daily modeled intervals use consecutive local midnights (23/24/25 hours). Configuration start strings with Z retain UTC meaning.",
   "timezone": "America/Denver",
-  "uncertainty": "Central estimate: equal physical-site weights. Symmetric +/- envelope covers trail weights 0.25/0.50/0.75 and leave-one-location-out values (weights 0/1), plus 80%/90%/100% coverage alternatives where computable. It is sensitivity to this observed panel, not a confidence interval and does not bound common sensor bias, relocation, nonrepresentative placement or missing modes. Coverage/baseline comparisons also exported separately."
+  "uncertainty": "Observed-only rows retain panel/coverage sensitivity. Estimated rows separately export missing-source error and panel sensitivity; plus_minus adds the two radii conservatively. Partial-period historical-error envelopes include calibration and evaluation errors and do not claim nominal confidence. Whole-source estimates require independent held-out gates. No range establishes citywide representativeness."
 }

@@ -422,3 +422,26 @@ for snapshot provenance, dependency setup and handoff behavior.
 The [neighborhood playbook](research/mock-traffic-study/README.md) provides an agent-facing procedure with criterion admission, verified source routes, prepared historical diagrams/narratives, study-scope mappings and a report template. `scripts.mock_study_evidence` verifies pinned resource hashes and retrieves site geometry plus deduplicated 12/36/60-month recorded-pattern evidence. It adds no classifier, publication, schedule, network dependency or change to released bytes. PSW remains owner of reports; runtime analysis reads only relevant public narratives and never media. Historical control/geometry evidence stays dated. Unsupported criteria are excluded before analysis rather than emitted as incomplete warrants. [Validation](research/mock-traffic-study/validation.md) distinguishes independent source replay, prepared-input reasoning and fresh-agent runs; no engineering-outcome accuracy is claimed.
 
 The count-free playbook also performs a dated school-context screen through `scripts.mock_study_context`: hashed Safe Routes 1.3.1 routes, plan points, school identities and matched bicycle annotations are selected within a documented 25 m discovery tolerance in UTM 12N. This is a read-only exploratory selection, not a new released spatial join, hazard measure or warrant. Future-snapshot and planned-campus inputs are excluded; archived approval and modeled-context provenance remain explicit. The coverage audit supplies fixed scope mappings and a PSW-text maintenance pathway. No new acquisition, consumer adoption or release is introduced.
+
+## Activity index missing-source extension (December 10, 2026)
+
+Activity method/release major 2 preserves native rows, the 2024 reference and fixed geographic
+panel while adding `pipelines.activity.missing`. It first uses current partial-month
+stratified means with at least 35% coverage per native stratum and a fully supported baseline.
+Where a source is wholly missing, seasonal and peer-scaled candidates undergo separated
+selection, calibration and evaluation with disjoint outage blocks. Observed zeros remain
+observed; excluded source values never become healthy observations. Configuration/membership
+breaks cannot be filled away. No observed panel weight is silently reassigned.
+
+The owner requested reasonable trend lines rather than perfect data. Partial estimates
+therefore carry a descriptive historical-error envelope and original performance warnings;
+whole-source estimates retain independent validation gates. The envelope, panel sensitivity,
+observed/estimated shares and per-site contributions are separate export fields. Native
+series and old candidate bytes remain unchanged. Four manifest-listed resources retain
+contributions, model selection, validation and masked known-data cases. The normal update,
+private receipts/backup, exact release approval, catalog-generated ZIP and withdrawal workflow
+are unchanged; no schedule, runtime service, acquisition or consumer changes are added.
+The [audit](research/activity-source-audit.md#missing-source-validation--method-200) records
+measured errors and the limited one-month whole-source support. Deployment and source reuse
+remain separate approval steps. Provo Streets Watch will separately assess visualization,
+crash/activity comparisons and incompatible date coverage at the owner's request.

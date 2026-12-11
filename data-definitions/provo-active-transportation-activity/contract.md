@@ -30,7 +30,7 @@ means separately by weekday/weekend and native AM/PM/Other bucket. Standardize t
 means to baseline counts of weekdays/weekends, sum, and divide by the similarly constructed
 baseline sum. Require 90% of expected days in every stratum, at least four baseline days,
 and at least 100 expected baseline passages in the month. Missing or tiny baseline support
-withholds that location and the combined index; weights are never silently reassigned.
+withholds that direct location index; the separate method below may estimate its contribution. Weights are never silently reassigned.
 No seasonal trend is inferred from comparing unlike calendar months.
 
 The central value equally weights the two physical locations. `plus_minus` is a symmetric
@@ -74,7 +74,7 @@ which reduces repeated-button-press inflation but remains dependent on recall/cy
 No conversion to people is made. PEDAT overlaps those inputs and cannot be summed with them.
 Overlapping PEDAT query windows can return different values: the longest query in a receipt
 is the primary daily series; shorter query variants remain separate diagnostic observations.
-They never enter a daily sum twice. No local correction or reconstruction is currently made.
+They never enter a daily sum twice. Native values are not replaced by the separate monthly index estimator.
 
 ## Quality and exclusions
 
@@ -107,3 +107,57 @@ Corrections under the same meanings use a patch; compatible new measurements use
 changes to panel/baseline/units/identity/index meaning require a major version. New sensors
 never silently alter weights. Unchanged semantic data/configuration/producer reuses the
 previous candidate. Private retrieval timestamps are excluded from deterministic outputs.
+
+
+## Missing-source method 2.0.0
+
+The goal is reasonable activity trends with visible uncertainty, not perfect measurements.
+The 2024 baseline and two 0.5 panel weights remain fixed. Native observations and period
+sums remain unchanged. Method/release major 2 adds explicit monthly estimated contributions;
+prior 1.0.0 candidate bytes are retained.
+
+Prefer a partial-period estimate when each current month weekday/weekend/native-bucket
+stratum has at least 35% coverage and the baseline still meets the ordinary 90%/minimum-total
+rules. The same stratified means estimate the monthly relative activity; fewer reporting days
+do not mechanically reduce it. This assumes the remaining days reasonably represent the
+missing ones. The separate contribution table exposes minimum native coverage and labels
+this modeled value. Both locations may use partial-period estimates if each has sufficient
+current observations; neither is inferred from an entirely empty panel.
+
+For a wholly missing source, compare a seasonal-baseline estimate (index 100) with a peer
+relative-change model fitted as the median target/peer index ratio. Train on January–June
+2023, select on July–December 2023, then refit the peer scale on 2023. Prefer the peer only
+with correlation at least 0.5 and selection MAE at least 10% better. These are different
+settings; the peer does not automatically become a valid substitute. Calibration uses
+January–June 2025 and untouched evaluation uses July 2025–April 2026. The 2024 baseline is
+never counted as successful reconstruction. Estimates begin May 2026, after evaluation.
+The intervals and selected model are not refitted to make evaluation pass.
+
+For 1/2/3-month whole-source outages, use disjoint chronological blocks. Calibration scores
+are block maxima of absolute site errors divided by sqrt(outage position). The finite-sample
+80% quantile determines the radius, which grows with sqrt(outage duration). Require at least
+five calibration and five evaluation blocks, >=80% empirical block coverage, combined-index
+absolute bias <=5 points, MAE <=15 and prediction half-width <=50. Missing whole-source weight
+may not exceed 0.5, and an observed comparison source must remain. A failed gate withholds
+whole-source estimation; weights never shift. With present history only a one-month trail
+outage passes. Northbound whole-source reconstruction fails; longer outages lack calibration.
+
+Partial-period tests remove every third day and the trailing half of known months. Months,
+not correlated mask variants, are the independent block count. Require at least five
+calibration/evaluation months and a bounded half-width. To support useful trend lines despite
+imperfect performance, publish a descriptive historical-error envelope covering the largest
+calibration/evaluation mask error, while retaining the ORIGINAL calibration-interval coverage
+and bias warnings. This envelope uses evaluation outcomes and is explicitly **not** an
+independently validated 80% confidence interval. Do not claim that its retrospective coverage
+guarantees future coverage or covers all missingness patterns.
+
+`prediction_plus_minus` is the fixed-weight sum of estimated contribution error radii;
+`sensitivity_plus_minus` separately reports weighting sensitivity. Their conservative sum
+forms the displayed `plus_minus`; lower bounds are truncated at zero. This is an uncertainty
+summary for the monitored panel, not citywide risk. Observed-only values/ranges retain their
+previous meaning. `observed_weight` and `estimated_weight` describe monthly index contributions,
+not fractions of citywide travel; partial raw measurements remain inspectable separately.
+
+`index-contributions.csv`, `missing-source-models.json`, `missing-source-validation.csv` and
+`missing-source-holdouts.csv` are manifest-listed and included in the maintained ZIP. No
+weather model, raw count imputation, crash ratio, causal analysis or consumer change is added.

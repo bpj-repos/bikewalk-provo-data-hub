@@ -7,3 +7,6 @@
 - `activity/` retains provider receipts, normalizes native activity measurements, derives coverage-controlled monitoring indices and sensitivity, and prepares immutable private packages. [Contract and maintenance](../docs/operations/activity.md).
 
 Operator commands live in [scripts](../scripts/README.md). Reviewed schemas and source definitions live in [data-definitions](../data-definitions/README.md).
+
+Activity `missing.py` owns fixed-panel missing-source estimates and chronological held-out
+validation; it does not modify native counts or implement consumer crash/activity ratios.

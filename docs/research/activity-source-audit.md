@@ -96,8 +96,8 @@ Its protocol supplies 2019 reconciled two-hour windows, while 2021–2026 publis
 lack actual dates/durations. Station names include 590 N University, 590 S Freedom and River
 Trail/500 N (later Paul Ream Park), not verified identical counting lines for these devices.
 Counter bucket clock bounds are also unverified. Therefore no honest matched manual accuracy
-score can be calculated from this pin. No reconstruction model is implemented, so artificially
-withheld reconstruction performance is not claimed. No weather/calendar model is fitted.
+score can be calculated from this pin. The initial 1.0.0 candidate had no reconstruction model or artificially
+withheld reconstruction performance; method 2.0.0 results are recorded below. No weather/calendar model is fitted.
 
 ## Source reuse
 
@@ -119,3 +119,36 @@ independent observers on a subset, record weather/events and device uptime, and 
 held-out locations/windows after fixing rules. Report absolute and relative error by setting,
 zero denominators and systematic bias; do not select windows after seeing favorable results.
 These are proposed fieldwork and validation steps. No fieldwork or external contact occurred.
+
+## Missing-source validation — method 2.0.0
+
+The owner asked for reasonable trends despite imperfect coverage. The new method preserves
+actual observations and the fixed panel, but adds separately labeled index estimates.
+A chronological comparison selected the simple seasonal baseline over a scaled peer model
+for both sources. Whole-source one-month held-out performance (10 evaluation months):
+
+| Missing source | Combined-index bias | MAE | Original 80% interval coverage | Result |
+|---|---:|---:|---:|---|
+| River Trail | -1.50 | 4.69 | 10/10 months | Supported for one-month outages |
+| University northbound | -9.39 | 14.50 | 5/10 months | Whole-source estimate withheld |
+
+Two/three-month outages have only three/two independent calibration blocks, below the
+predeclared five-block minimum. Overlapping windows are not counted as independent evidence.
+The 2024 baseline was not used as a held-out prediction target. Model selection and calibrated
+whole-source intervals were not adjusted to make the evaluation pass.
+
+For partial periods, tests removed every third day and the trailing half of known months.
+Across 10 evaluation months, trail combined-index bias/MAE were +1.05/2.46 points;
+northbound +0.88/5.06 points. The original calibration-only interval covered both mask
+variants in 8/10 trail months and 7/10 northbound months. Rather than pretending this is
+perfect calibration, the published partial-period radius covers the largest observed
+calibration/evaluation mask error (29.47 trail or 46.75 northbound site-index points), with
+the original undercoverage warning retained. It is a descriptive historical-error envelope;
+its use of evaluation errors precludes a fresh independent nominal-coverage claim.
+
+May 2026 can therefore use the remaining northbound observations instead of throwing them
+away. The combined estimate is 90.34 with an overall ±26.98 envelope: ±23.38 missing-source
+error plus ±3.61 panel sensitivity. Half of the fixed index weight is labeled estimated.
+This is neither a zero-fill nor a shift of weights to the trail. Later months with no usable
+panel observations remain unavailable. Field calibration, representative citywide sampling
+and missing-not-at-random patterns beyond the tested masks remain unverified.

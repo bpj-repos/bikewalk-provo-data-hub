@@ -1,5 +1,20 @@
 # BikeWalk Provo Data Hub system design
 
+## Standalone transit research preview (December 10, 2026)
+
+`scripts.build_transit_preview` verifies a checksummed retained UTA CSV receipt and
+builds a standalone local HTML/SVG page with five fixed views, coverage evidence and
+normalized chart JSON. All computation runs at build time using the standard
+library; the browser has no selectors, filters, scripts or source API dependency.
+This is an explicitly local research prototype, separate from crash Trends and
+approved Hub releases. Source inputs and generated builds remain outside tracked
+public packages. There is no acquisition schedule, release registration, public
+deployment or consumer adoption. Refresh means reviewing a new compatible source
+snapshot and rebuilding a new output directory; retained prior inputs/outputs
+provide rollback. The [preview contract and operations](operations/transit-preview.md)
+define populations, missingness, route-mode separation, chart derivations and
+verification limits. Final application hosting remains a separate decision.
+
 ## Active transportation activity candidate (December 10, 2026)
 
 `provo-active-transportation-activity` is a distinct private candidate with maintained

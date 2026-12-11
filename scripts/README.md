@@ -1,5 +1,9 @@
 # Operator commands
 
+- `python3 -m scripts.build_transit_preview SNAPSHOT NEW_OUTPUT` verifies a retained
+  UTA receipt and builds the five-view standalone static local research page.
+  See [transit preview operations](../docs/operations/transit-preview.md).
+
 Run module commands from the repository root. Use a new output directory for builders. Crash commands require the pinned pipeline environment and PYTHONPATH=.:pipelines/crashes/src.
 
 `python -m scripts.activity update` refreshes the distinct activity dataset and prepares a

@@ -22,6 +22,10 @@ Start with the [contributor quick start and reuse terms](CONTRIBUTING.md) to bui
 
 ## Dataset usage
 
+Local research: the [standalone transit use preview](docs/operations/transit-preview.md)
+builds five static visualizations from a checked UTA snapshot. It is not a published
+dataset or an extension of crash Trends.
+
 | Dataset | Usage guide | Released data |
 |---|---|---|
 | Annual transportation counts | [Guide](docs/datasets/annual-transportation-counts.md) | [Release pin](releases/baseline-pins/counts-1.0.1.json) · [Published ZIP](https://bikewalk-provo-data-hub.vercel.app/downloads/annual-transportation-counts/1.0.1/annual-transportation-counts-1.0.1.zip) |

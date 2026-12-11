@@ -1,0 +1,97 @@
+{
+  "adjustments": "No imputation, weather correction, annualization or modeled replacement of observed activity. PEDAT is a separate provider-modeled measurement.",
+  "allowUnverifiedContinuity": true,
+  "baselineCandidates": [
+    2023,
+    2024
+  ],
+  "baselineDecision": "2024 chosen after retained audit: all 12 months have all three daily buckets at trail and northbound sites; MAG annual values differ by only 3 and 1 respectively. 2023 is a baseline sensitivity diagnostic. No complete common signal baseline exists.",
+  "baselineYear": 2024,
+  "boundary": {
+    "path": "releases/datasets/provo-bicycle-traffic-stress/1.1.0/boundary.geojson",
+    "sha256": "77dfbdbe73a0e9002caa560cd1623fdaaedd39d53429583cfe61786f7a21deea"
+  },
+  "citywideReadiness": {
+    "ready": false,
+    "reasons": [
+      "no-representative-sampling-frame",
+      "no-reviewed-fixed-geographic-weights",
+      "no-independent-matched-validation",
+      "no-common-baseline-across-settings",
+      "counter-configuration-history-unresolved"
+    ]
+  },
+  "componentSettings": [
+    "street-crossings",
+    "on-street-bicycle-counters",
+    "trails"
+  ],
+  "counterSites": {
+    "100005179": {
+      "continuityVerified": false,
+      "epoch": "history-unresolved",
+      "physicalSite": "provo-river-trail-1300w",
+      "reason": "Inventory says previously Poplar Lane; relocation date and old coordinates unverified.",
+      "setting": "trails",
+      "validFrom": null,
+      "validTo": null
+    },
+    "100038865": {
+      "continuityVerified": false,
+      "epoch": "unreviewed",
+      "physicalSite": "university-us189",
+      "quarantineFrom": "2025-07-01",
+      "reason": "Unexplained July 2025 onward discontinuity; MAG 2025 total missing.",
+      "setting": "on-street-bicycle-counters",
+      "validFrom": null,
+      "validTo": null
+    },
+    "100038866": {
+      "continuityVerified": false,
+      "epoch": "unreviewed",
+      "physicalSite": "university-us189",
+      "reason": "Historical configuration continuity and bucket definitions unverified.",
+      "setting": "on-street-bicycle-counters",
+      "validFrom": null,
+      "validTo": null
+    }
+  },
+  "exclusions": [],
+  "indexStart": "2023-01",
+  "magMatches": {
+    "2": "100005179",
+    "42": "100038866",
+    "43": "100038865"
+  },
+  "methodVersion": "1.0.0",
+  "monitoringScope": "Experimental two-location monitoring panel, trail at 1300 W and northbound University Ave bicycle counter. No citywide inference; rolling/walking remain combined where source mode is undefined. SB is excluded from the entire headline panel, not replaced after malfunction. Signals and regional annual references remain separate measurements.",
+  "panel": [
+    {
+      "metric": "counter-passages",
+      "setting": "trails",
+      "siteId": "udot-counter:100005179",
+      "weight": 0.5
+    },
+    {
+      "metric": "counter-passages",
+      "setting": "on-street-bicycle-counters",
+      "siteId": "udot-counter:100038866",
+      "weight": 0.5
+    }
+  ],
+  "thresholdRationale": "Require 90% coverage separately in month/weekday-weekend/native-bucket strata and at least four baseline days. Pool baseline expected-month passages before division and require 100 passages; zero/small denominators withhold values. Flag seven identical days and tenfold/100-count spikes for review, without deleting observed values. Exclude the documented SB malfunction period; do not suppress real events merely because they are large. Range is method sensitivity, not statistical confidence or citywide error.",
+  "thresholds": {
+    "maximumSensitivitySpreadPoints": 15,
+    "minimumBaselineDays": 4,
+    "minimumBaselineMean": 0,
+    "minimumBaselineTotal": 100,
+    "minimumStratumCoverage": 0.9,
+    "sourceStaleDays": 60,
+    "spikeMedianMultiplier": 10,
+    "spikeMinimumCount": 100,
+    "stuckRunDays": 7
+  },
+  "timestampPolicy": "Counter calendar columns are preserved as provider dates interpreted provisionally as America/Denver dates. ArcGIS UTC metadata applies to typed date fields and does not prove the meaning of calendar columns. Named AM/PM/Other buckets have unknown boundaries, so no fabricated UTC intervals are assigned. Signal offset-free report timestamps use America/Denver; ambiguous/nonexistent local instants are rejected. Daily modeled intervals use consecutive local midnights (23/24/25 hours). Configuration start strings with Z retain UTC meaning.",
+  "timezone": "America/Denver",
+  "uncertainty": "Central estimate: equal physical-site weights. Symmetric +/- envelope covers trail weights 0.25/0.50/0.75 and leave-one-location-out values (weights 0/1), plus 80%/90%/100% coverage alternatives where computable. It is sensitivity to this observed panel, not a confidence interval and does not bound common sensor bias, relocation, nonrepresentative placement or missing modes. Coverage/baseline comparisons also exported separately."
+}

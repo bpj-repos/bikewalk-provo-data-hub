@@ -10,9 +10,15 @@ from urllib.request import Request, urlopen
 HOST='https://bikewalk-provo-data-hub.vercel.app'
 p=argparse.ArgumentParser(description=__doc__)
 p.add_argument('public',type=Path)
-p.add_argument('--stage')
+hosts=p.add_mutually_exclusive_group()
+hosts.add_argument('--stage')
+hosts.add_argument('--local',help='Verify a private rehearsal served on an HTTP loopback URL')
 a=p.parse_args()
-base=(a.stage or HOST).rstrip('/')
+base=(a.local or a.stage or HOST).rstrip('/')
+if a.local:
+    local=urlparse(base)
+    if local.scheme!='http' or local.hostname not in ('localhost','127.0.0.1','::1') or local.username or local.password or local.path or local.query or local.fragment:
+        raise ValueError('Local rehearsal must use an HTTP loopback origin')
 headers={'Origin':'https://projects.bikewalkprovo.org'}
 if a.stage:
     if not re.fullmatch(r'https://bikewalk-provo-data-[a-z0-9]+-brycepjs-projects\.vercel\.app',base):

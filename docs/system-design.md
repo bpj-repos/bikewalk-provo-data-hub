@@ -1,5 +1,38 @@
 # BikeWalk Provo Data Hub system design
 
+## Active transportation activity candidate (December 10, 2026)
+
+`provo-active-transportation-activity` is a distinct private candidate with maintained
+UDOT counter, MAG annual inventory and pilot ATSPM acquisition. `scripts.activity update`
+orchestrates complete ID/page validation, immutable raw receipts, ordered revision replay,
+source-qualified normalization, coverage, experimental index/sensitivity and deterministic
+manifest/ZIP preparation. Per-source and historical-window refreshes use the same path;
+offline replay performs no network acquisition. Nonblocking locks, verified checkpoints,
+immutable outputs and a last-good status pointer preserve prior candidates on failure.
+The only added runtime dependency is reuse of the Hub's existing Shapely environment.
+
+Native passages, presses, requested cycles, buffered detections and modeled crossings remain
+separate. Annual summaries never become daily data. Identical provider duplicates collapse;
+changed observations retain revision evidence. Pinned municipal geometry distinguishes
+Provo from regional reference sites. Configuration/recall history, source-through dates,
+missing observations, provisional periods and source reuse limits stay explicit.
+
+The owner accepted flawed measurements with a ± sensitivity range and exclusion of strong
+apparent malfunctions. The fixed two-location index uses River Trail/1300 W and University
+northbound, 2024=100, equal physical-site weights and matched month/day-type/bucket coverage.
+The southbound malfunction period is excluded, and that device is outside the headline panel
+for all years. The range covers panel/coverage choices, not statistical confidence or
+citywide validity. Partial or unsupported periods remain withheld; signals are separate
+measurements without an approved comparable baseline. [Method and scope](../data-definitions/provo-active-transportation-activity/contract.md).
+
+Every export is manifest-listed; existing catalog assembly generates the complete download.
+Exact owner manifest and source-reuse decisions gate registration. Public pins, consumers,
+withdrawal semantics and deployment ownership are unchanged. The local catalog verifier now
+accepts an explicitly constrained HTTP loopback origin for private rehearsals, retaining all
+byte/MIME/CORS/attachment checks. There is no new hosted service, consumer change or installed
+schedule. Monthly review is proposed only. Private receipts/backups must be restored separately
+from Git using configured roots and explicit ordered receipts. [Operations and evidence limits](operations/activity.md).
+
 Reviewed November 11, 2026 against the Hub implementation, release ledger, public catalog and consumer repositories. The catalog listed eight datasets. The [migration closeout](history/hub-migration-completion.md) records the November 8 baseline and its verification. Update this document alongside changes to the system under [AGENTS.md](../AGENTS.md).
 
 The November 8 filesystem migration groups human documentation in docs, commands in scripts, reusable processing code in pipelines, definitions in data-definitions, approved packages in releases and regressions in tests. The [repository guide](../README.md) and [command index](../scripts/README.md) are the navigation entry points. The public URL layout, definitions and approved package bytes reproduce the pre-migration baseline. Local active crash data now lives under private/active/crashes, with restricted historical aliases and separate intake, candidates, reviews, exports, backups and archives. See [the migration runbook](operations/layout-migration.md).

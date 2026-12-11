@@ -28,6 +28,7 @@ Start with the [contributor quick start and reuse terms](CONTRIBUTING.md) to bui
 | Safe Routes to School | [Guide](docs/datasets/safe-routes-to-school.md) | [Repository packages](releases/datasets/safe-routes-to-school/) |
 | Active transportation crashes | [Guide](docs/datasets/annual-at-crash-aggregates.md) | [Repository packages](releases/datasets/annual-at-crash-aggregates/) |
 | Provo bicycle traffic stress | [Guide](docs/datasets/provo-bicycle-traffic-stress.md) | [Repository packages](releases/datasets/provo-bicycle-traffic-stress/) |
+| Active transportation activity | [Guide](docs/datasets/provo-active-transportation-activity.md) | Private candidate; source reuse and exact-release approval pending |
 
 ## Build and check
 

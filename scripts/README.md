@@ -2,6 +2,12 @@
 
 Run module commands from the repository root. Use a new output directory for builders. Crash commands require the pinned pipeline environment and PYTHONPATH=.:pipelines/crashes/src.
 
+`python -m scripts.activity update` refreshes the distinct activity dataset and prepares a
+private candidate. `import-snapshot`, `prepare`, `status`, `validate` and `register` support
+frozen replay and exact-pin review. Use the Hub GIS environment and see the
+[activity workflow](../docs/operations/activity.md). No automatic publication or schedule.
+`verify_public_catalog --local http://127.0.0.1:PORT` verifies a private local catalog rehearsal.
+
 | Command | Purpose |
 |---|---|
 | `python3 -m scripts.adopt_routes --help` | Historical compatibility adapter. Maintained map adoption lives in Streets Watch `scripts/safe-routes-update.mjs`. |

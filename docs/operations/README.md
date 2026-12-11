@@ -8,6 +8,7 @@
 | Generate a city point layer and open it in mapping software | [City mapping](city-crash-mapping.md) |
 | Receive crash data, compare consumers or restore retained pins | [Crash updates and recovery](crash-updates-and-recovery.md) |
 | Refresh citywide bicycle traffic stress and its dependencies | [Traffic stress](traffic-stress.md) |
+| Refresh activity measurements, replay receipts and review the monitoring index | [Activity workflow](activity.md) and [implementation plan](activity-implementation-plan.md) |
 | Find active data, private reviews or backups | [Private workspace](private-workspace.md) |
 | Understand the filesystem migration and rollback | [Layout migration](layout-migration.md) |
 

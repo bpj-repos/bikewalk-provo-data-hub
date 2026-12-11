@@ -1,5 +1,7 @@
 # Data definitions
 
+- `provo-active-transportation-activity/` defines native measurements, source rights, fixed monitoring panel, exclusions, sensitivity, field meanings and release policy. [Usage](../docs/datasets/provo-active-transportation-activity.md).
+
 - `annual-transportation-counts/` holds the contract, protocol, field mapping, source ledger and reviewed historical exceptions.
 - `safe-routes-to-school/` holds version-specific coverage text and the reviewed campus baseline.
 - `provo-bicycle-traffic-stress/` holds the citywide method and public field contract.

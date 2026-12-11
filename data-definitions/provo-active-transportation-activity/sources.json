@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "snapshotRelativePath": "docs/research/transportation-source-snapshots/counts-and-intersections-2026-11-08",
+  "sources": {
+    "counter-sites": {"kind":"arcgis", "endpoint":"https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/EcoCounterSites/FeatureServer/8", "where":"UPPER(city) = 'PROVO'", "provider":"UDOT / MAG", "itemId":"c7340017845a4f6fac932e107e86ef15", "cadenceProposal":"monthly", "redistribution":"unverified", "permissionEvidence":null},
+    "counter-observations": {"kind":"arcgis", "endpoint":"https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/Transit_and_Trails_Counter_Summary/FeatureServer/0", "where":"siteId IN (100005179,100038865,100038866)", "provider":"UDOT / MAG", "itemId":"f0c85fccbb764f178938d4d4399d5f90", "cadenceProposal":"monthly with annual full replay", "redistribution":"unverified", "permissionEvidence":null},
+    "mag-counter-sites": {"kind":"arcgis", "endpoint":"https://services2.arcgis.com/EiGeaCDLpVDPqdJ5/arcgis/rest/services/MAG_Trail_Counters/FeatureServer/0", "where":"1=1", "provider":"MAG", "itemId":"7a9374e0920f43a496049615e96495c3", "cadenceProposal":"quarterly", "redistribution":"unverified", "permissionEvidence":null},
+    "signal-locations": {"kind":"roster", "endpoint":"https://atspm.udot.utah.gov/config/api/v1/Area/20/locations", "parameters":{"$select":"locationIdentifier,primaryName,secondaryName,latitude,longitude,start,id", "$count":"true"}, "provider":"UDOT", "cadenceProposal":"monthly", "redistribution":"unverified", "permissionEvidence":null},
+    "signal-report": {"kind":"reports", "endpoint":"https://atspm.udot.utah.gov/report/api/v1/", "provider":"UDOT", "locationIdentifiers":["6444","6412","6611"], "cadenceProposal":"monthly; short controller windows and daily PEDAT estimates", "redistribution":"unverified", "permissionEvidence":null}
+  },
+  "privateBoundary":"Raw bytes, HTTP metadata, request windows and revisions stay in the private activity workspace. Candidate exports remain private until source reuse and exact manifest approval.",
+  "supportingSources":[
+    {"id":"manual-counts", "dataset":"annual-transportation-counts", "version":"1.0.1", "role":"independent comparison only where site, date, mode and time window match"},
+    {"id":"mag-reports", "url":"https://magutah.gov/at-counts/", "role":"dependent provider cross-check; annual reports do not create daily observations"},
+    {"id":"pedat-method", "url":"https://rosap.ntl.bts.gov/view/dot/92779", "role":"modeled-crossing interpretation; does not license source data"},
+    {"id":"button-research", "url":"https://rosap.ntl.bts.gov/view/dot/75586", "role":"measurement/validation context; not local calibration"}
+  ]
+}

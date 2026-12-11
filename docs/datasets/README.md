@@ -3,6 +3,7 @@
 | Dataset | Usage, meaning and definitions |
 |---|---|
 | Annual transportation counts | [Usage](annual-transportation-counts.md), [Contract](../../data-definitions/annual-transportation-counts/contract.md), [protocol](../../data-definitions/annual-transportation-counts/protocol.md) and [publication decision](../decisions/counts-publication-2026-11-07.md) |
+| Active transportation activity | [Usage](provo-active-transportation-activity.md), [native measurements and experimental index](../../data-definitions/provo-active-transportation-activity/contract.md), [audit](../research/activity-source-audit.md) |
 | Safe Routes to School | [Usage](safe-routes-to-school.md), [Coverage 1.0.0](../../data-definitions/safe-routes-to-school/coverage-1.0.0.md), [coverage 1.1.0](../../data-definitions/safe-routes-to-school/coverage-1.1.0.md) and [campus decision](../decisions/treeside-planned-campus.md) |
 | Annual active transportation crashes | [Usage and city downloads](annual-at-crash-aggregates.md), [Population and migration](../history/annual-crash-migration.md), [producer transfer](../history/crash-producer-transfer.md) and [update guide](../operations/crash-updates-and-recovery.md) |
 | Utah city annual crashes | [City population, coverage, ZIP registration and contribution](../operations/city-crash-data.md) |

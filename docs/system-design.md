@@ -462,7 +462,10 @@ weakens its linkage.
 The FARS outcome and label adapters feed the Hub's summaries and versioned
 annual package. Release 2.0.0 uses the integrated Provo crash population and
 includes the accepted public FARS facts and labeled source tables. The
-Streets Watch projection uses a selected set of public FARS fields and attaches
-them to the existing crash detail. Publication and consumer adoption still
+Streets Watch projects all retained public FARS tables and rows into the existing
+crash detail, showing official field titles, source columns, readable values and
+original codes. Compact fields remain for established consumer calculations;
+complete source-table fields are displayed without suppression and independently
+indexed for filtering. Publication and consumer adoption still
 require the summary-readiness gate and exact release pins. See the
 [FARS operations notes](operations/crash-updates-and-recovery.md#fars-source-intake).

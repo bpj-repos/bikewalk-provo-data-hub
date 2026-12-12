@@ -509,6 +509,26 @@
       "dataset": "annual-at-crash-aggregates",
       "version": "1.1.5",
       "sha256": "30e57291c795a25feb3eef7c4ae8b619ad88138ddbfa8ca8823bdc3578c37871"
+    },
+    {
+      "dataset": "provo-crash-street-membership",
+      "version": "1.2.8",
+      "sha256": "6f821db14939f0c4ff8b1a09d82f1d55c4820d069cea4007ef442f5228f5b90b"
+    },
+    {
+      "dataset": "provo-crash-occurrence-time",
+      "version": "1.2.8",
+      "sha256": "1084126b683e8bace22357c8e8a30e14c3e80fdcc53abdf864007b5e635f6314"
+    },
+    {
+      "dataset": "provo-crash-road-segments",
+      "version": "1.10.0",
+      "sha256": "154f48486dccc145b565d6003f23068650279857239fc25d137b218bf1b8c3b9"
+    },
+    {
+      "dataset": "annual-at-crash-aggregates",
+      "version": "2.0.0",
+      "sha256": "f8cc3b59fa2a2741b1b846c95acdde03caae0fa652dc1c98782d0acddcdfaf78"
     }
   ],
   "publicCityReleases": [

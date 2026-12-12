@@ -20,7 +20,7 @@ WORDS = {**DIR, 'AVE': 'AVENUE', 'ST': 'STREET', 'RD': 'ROAD', 'PKWY': 'PARKWAY'
 DIRECTION = r'(?:NORTH|SOUTH|EAST|WEST)'
 GRID = rf'\d+ {DIRECTION}'
 AVENUE = re.compile(r'\bUNIVERSITY\s+AVE(?:NUE)?\b', re.I)
-FIELDS = {'Utah Crash Data Portal': 'Road name', 'UDOT': 'Main road name'}
+FIELDS = {'Utah Crash Data Portal': 'Road name', 'UDOT': 'Main road name', 'NHTSA FARS': 'Road name'}
 
 
 def digest(raw):

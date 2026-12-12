@@ -28,7 +28,7 @@ def fingerprint(o, *, legacy=False):
         m.get('observedAt',{}).pop('sourceValue',None)
     elif o['sourceKey'] == 'udot-crashes':
         for key in ['OBJECTID','CURRENT_AS_OF_DATE']: m.pop(key,None)
-    else:
+    elif o['sourceKey'] == 'utah-crash-portal':
         m['crash']['crashDateandTime']=_date(o['observedAt']).isoformat()
         for key in ['longitude','latitude']:
             if m['crash'].get(key) is not None:m['crash'][key]=float(m['crash'][key])
@@ -108,7 +108,8 @@ def candidate_rows(state):
 
 
 def make_collection(old, state, policy, now, evidence_path, report_hash, decisions=()):
-    observations=deepcopy(state['observations'])
+    from .fars import SOURCE
+    observations=deepcopy({k: v for k, v in state['observations'].items() if v['sourceKey'] != SOURCE})
     locals=local_rows(observations.values())
     review_rows=review(locals,candidate_rows(state),policy)
     indexed={r['police']['id']:r for r in review_rows}
@@ -173,6 +174,10 @@ def make_collection(old, state, policy, now, evidence_path, report_hash, decisio
     actual=flatten(combined)
     if set(actual)!=set(expected) or any(fingerprint(actual[k])!=fingerprint(v) for k,v in expected.items()):
         raise ValueError('Source preservation failed')
+    from .fars_matching import reconcile
+    fars_report = reconcile(combined, old, state)
+    if fars_report:
+        combined['farsReview'] = fars_report
     return {**combined,'statePortalSummary':portal_summary},review_rows,[]
 
 

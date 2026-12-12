@@ -383,3 +383,37 @@ PSW PR #442 merged as `d9eeebaf68666c39a758ec7689b822992a531cc5` after required 
 Rendered production checks passed for the map, three concern pages and Trends. The distinct map-linked Trends population advances from 89 to 91 records for 2026; partial-year labeling remains visible and 2026 remains excluded from population-rate comparisons. Selected data/map assertions, typechecking, 13 concern-import assertions and six focused Chromium/WebKit cases passed. The full nightly browser suite was not repeated. `psw-adoption.json` retains deployment, rollback, concern and rendered verification evidence.
 
 PSW preserved and SHA-256 verified 62 private verification files in its ignored `.artifacts/crash-refresh-20261210` directory before removing `/private/tmp/psw-crash-refresh-20261210` without force. Branch `feature/crash-refresh-20261210` at `558694f0534eeb5b7f161fdfafa7ab446f840519` remains. Its preview is stopped and verification browsers are closed. `psw-cleanup.json` records the merge, clean-worktree and active-use checks. No temporary Hub worktree or interactive browser tab was created.
+
+## FARS source intake
+
+The online coordinator passes `--check-fars` to the existing updater. A
+standalone check uses that flag on `scripts.update_crashes`. The local cache
+under `incident-updates/fars/` retains national and auxiliary archives by SHA-256,
+with a receipt for the exact bytes selected per year. The archive server
+validators avoid unchanged downloads, with a full archive check after 92 days.
+An unavailable required file stops that run and retains the previous collection.
+An attempted future year with no archive ends year discovery. Offline
+`--check-fars` consumes a retained index. Ordinary offline summary and recovery
+runs reuse the FARS observations pinned in the input state.
+
+Read `farsReview` in the collection candidate. A review packet passed with
+`--fars-review` supplies `collectionSha256`, `farsReceiptSha256` and a
+`decisions` object keyed by FARS observation ID. Each decision needs the
+report's `basis`, `reviewer`, `reason` and an `action` of `match`, `admit`
+or `reject`. A match also needs the target `groupId`. Review clock or location
+disagreement, incident context, cities and nearby state candidates before
+admission. Refreshes can invalidate earlier review evidence. Use the existing
+summary assignment and readiness checks after any accepted attachment or
+addition.
+
+Initial rule activation uses `enableRule: local-minute-coordinate-mode-v1` and
+a `validation` record in the packet. Validate the clear-case cohort against
+local evidence before activation. The rule accepts a unique mutually
+uncontested candidate with a compatible AT mode, occurrence times within one
+minute, and coordinates within 30 metres. Police report times can suggest
+candidates for review. They do not alone establish a clear match.
+
+The candidate must pass both test groups and the existing publishing and
+consumer verification steps. Compare the new annual rows against the prior
+series; include source-coverage counts and explain unresolved identities in
+the adoption receipt.

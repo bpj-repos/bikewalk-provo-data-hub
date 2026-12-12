@@ -62,3 +62,23 @@ Coverage figures describe the retained source captures and may be newer than the
 The [Provo crash street membership contract](crash-street-membership.md) documents the crash-ID join and release inputs.
 
 The [Provo crash occurrence-time contract](crash-occurrence-time.md) documents local weekday, minute, precision and conflicts.
+
+## Integrated FARS candidate
+
+When a verified managed collection contains accepted FARS observations, the
+integrated Provo builder counts each managed crash once. It uses Portal
+municipal assignment where present, with the pinned Provo boundary for located
+UDOT and FARS records without a Portal observation. Mode counts use the
+Portal classification when available, then UDOT, then FARS. The downloadable
+FARS facts retain other source classifications. FARS fatality outcomes preserve person-level sources
+and the separate counts of all deaths and deaths of AT participants. An event
+can qualify because someone walking, cycling or using another AT conveyance
+was involved, including crashes in which only a motorist died.
+
+This is a change to the population definition. The first integrated release
+requires a major version with a comparison to the prior annual rows. Earlier
+published versions retain their original population and checksums. The builder
+includes the full public FARS facts as a manifest-listed resource. The
+associated person, vehicle and supplemental rows use FARS keys scoped to their
+case and year. The package does not expose private matching evidence or police
+records. See [the FARS label contract](crash-export-values.md#nhtsa-fars-values).

@@ -230,7 +230,7 @@ def inventory(features, boundary, rules, source_pin):
 
 def crash_evidence(group):
     observations = [r for o in group['observations'] for r in [o,*([o['statePortal']] if o.get('statePortal') else [])]]
-    priority = {'utah-crash-portal':0,'udot-crashes':1,'provo-police-incidents':2}
+    priority = {'utah-crash-portal':0,'udot-crashes':1,'provo-police-incidents':2, 'nhtsa-fars':3}
     observations.sort(key=lambda o:(priority[o['sourceKey']],o['id']))
     locations, roads, references = [], [], []
     for o in observations:
@@ -241,6 +241,8 @@ def crash_evidence(group):
             road = o['metadata']['crash'].get('roadName')
         elif src == 'udot-crashes':
             road = o['metadata'].get('MAIN_ROAD_NAME')
+        elif src == 'nhtsa-fars':
+            road = o['metadata']['tables']['national.accident'][0]['TWAY_ID']
         else:
             road = None
         if road:

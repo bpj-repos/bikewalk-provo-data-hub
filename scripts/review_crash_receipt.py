@@ -89,7 +89,8 @@ def review(output, previous_export, export_pin, follow_cases, map_snapshot=None,
         annual = {AT: {
             'comparedVersion':version,
             'changedYears':{y:[old_rows.get(y),new_rows.get(y)] for y in sorted(old_rows.keys()|new_rows.keys()) if old_rows.get(y)!=new_rows.get(y)},
-            'changedFiles':sorted(k for k,v in old.items() if (new/k).read_bytes()!=v),
+            'changedFiles':sorted(k for k in set(old) | {p.name for p in new.iterdir() if p.is_file()}
+                                  if k != 'datapackage.json' and (k not in old or not (new/k).exists() or (new/k).read_bytes()!=old[k])),
         }}
         details = export_concern_details(mf.parent,pin)
         (stage/'details.json').write_text(json.dumps(details,sort_keys=True,separators=(',',':'))+'\n')

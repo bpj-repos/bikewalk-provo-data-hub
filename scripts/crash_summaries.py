@@ -48,6 +48,20 @@ def evidence(group):
         src, meta = o['sourceKey'], o['metadata']
         record = {k:o.get(k) for k in ('id','observedAt','timePrecision','dateMeaning','mode','modes')}
         result.append(record)
+        if src == 'nhtsa-fars':
+            from danger_zones.fars_labels import display_rows
+            tables_fars = display_rows(o)['tables']
+            record['fars'] = {
+                table: [{k: row[k] for k in fields if k in row} for row in tables_fars[table]['readable']]
+                for table, fields in (
+                    ('national.accident', ('TWAY_ID','TWAY_ID2','HARM_EV','MAN_COLL','LGT_COND','WEATHER','FATALS')),
+                    ('national.person', ('VEH_NO','PER_NO','PER_TYP','INJ_SEV','LOCATION','DOA','DEVTYPE')),
+                    ('national.vehicle', ('VEH_NO','BODY_TYP','MAKE','MODEL','MAN_COLL','P_CRASH1')),
+                    ('national.pbtype', ('VEH_NO','PER_NO','PEDCTYPE','BIKECTYPE','PBCWALK','PEDSNR','BIKESNR')),
+                ) if table in tables_fars
+            }
+            record['resolvedFatalities'] = group['enrichment'].get('fatalities')
+            continue
         if src == 'provo-police-incidents':
             record['reportedLocation'] = meta.get('location', {}).get('normalizedAddress')
             continue

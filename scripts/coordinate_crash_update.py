@@ -150,6 +150,7 @@ class Run:
         def intake(work):
             args = [sys.executable, '-m', 'scripts.update_crashes']
             if request.get('offline'): args += ['--offline']
+            else: args += ['--check-fars']
             for flag, key in [('--portal-workbook','portalWorkbooks'),('--police-input','policeInputs')]:
                 for p in request.get(key,[]): args += [flag,p]
             if request.get('capturePortal'):
@@ -189,11 +190,16 @@ class Run:
             result = review(work/'review', Path(request['previousExport']), request['previousExportSha256'], [],
                             Path(base['archive']), request.get('streetVersion') or version_for_snapshot('provo-crash-street-membership',base['dataset']),
                             request.get('timeVersion') or version_for_snapshot('provo-crash-occurrence-time',base['dataset']))
-            if any(a['changedYears'] for a in result['annual'].values()):
+            if any(a['changedYears'] or a['changedFiles'] for a in result['annual'].values()):
                 from scripts.prepare_crash_releases import prepare, AT
                 _, current=latest(AT)
-                complete=read(ROOT/'releases/datasets'/AT/current['version']/'datapackage.json')['completeThrough']
-                version=request.get('annualVersion') or next_version(AT)
+                manifest = read(ROOT/'releases/datasets'/AT/current['version']/'datapackage.json')
+                complete = manifest['completeThrough']
+                collection = read(pointer['path'])
+                has_fars = any(o['sourceKey'] == 'nhtsa-fars' for g in collection['records'] for o in g['observations'])
+                previous_integration = any(r['name'] == 'fars-facts' for r in manifest['resources'])
+                version = request.get('annualVersion') or (
+                    f"{int(current['version'].split('.')[0]) + 1}.0.0" if has_fars and not previous_integration else next_version(AT))
                 prepare(Path(pointer['releaseManifest']['path']),pointer['releaseManifest']['sha256'],work/'annual',version,complete)
                 package=work/'annual'/AT/version
                 result['annualPackage']={'path':str(package),'dataset':AT,'version':version,'sha256':sha(package/'datapackage.json')}

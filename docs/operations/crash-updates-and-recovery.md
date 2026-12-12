@@ -447,3 +447,7 @@ The live coordinator matched all 1,364 map entries, checked all 14 reviewed
 concern histories, and confirmed the Projects annual pin. Retained private
 verification and rollback evidence is under
 `private/reviews/2026-12-12-fars-integration/`.
+
+### December 12, 2026 Provo scope correction
+
+Annual AT 2.0.1 limits the FARS companion to 19 observations inside the pinned Provo boundary. It removes the eight outside-city standalone admissions from the active collection and preserves prior published releases. Annual aggregate CSV values are unchanged from 2.0.0. The owner-reviewed match attaches FARS 2024:490211 to state crash 824929501; the November 12 FARS date and November 11 state date remain independently visible. Consumer adoption and live verification are recorded by the coordinated publication receipt.

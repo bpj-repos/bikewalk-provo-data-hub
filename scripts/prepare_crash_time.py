@@ -35,16 +35,17 @@ def local_value(raw):
 
 def derive(records):
     evidence, days, minutes = [], set(), set()
+    state_evidence = any(r['source'] in ('UDOT', 'Utah Crash Data Portal') for r in records)
     for i, record in enumerate(records):
         source = record['source']
-        if source not in ('UDOT', 'Utah Crash Data Portal'):
+        if source not in ('UDOT', 'Utah Crash Data Portal', 'NHTSA FARS') or (source == 'NHTSA FARS' and state_evidence):
             continue
         fields = []
         if source == 'Utah Crash Data Portal':
             # The snapshot formatter can expand a date-only cell to synthetic midnight.
             fields.extend((f['label'], f['value']) for s in record['sections'] for f in s['fields']
                           if f['label'] in ('Crash date', 'Crash dateand time'))
-        elif record['dateMeaning'] == 'crash date/time':
+        elif record['dateMeaning'] in ('crash date/time', 'FARS crash local date/time'):
             fields.append(('date', record['date']))
         for field, raw in fields:
             if raw in (None, '', 'Unavailable'):
@@ -73,7 +74,7 @@ def derive(records):
 
 def record_facts(record):
     """Index the existing public state fields once, retaining source and missingness."""
-    if record['source'] not in ('UDOT', 'Utah Crash Data Portal'):
+    if record['source'] not in ('UDOT', 'Utah Crash Data Portal', 'NHTSA FARS'):
         return None
     sections = []
     for section in record['sections']:

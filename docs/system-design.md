@@ -445,3 +445,23 @@ The [audit](research/activity-source-audit.md#missing-source-validation--method-
 measured errors and the limited one-month whole-source support. Deployment and source reuse
 remain separate approval steps. Provo Streets Watch will separately assess visualization,
 crash/activity comparisons and incompatible date coverage at the owner's request.
+
+### FARS integration candidate
+
+The crash coordinator checks NHTSA's annual national and auxiliary FARS CSV
+archives starting in 2010. The Hub retains content-addressed archives and a
+checksummed receipt. A candidate enters the same locked collection update as
+Portal, UDOT and police inputs. Existing observations and reviewed links define
+the initial groups. FARS candidates then attach to those groups or enter as
+reviewed additions. The review report preserves both the candidate evidence
+and unresolved matches. Activation of automatic matching requires a validation
+record. The intake keeps the last accepted FARS evidence if a revised source
+weakens its linkage.
+
+The FARS outcome and label adapters feed the Hub's summaries and versioned
+annual package. The first integrated annual release uses a new population
+version, including all accepted FARS facts and labeled source tables. The
+Streets Watch projection uses a selected set of public FARS fields and attaches
+them to the existing crash detail. Publication and consumer adoption still
+require the summary-readiness gate and exact release pins. See the
+[FARS operations notes](operations/crash-updates-and-recovery.md#fars-source-intake).

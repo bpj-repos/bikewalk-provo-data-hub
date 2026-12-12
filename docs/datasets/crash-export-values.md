@@ -33,3 +33,24 @@ For future imports, make the hub pipeline available with `PYTHONPATH=/absolute/p
 Prepare a new minimized candidate with `python -m scripts.prepare_crash_map_lighting SOURCE NEW_CANDIDATE`. It verifies the source's immutable map/detail snapshot and attaches scalar `darknessCategory` to every crash feature and detail. Its new dataset pin covers the modified bytes. The output contains a migration report, map, compressed details and new immutable version. `--apply` uses the existing checksum-verifying local adoption helper, including interrupted-apply recovery and preservation of old versions. Reprocessing an adopted snapshot reproduces the same data pin. The consumer's future importer calls `export_darkness` at build/import time and persists the scalar. The map reads that persisted value. The November 11 owner request requires a local preview before publishing this candidate.
 
 The same preparation command also persists `youngChild` and `bikeLane` boolean/null properties using `crash_labels.export_person_context(records)`. Both map features and minimized details receive the same flags. Future imports call that shared helper beside `export_darkness`. Numeric/code and readable-label person records use the same Hub age, role/location and source-conflict rules as the private producer. Unsupported age bands and missing relevant person evidence remain unknown. The [person-flag contract](crash-darkness-and-school-context.md#bike-lane-involvement-and-map-person-flags) defines the population and threshold. The migration preserves every earlier field and immutable pin, and its report identifies all three additions and binds the helper/conversion producer files.
+
+## NHTSA FARS values
+
+The integrated annual crash package carries FARS facts by crash year and FARS
+case ID, with state crash IDs where the Hub resolved the same event. Each table
+retains all received public fields and repeated rows. The readable view uses
+NHTSA's companion CSV labels, then field-specific SAS formats for that year.
+It includes the dictionary hash and source documentation link. Codes and
+available human-readable field names travel alongside the readable values.
+Identifiers, measurements and exact dates retain their literal values except
+where the applicable format explicitly labels a sentinel. Blank, unknown, not
+reported, not applicable and negative results have distinct meanings.
+Multiple-imputation columns retain their separate trial values. They are
+model-based estimates and must not be treated as observed test results.
+
+The initial dictionary is built from the official annual SAS archives and the
+published auxiliary format program. The source file hashes are included in
+the dictionary. The known historical combined vehicle-model mappings and
+2021–2024 auxiliary school-bus and towing classifications use documented
+supplements in the decoder. Unmapped coded values surface for review. The
+integrated public package builder requires the unresolved code list to be empty.

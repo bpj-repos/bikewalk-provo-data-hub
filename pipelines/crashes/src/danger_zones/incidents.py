@@ -24,6 +24,8 @@ LOCAL_ZONE = ZoneInfo("America/Denver")
 
 def observation_day(item):
     value = item['observedAt']
+    if item['sourceKey'] == 'nhtsa-fars' and len(value) == 10:
+        return date.fromisoformat(value)
     if item['sourceKey'] == 'provo-police-incidents' and len(value) == 10:
         day = date.fromisoformat(value)
         meta = item['metadata']['observedAt']

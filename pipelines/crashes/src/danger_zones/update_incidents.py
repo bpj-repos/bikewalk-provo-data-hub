@@ -18,6 +18,8 @@ from .config import DEFAULT_DATA_ROOT, DEFAULT_PRIVATE_DATA_ROOT, PACKAGE_ROOT, 
 from .crash_portal import read_portal
 from .address_points import apply_address_points
 from .incidents import _date
+from .fars import SOURCE as FARS, read_receipt, refresh_archives
+from .fars_matching import RULE as FARS_RULE
 from .incident_updates import flatten, fingerprint, upsert, police_observations, local_rows, candidate_rows, make_collection, changes_between
 from .match_review import POLICY, review, validate_policy, previous_year
 from .pipeline import import_udot_crashes
@@ -45,12 +47,13 @@ def read_gzip(path):
 
 
 def tool_hash():
-    names=['update_incidents.py','incident_updates.py','match_review.py','incidents.py','crash_portal.py',
+    names=['update_incidents.py','incident_updates.py','match_review.py','incidents.py','crash_portal.py','fars.py','fars_matching.py','fars_labels.py','fars_outcomes.py',
            'police.py','police_forward.py','police_datastore.py','address_points.py','police_portal_candidates.py','pipeline.py','normalize.py','arcgis.py',
            'incident_conversions.py','normalize_incidents.py','derived_incidents.py','crash_enrichment.py','crash_context.py','common_structure.py','field_inventory.py','util.py','config.py','registry.py','geoparquet.py']
     return sha256_json({'modules':{n:sha256_file(Path(__file__).parent/n) for n in names},
                         'catalog':{name:sha256_file(PACKAGE_ROOT/'catalog/incident-metadata'/name) for name in ['fields.yml','common.yml','derived.yml']},
                         'schoolContext':sha256_file(HUB_ROOT/'data-definitions/crashes/school-context-v1.json'),
+                        'farsDictionary':sha256_file(HUB_ROOT/'data-definitions/crashes/fars-labels.json'),
                         'dependencies':sha256_file(PIPELINE_ROOT/'pyproject.toml')})
 
 
@@ -170,7 +173,9 @@ def summary_keys(group):
     observations = group['observations']
     state = {str(o['sourceRecordId']) for o in observations
              if o['sourceKey'] in {'udot-crashes', 'utah-crash-portal'}}
-    return state or {o['id'] for o in observations if o['sourceKey'] == 'provo-police-incidents'}
+    police = {o['id'] for o in observations if o['sourceKey'] == 'provo-police-incidents'}
+    fars = {'group:' + group['id']} if any(o['sourceKey'] == FARS for o in observations) else set()
+    return state or police or fars
 
 
 def summary_groups(collection, ids):
@@ -178,6 +183,8 @@ def summary_groups(collection, ids):
     for group in collection['records']:
         state_ids = summary_keys(group)
         for key in state_ids & ids:
+            if key.startswith('group:'):
+                continue
             groups[key] = group if len(state_ids) == 1 and key not in groups else None
     for group in collection['records']:
         key = 'group:' + group.get('id', '')
@@ -325,7 +332,8 @@ def udot_observations(path):
 
 
 def input_fingerprint(state):
-    return sha256_json({'observations':{k:fingerprint(v) for k,v in sorted(state['observations'].items())},
+    fars = {k: state[k] for k in ('farsReceipt', 'farsDecisions', 'farsAutoMatch') if k in state}
+    return sha256_json({**fars, 'observations':{k:fingerprint(v) for k,v in sorted(state['observations'].items())},
                         'addressReference':state.get('addressReference'),
                         'portalParserSha256':state.get('portalParserSha256'),
                         'mapReceipts':sorted(r['sha256'] for r in state['inputs'] if r['kind']=='map-records'),
@@ -428,7 +436,47 @@ def write_changes(path,changes):
                 writer.writerow([kind,item if isinstance(item,str) else item.get('id',item.get('policeId',item.get('previousId',item.get('policeId','')))),'' if isinstance(item,str) else json.dumps(item,sort_keys=True)])
 
 
-def run_update(private_root=DEFAULT_PRIVATE_DATA_ROOT,data_root=DEFAULT_DATA_ROOT,*,portal_workbooks=(),police_workbooks=(),address_points=None,reviewed_matches=None,reviewed_summaries=None,map_records=None,offline=False,refresh=import_udot_crashes,restore=None):
+def apply_fars(state, private_root, *, check, offline, review_file, collection_hash):
+    root = private_root / 'incident-updates/fars'
+    if check:
+        receipt = refresh_archives(root, offline=offline)
+        if receipt is None and state.get('farsReceipt'):
+            raise ValueError('Missing retained FARS archive index')
+        if receipt is not None and sha256_file(receipt) != state.get('farsReceipt'):
+            rows = read_receipt(receipt)
+            latest = {o['id']: o for o in rows}
+            retained = state.get('fars', {})
+            state['fars'] = {**retained, **latest}
+            state['farsMissing'] = sorted(retained.keys() - latest.keys())
+            state['farsReceipt'] = sha256_file(receipt)
+            state['sources'] = [item for item in state['sources'] if item['sourceKey'] != FARS]
+            state['sources'].append({'sourceKey': FARS, 'snapshotId': receipt.stem,
+                                     'path': str(receipt), 'sha256': state['farsReceipt'],
+                                     'years': sorted(read_json(receipt)['years'])})
+    if review_file is None:
+        return
+    review = read_json(review_file)
+    if (review.get('collectionSha256') != collection_hash
+            or review.get('farsReceiptSha256') != state.get('farsReceipt')
+            or not state.get('farsReceipt')):
+        raise ValueError('FARS review must pin the current collection and FARS receipt')
+    decisions = state.setdefault('farsDecisions', {})
+    for key, decision in review.get('decisions', {}).items():
+        action = decision.get('action')
+        if (key not in state['fars'] or decision.get('basis') != sha256_json(state['fars'][key])
+                or action not in {'match', 'admit', 'reject'}
+                or (action == 'match' and not decision.get('groupId'))
+                or not decision.get('reviewer') or not decision.get('reason')):
+            raise ValueError('Invalid reviewed FARS linkage: ' + key)
+        decisions[key] = decision
+    if review.get('enableRule'):
+        if review['enableRule'] != FARS_RULE or not review.get('validation'):
+            raise ValueError('FARS rule activation requires a dated validation record')
+        state['farsAutoMatch'] = FARS_RULE
+    state['inputs'].append({**retain_input(review_file, private_root, 'fars-review'), 'kind': 'fars-review'})
+
+
+def run_update(private_root=DEFAULT_PRIVATE_DATA_ROOT,data_root=DEFAULT_DATA_ROOT,*,portal_workbooks=(),police_workbooks=(),address_points=None,reviewed_matches=None,reviewed_summaries=None,map_records=None,check_fars=False,fars_review=None,offline=False,refresh=import_udot_crashes,restore=None):
     private_root=Path(private_root).resolve();data_root=Path(data_root).resolve()
     if restore and not private_root.is_relative_to(restore.root):
         raise ValueError("Private data root must be inside the restored repository")
@@ -460,6 +508,7 @@ def run_update(private_root=DEFAULT_PRIVATE_DATA_ROOT,data_root=DEFAULT_DATA_ROO
             if reviewed_summaries:
                 import_summaries(reviewed_summaries, state, private_root, old, before['sha256'])
             apply_inputs(state,private_root,data_root,run_dir,list(map(Path,portal_workbooks)),list(map(Path,police_workbooks)),offline,refresh,address_points)
+            apply_fars(state, private_root, check=check_fars, offline=offline, review_file=fars_review, collection_hash=before['sha256'])
             if map_records:
                 import_map_records(map_records, state, private_root, before['sha256'])
             policy=read_json(POLICY);validate_policy(policy)
@@ -498,6 +547,8 @@ def run_update(private_root=DEFAULT_PRIVATE_DATA_ROOT,data_root=DEFAULT_DATA_ROO
             previous_enrichment={g['id']:g.get('enrichment') for g in old['records']}
             changes['enrichmentChangedGroups']=[g['id'] for g in combined['records'] if g['enrichment']!=previous_enrichment.get(g['id'])]
             changes['missingFromLatestUdotExport']=state.get('missingFromLatestUdotExport',[])
+            if 'fars' in state:
+                changes['missingFromLatestFarsExport'] = state.get('farsMissing', [])
             new_lookup={k:fingerprint(v) for k,v in {**state.get('udotLookup',{}),**state['portal']}.items()}
             changes['addedLookupRecords']=sorted(set(new_lookup)-set(old_lookup))
             changes['changedLookupRecords']=sorted(k for k in set(old_lookup)&set(new_lookup) if old_lookup[k]!=new_lookup[k])
@@ -594,6 +645,8 @@ def parse_args():
     parser.add_argument('--reviewed-summaries',type=Path,help='Import private reviewed crash summaries by state ID')
     parser.add_argument('--reviewed-matches',type=Path,help='Apply private case decisions against their reviewed collection checksum')
     parser.add_argument('--address-points',type=Path,help='Retain a new UGRC Provo snapshot for offline exact-address lookup, including earlier receipts')
+    parser.add_argument('--check-fars', action='store_true', help='Check NHTSA FARS archives during this refresh')
+    parser.add_argument('--fars-review', type=Path, help='Apply checksummed review decisions for FARS matches and admissions')
     parser.add_argument('--offline',action='store_true')
     parser.add_argument('--json',action='store_true',help='Emit one structured JSON result (also the default)')
     parser.add_argument('--rollback',action='store_true',help='Restore the verified predecessor pointer; no downloads')
@@ -613,13 +666,13 @@ def parse_args():
     restore = RestorePaths(args.restore_path, root=args.restore_root) if args.restore_path else None
     private_root = args.private_data_root or (restore.root/'tools/.danger-zone-private' if restore else DEFAULT_PRIVATE_DATA_ROOT)
     data_root = args.data_root or (restore.root/'tools/.danger-zone-data' if restore else DEFAULT_DATA_ROOT)
-    if args.rollback and (args.offline or args.portal_workbook or args.police_workbook or args.address_points or args.reviewed_matches or args.reviewed_summaries or args.map_records):parser.error('--rollback cannot be combined with update inputs or --offline')
+    if args.rollback and (args.offline or args.portal_workbook or args.police_workbook or args.address_points or args.reviewed_matches or args.reviewed_summaries or args.map_records or args.check_fars or args.fars_review):parser.error('--rollback cannot be combined with update inputs or --offline')
     return args, private_root, data_root, restore
 
 
 def main(parsed=None, *, emit=True):
     args, private_root, data_root, restore = parsed or parse_args()
-    result=rollback(private_root,restore=restore) if args.rollback else run_update(private_root,data_root,restore=restore,portal_workbooks=args.portal_workbook,police_workbooks=args.police_workbook,address_points=args.address_points,reviewed_matches=args.reviewed_matches,reviewed_summaries=args.reviewed_summaries,map_records=args.map_records,offline=args.offline)
+    result=rollback(private_root,restore=restore) if args.rollback else run_update(private_root,data_root,restore=restore,portal_workbooks=args.portal_workbook,police_workbooks=args.police_workbook,address_points=args.address_points,reviewed_matches=args.reviewed_matches,reviewed_summaries=args.reviewed_summaries,map_records=args.map_records,check_fars=args.check_fars,fars_review=args.fars_review,offline=args.offline)
     if emit:
         print(json.dumps(result,indent=2))
     return result

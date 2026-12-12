@@ -5,6 +5,8 @@ from datetime import datetime
 from pathlib import Path
 
 from .common_structure import read_contract
+from .fars import SOURCE as FARS
+from .fars_outcomes import resolved_fatalities
 from .derived_incidents import derive, read_rules, result, RULES
 from .field_inventory import read_catalog
 from .incident_conversions import temporal
@@ -83,6 +85,8 @@ def enrich_collection(collection):
         young_children = []
         bike_lanes = []
         for observation in sorted(flatten({'records': [group]}).values(), key=lambda o: o['id']):
+            if observation['sourceKey'] == FARS:
+                continue
             rows = normalized_rows(observation, catalog, contract)
             output = derive(rows[0], rows, rules)
             young_children.append({'observationId': observation['id'], **output['derived']['young_child']})
@@ -100,6 +104,9 @@ def enrich_collection(collection):
             enriched.append({'observationId': observation['id'], 'source': observation['sourceKey'],
                              'sourceRecordId': observation['sourceRecordId'], 'fields': fields})
         group['enrichment'] = {'schemaVersion': 1, 'rulesVersion': rules['version'], 'rulesSha256': sha256_file(RULES), 'observations': enriched}
+        fatalities = resolved_fatalities(group)
+        if fatalities is not None:
+            group['enrichment']['fatalities'] = fatalities
         add_context(group, flatten({'records': [group]}), register, young_children, bike_lanes)
     return {'schemaVersion': 1, 'incidentGroups': len(collection['records']),
             'context': coverage(collection, register),

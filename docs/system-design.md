@@ -446,7 +446,7 @@ measured errors and the limited one-month whole-source support. Deployment and s
 remain separate approval steps. Provo Streets Watch will separately assess visualization,
 crash/activity comparisons and incompatible date coverage at the owner's request.
 
-### FARS integration candidate
+### FARS integration
 
 The crash coordinator checks NHTSA's annual national and auxiliary FARS CSV
 archives starting in 2010. The Hub retains content-addressed archives and a
@@ -459,8 +459,8 @@ record. The intake keeps the last accepted FARS evidence if a revised source
 weakens its linkage.
 
 The FARS outcome and label adapters feed the Hub's summaries and versioned
-annual package. The first integrated annual release uses a new population
-version, including all accepted FARS facts and labeled source tables. The
+annual package. Release 2.0.0 uses the integrated Provo crash population and
+includes the accepted public FARS facts and labeled source tables. The
 Streets Watch projection uses a selected set of public FARS fields and attaches
 them to the existing crash detail. Publication and consumer adoption still
 require the summary-readiness gate and exact release pins. See the

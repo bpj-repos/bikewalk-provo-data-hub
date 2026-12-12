@@ -31,7 +31,7 @@ Dataset `annual-at-crash-aggregates` is the Provo annual series. Other cities ha
 |---|---:|---|---|---:|---|---|---|
 | Salt Lake City | 3,965 | 2010–2026 | 2026-10-21 | 2,027 | 2018–2026 | 2026-11-09 | [Generated ZIP](../../releases/datasets/salt-lake-city-annual-at-crash-aggregates/1.1.1/salt-lake-city-annual-at-crash-aggregates-1.1.1.zip) |
 | West Valley City | 1,613 | 2010–2026 | 2026-10-20 | 838 | 2018–2026 | 2026-11-08 | [Generated ZIP](../../releases/datasets/west-valley-city-annual-at-crash-aggregates/1.1.1/west-valley-city-annual-at-crash-aggregates-1.1.1.zip) |
-| Provo | 1,339 | 2010–2026 | 2026-10-21 | 697 | 2018–2026 | 2026-11-17 | [Generated ZIP](https://bikewalk-provo-data-hub.vercel.app/downloads/annual-at-crash-aggregates/1.1.5/annual-at-crash-aggregates-1.1.5.zip) |
+| Provo | 1,339 | 2010–2026 | 2026-10-21 | 697 | 2018–2026 | 2026-11-17 | [Generated ZIP](https://bikewalk-provo-data-hub.vercel.app/downloads/annual-at-crash-aggregates/2.0.0/annual-at-crash-aggregates-2.0.0.zip) |
 | Ogden | 1,336 | 2010–2026 | 2026-09-30 | 744 | 2018–2026 | 2026-11-11 | Not yet available |
 | St. George | 872 | 2010–2026 | 2026-10-16 | 595 | 2018–2026 | 2026-11-07 | [Generated ZIP](../../releases/datasets/st-george-annual-at-crash-aggregates/1.1.0/st-george-annual-at-crash-aggregates-1.1.0.zip) |
 | Orem | 844 | 2010–2026 | 2026-10-26 | 479 | 2018–2026 | 2026-11-11 | [Generated ZIP](../../releases/datasets/orem-annual-at-crash-aggregates/1.1.0/orem-annual-at-crash-aggregates-1.1.0.zip) |
@@ -63,7 +63,7 @@ The [Provo crash street membership contract](crash-street-membership.md) documen
 
 The [Provo crash occurrence-time contract](crash-occurrence-time.md) documents local weekday, minute, precision and conflicts.
 
-## Integrated FARS candidate
+## Integrated Provo release
 
 When a verified managed collection contains accepted FARS observations, the
 integrated Provo builder counts each managed crash once. It uses Portal
@@ -75,9 +75,9 @@ and the separate counts of all deaths and deaths of AT participants. An event
 can qualify because someone walking, cycling or using another AT conveyance
 was involved, including crashes in which only a motorist died.
 
-This is a change to the population definition. The first integrated release
-requires a major version with a comparison to the prior annual rows. Earlier
-published versions retain their original population and checksums. The builder
+Release 2.0.0 introduces the integrated population. It backfills FARS for
+2010–2024 and recalculates the Provo annual series through provisional 2026.
+Earlier releases retain their original population and checksums. The builder
 includes the full public FARS facts as a manifest-listed resource. The
 associated person, vehicle and supplemental rows use FARS keys scoped to their
 case and year. The package does not expose private matching evidence or police

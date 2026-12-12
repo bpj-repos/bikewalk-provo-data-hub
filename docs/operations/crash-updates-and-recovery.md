@@ -417,3 +417,29 @@ The candidate must pass both test groups and the existing publishing and
 consumer verification steps. Compare the new annual rows against the prior
 series; include source-coverage counts and explain unresolved identities in
 the adoption receipt.
+
+### December 12, 2026 FARS backfill
+
+The first pass checks NHTSA archives for 2010–2024 and accepts 36 cases into
+`incidents-7af517cd0cbcc2956746`. The validated rule links 20 cases, a reviewer
+links eight, and eight enter as new managed crashes after review. One candidate
+remains unresolved with two plausible state matches. The resulting collection
+has 1,936 managed crashes. All accepted cases have reviewed summaries and
+readable labels for the released coded values.
+
+Annual AT 2.0.0 changes 2023 from 77 to 78, 2024 from 101 to 102, and provisional
+2026 from 90 to 93. The 2026 changes come from retained Utah records under the
+integrated population definition. The same release registers occurrence time
+and street membership 1.2.8 and road locations 1.10.0. The maintained catalog
+verifier checked 1,022 files on staging and production. Projects adopted the
+exact annual pin and passed its production smoke and 12 browser checks. The
+existing Monday refresh checks new or amended FARS archives as part of the
+online workflow.
+
+Streets Watch adopted map pin
+`22e82e775aa7c8bd2ae3ca0f884571357baf9397b49776ea1a316237ded35a77` in
+[bpj-repos/streets.watch#449](https://github.com/bpj-repos/streets.watch/pull/449).
+The live coordinator matched all 1,364 map entries, checked all 14 reviewed
+concern histories, and confirmed the Projects annual pin. Retained private
+verification and rollback evidence is under
+`private/reviews/2026-12-12-fars-integration/`.

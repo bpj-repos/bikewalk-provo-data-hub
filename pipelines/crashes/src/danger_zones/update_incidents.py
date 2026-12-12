@@ -332,7 +332,7 @@ def udot_observations(path):
 
 
 def input_fingerprint(state):
-    fars = {k: state[k] for k in ('farsReceipt', 'farsDecisions', 'farsAutoMatch') if k in state}
+    fars = {k: state[k] for k in ('farsReceipt', 'farsDecisions', 'farsAutoMatch', 'farsBoundary') if k in state}
     return sha256_json({**fars, 'observations':{k:fingerprint(v) for k,v in sorted(state['observations'].items())},
                         'addressReference':state.get('addressReference'),
                         'portalParserSha256':state.get('portalParserSha256'),
@@ -453,6 +453,9 @@ def apply_fars(state, private_root, *, check, offline, review_file, collection_h
             state['sources'].append({'sourceKey': FARS, 'snapshotId': receipt.stem,
                                      'path': str(receipt), 'sha256': state['farsReceipt'],
                                      'years': sorted(read_json(receipt)['years'])})
+    if state.get('fars'):
+        from scripts.crash_road_segments import latest_boundary
+        state['farsBoundary'] = latest_boundary()[1]
     if review_file is None:
         return
     review = read_json(review_file)

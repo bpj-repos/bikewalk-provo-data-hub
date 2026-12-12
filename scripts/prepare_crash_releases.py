@@ -30,15 +30,14 @@ def prepare(manifest, digest, output, at_version, complete):
     boundary = None
     extras = {}
     if fars:
-        from shapely.geometry import shape
-        from shapely.ops import unary_union
-        from scripts.crash_road_segments import latest_boundary
+        from scripts.crash_road_segments import load_provo_boundary
         from danger_zones.fars_labels import display_rows
-        boundary_path, pin = latest_boundary()
-        data = json.loads(boundary_path.read_text())
-        boundary = unary_union([shape(f['geometry']) for f in data['features']]) if data['type'] == 'FeatureCollection' else shape(data)
+        from danger_zones.fars_matching import is_located_in_provo
+        boundary, pin = load_provo_boundary()
         records = {}
         for group, observation in fars:
+            if not is_located_in_provo(observation, boundary):
+                continue
             values = display_rows(observation)
             if values['unmapped']:
                 raise ValueError('FARS labels still require review for ' + observation['id'])

@@ -78,7 +78,8 @@ was involved, including crashes in which only a motorist died.
 Release 2.0.0 introduces the integrated population. It backfills FARS for
 2010–2024 and recalculates the Provo annual series through provisional 2026.
 Earlier releases retain their original population and checksums. The builder
-includes the full public FARS facts as a manifest-listed resource. The
+includes the full public FARS facts for crashes located inside the pinned
+Provo boundary as a manifest-listed resource. The
 associated person, vehicle and supplemental rows use FARS keys scoped to their
 case and year. The package does not expose private matching evidence or police
 records. See [the FARS label contract](crash-export-values.md#nhtsa-fars-values).

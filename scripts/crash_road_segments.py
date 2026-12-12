@@ -59,6 +59,15 @@ def latest_boundary():
     return directory/'boundary.geojson',entry
 
 
+def load_provo_boundary():
+    from shapely.geometry import shape
+    from shapely.ops import unary_union
+    path, pin = latest_boundary()
+    data = read(path)
+    geometry = unary_union([shape(feature['geometry']) for feature in data['features']]) if data['type'] == 'FeatureCollection' else shape(data)
+    return geometry, pin
+
+
 def capture(root,boundary,rules):
     from shapely.geometry import shape
     directory=root/'captures'/datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S.%fZ')

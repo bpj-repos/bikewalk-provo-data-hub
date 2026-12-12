@@ -4,6 +4,7 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from pyproj import Geod
+from shapely.geometry import Point
 
 from .fars import SOURCE
 from .util import sha256_json
@@ -87,20 +88,32 @@ def compare(groups, observations):
     return reports
 
 
+def is_located_in_provo(observation, boundary):
+    point = observation.get('coordinates')
+    return point is not None and boundary.covers(Point(*point))
+
+
 def reconcile(combined, old, state):
     """Apply approved attachments and retain prior admissions across rebuilds."""
     observations = state.get('fars', {})
     if not observations:
         return {}
+    from scripts.crash_road_segments import load_provo_boundary
+    boundary, _ = load_provo_boundary()
+    local_observations = {key: row for key, row in observations.items() if is_located_in_provo(row, boundary)}
     groups = {g['id']: g for g in combined['records']}
     anchors = {row['id']: g for g in groups.values() for row in group_rows(g)}
-    reports = compare(groups.values(), observations)
+    reports = compare(groups.values(), local_observations)
     previous = {o['id']: (g, o) for g in old['records'] for o in g['observations'] if o['sourceKey'] == SOURCE}
     used = set()
     for key in sorted(observations):
-        report = reports[key]
         row = observations[key]
         basis = sha256_json(row)
+        if key not in local_observations:
+            reports[key] = {'candidates': [], 'target': None, 'basis': basis,
+                            'status': 'unlocated' if row['coordinates'] is None else 'outside-provo'}
+            continue
+        report = reports[key]
         report['basis'] = basis
         manual = state.get('farsDecisions', {}).get(key)
         if manual and manual['basis'] != basis:
@@ -114,8 +127,6 @@ def reconcile(combined, old, state):
             if target is None:
                 report['status'] = 'target-identity-changed'
         elif manual and manual['action'] == 'admit':
-            if row['coordinates'] is None:
-                raise ValueError('A FARS-only admission requires a located crash')
             target = prior_target
             if target is None and report['target']:
                 target = groups[report['target']]

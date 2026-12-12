@@ -61,3 +61,14 @@ class FarsTests(TestCase):
         report = reconcile(empty, {'records': []}, state)
         self.assertEqual(report[row['id']]['acceptedGroupId'], row['id'])
         self.assertEqual(empty['counts']['records'], 1)
+
+    def test_rebuild_excludes_a_previously_admitted_crash_outside_provo(self):
+        row = self.source_observation()
+        row['coordinates'] = [-111.72, 40.32]
+        old = {'records': [{'id': row['id'], 'observations': [row]}]}
+        new = {'records': [], 'counts': {'records': 0, 'sourceObservations': 0}}
+        state = {'fars': {row['id']: row},
+                 'farsDecisions': {row['id']: {'action': 'admit', 'basis': sha256_json(row)}}}
+        report = reconcile(new, old, state)
+        self.assertEqual(report[row['id']]['status'], 'outside-provo')
+        self.assertEqual(new['records'], [])

@@ -396,6 +396,10 @@ An attempted future year with no archive ends year discovery. Offline
 `--check-fars` consumes a retained index. Ordinary offline summary and recovery
 runs reuse the FARS observations pinned in the input state.
 
+The pinned Provo city boundary gates FARS attachments and admissions. The
+source audit records out-of-city and unlocated cases. A regional source
+search envelope is used for intake only.
+
 Read `farsReview` in the collection candidate. A review packet passed with
 `--fars-review` supplies `collectionSha256`, `farsReceiptSha256` and a
 `decisions` object keyed by FARS observation ID. Each decision needs the

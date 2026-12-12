@@ -452,8 +452,9 @@ The crash coordinator checks NHTSA's annual national and auxiliary FARS CSV
 archives starting in 2010. The Hub retains content-addressed archives and a
 checksummed receipt. A candidate enters the same locked collection update as
 Portal, UDOT and police inputs. Existing observations and reviewed links define
-the initial groups. FARS candidates then attach to those groups or enter as
-reviewed additions. The review report preserves both the candidate evidence
+the initial groups. FARS observations with coordinates inside the pinned Provo
+city boundary can attach to those groups or enter as reviewed additions.
+Out-of-city and unlocated observations stay in the source audit. The review report preserves both the candidate evidence
 and unresolved matches. Activation of automatic matching requires a validation
 record. The intake keeps the last accepted FARS evidence if a revised source
 weakens its linkage.

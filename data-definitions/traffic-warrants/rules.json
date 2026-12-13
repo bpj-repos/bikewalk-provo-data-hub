@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "profile": "Federal 11th edition Revision 1 comparison; Utah guideline profiles",
   "sources": {
     "M2": {
@@ -109,7 +109,8 @@
       "requiredInputs": [
         "hourly_units",
         "major_85th_speed",
-        "typical_day"
+        "typical_day",
+        "hourly_coverage_complete"
       ],
       "siteTypes": [
         "intersection"
@@ -198,7 +199,7 @@
       "title": "Prior all-way need ended",
       "intervention": "minor-road-stop",
       "source": "M2",
-      "section": "2B.11(02)",
+      "section": "2B.11(01)(D)",
       "provision": "Option",
       "requiredInputs": [
         "all_way_need_ended"
@@ -267,7 +268,8 @@
         "minor_lanes",
         "reduction_eligible",
         "typical_day",
-        "less_restrictive_remedies_failed"
+        "less_restrictive_remedies_failed",
+        "hourly_coverage_complete"
       ],
       "siteTypes": [
         "intersection"
@@ -310,7 +312,8 @@
         "peak_total_vehicles",
         "minor_lanes",
         "leg_count",
-        "signal_3_curve_hours"
+        "signal_3_curve_hours",
+        "existing_control"
       ],
       "siteTypes": [
         "intersection"
@@ -334,7 +337,8 @@
         "signal_spacing_review"
       ],
       "siteTypes": [
-        "intersection"
+        "intersection",
+        "crossing"
       ],
       "notes": "Curve inputs require a source-referenced engineering worksheet; no curve outcome is inferred from crash counts.",
       "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
@@ -357,7 +361,8 @@
         "signal_spacing_review"
       ],
       "siteTypes": [
-        "intersection"
+        "intersection",
+        "crossing"
       ],
       "notes": "",
       "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
@@ -394,12 +399,17 @@
         "major_lanes",
         "major_minor_angle_or_pedestrian_eligibility",
         "alternatives_trial_failed",
-        "signal_7_volume_met"
+        "signal_7_volume_met",
+        "signal_7_pedestrian_met",
+        "hourly_coverage_complete",
+        "minor_lanes",
+        "hourly_vehicles",
+        "reduction_eligible"
       ],
       "siteTypes": [
         "intersection"
       ],
-      "notes": "",
+      "notes": "Use a reviewed whole volume worksheet or independently evaluate vehicle and pedestrian alternatives. Confirm satisfactory observance and enforcement during the trial.",
       "reportContribution": "Reports can identify a study need; they do not substitute for required measurements.",
       "historicalOnly": false,
       "evidenceFamily": "crash-history"
@@ -435,7 +445,8 @@
       "requiredInputs": [
         "rail_distance_feet",
         "signal_9_curve_met",
-        "rail_alternatives_considered"
+        "rail_alternatives_considered",
+        "existing_control"
       ],
       "siteTypes": [
         "intersection"
@@ -533,7 +544,9 @@
         "school_window_children",
         "speed_85",
         "demand_per_gap",
-        "school_speed_exception"
+        "school_speed_exception",
+        "adt",
+        "school_window_vehicles"
       ],
       "siteTypes": [
         "crossing"

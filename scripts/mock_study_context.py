@@ -43,6 +43,7 @@ def nearby_context(sites, layers, as_of):
         p = feature['properties']
         return (p.get('approved') is True and p.get('campusStatus') != 'planned'
                 and p.get('schoolId') not in planned
+                and (not p.get('approvalDate') or p['approvalDate'][:10] <= as_of.isoformat())
                 and bool(p.get('sourceRetrievedAt'))
                 and p['sourceRetrievedAt'][:10] <= as_of.isoformat())
 

@@ -129,7 +129,7 @@ def crash_test(rule, crashes, end, context):
     return result, branches, missing
 
 
-def hourly_pairs(hours, major, minor, count=8):
+def hourly_pairs(hours, major, minor, count=8, *, complete=False):
     if hours is None:
         return 'unknown'
     if any(not {'hour', 'major', 'minor'} <= h.keys() for h in hours) or len({h['hour'] for h in hours}) != len(hours):
@@ -137,7 +137,7 @@ def hourly_pairs(hours, major, minor, count=8):
     met = sum(h['major'] is not None and h['minor'] is not None and h['major'] >= major and h['minor'] >= minor for h in hours)
     if met >= count:
         return 'met'
-    return 'unknown' if len(hours) < count or any(h['major'] is None or h['minor'] is None for h in hours) else 'not_met'
+    return 'unknown' if complete is not True or len(hours) < count or any(h['major'] is None or h['minor'] is None for h in hours) else 'not_met'
 
 
 def signal_volume(context, fraction=1):
@@ -152,7 +152,7 @@ def signal_volume(context, fraction=1):
     if context.get('reduction_eligible') is True: factors.append(fraction * .7)
     values = []
     for factor in factors:
-        values.append(combine([hourly_pairs(context.get('hourly_vehicles'), *(v * factor for v in table[key])) for table in (a, b)], 'any'))
+        values.append(combine([hourly_pairs(context.get('hourly_vehicles'), *(v * factor for v in table[key]), complete=context.get("hourly_coverage_complete")) for table in (a, b)], 'any'))
     result = combine(values, 'any')
     return 'unknown' if result == 'not_met' and context.get('reduction_eligible') is None else result
 
@@ -174,12 +174,17 @@ def crosswalk_points(c):
 
 def treatment_level(c):
     lanes, median, adt, speed = (c.get(k) for k in ('lanes','raised_median','adt','crossing_speed'))
-    if None in (lanes, adt, speed) or lanes < 2 or (lanes >= 4 and median is None): return None
-    # Source bands overlap at 12000. Preserve uncertainty at that boundary.
-    if adt == 12000 or (30 < speed < 35) or (35 < speed < 40): return None
-    col = (0 if adt < 9000 else 1 if adt < 12000 else 2 if adt <= 15000 else 3) * 3 + (0 if speed <= 30 else 1 if speed == 35 else 2)
+    if lanes is None or lanes < 2 or speed is None or 30 < speed < 35 or 35 < speed < 40:
+        return None
+    # Reduce only when every feasible Table 3 cell agrees, including overlapping ADT bands.
+    bands = (range(4) if adt is None else (1, 2) if adt == 12000 else
+             (0 if adt < 9000 else 1 if adt < 12000 else 2 if adt <= 15000 else 3,))
+    columns = [3 * band + (0 if speed <= 30 else 1 if speed == 35 else 2) for band in bands]
+    indices = ([0] if lanes == 2 else [1] if lanes == 3 else
+               [2, 3] if median is None else [2] if median else [3])
     rows = ['CLLCLLCLHCLH','LLLLLLL LHLHH'.replace(' ',''),'LLLLLHLLHHHH','LLHLLHHHHHHH']
-    return rows[0 if lanes == 2 else 1 if lanes == 3 else 2 if median else 3][col]
+    levels = {rows[i][col] for i in indices for col in columns}
+    return levels.pop() if len(levels) == 1 else None
 
 
 def evaluate(rule, crashes, end, context):
@@ -190,6 +195,13 @@ def evaluate(rule, crashes, end, context):
         status = test(c.get(name), value, op)
         components.append({'input': name, 'value': c.get(name), 'comparison': op, 'threshold': value, 'status': status})
         return status
+    def control_is(*allowed):
+        control = c.get('existing_control')
+        if control in (None, 'unknown', 'signal-roster'):
+            missing.append('existing_control')
+            return 'unknown'
+        return 'met' if control in allowed else 'not_met'
+
     if c.get('site_type') == 'intersection' and 'approach' in rule['siteTypes']:
         return {'ruleId':key,'status':'unknown','componentStatus':'unknown','missing':['particular_approach','event_heading_and_phase'],
                 'branches':[bounds(crashes,key,12,end)] if key=='rtor.crash' else [],'confidence':'unresolved'}
@@ -203,12 +215,18 @@ def evaluate(rule, crashes, end, context):
         status, branches, absent = crash_test(key, crashes, end, c); missing.extend(absent)
         if key == 'signal.7':
             volume = c.get('signal_7_volume_met')
-            vstatus = check('signal_7_volume_met') if volume is not None else signal_volume(c, .8)
+            if volume is not None:  # reviewed whole volume worksheet, including alternatives
+                vstatus = check('signal_7_volume_met')
+            else:
+                vehicles = signal_volume(c, .8)
+                pedestrians = check('signal_7_pedestrian_met')
+                vstatus = combine([vehicles, pedestrians], 'any')
+                details.update(vehicleRoute=vehicles, pedestrianRoute=pedestrians)
             if vstatus == 'unknown': missing.append('signal_7_volume_or_pedestrian_worksheet')
             status = combine([status, check('alternatives_trial_failed'), vstatus])
     elif key == 'all_way.D':
         speed = c.get('major_85th_speed'); factor = .7 if speed is not None and speed > 40 else 1
-        status = hourly_pairs(c.get('hourly_units'), 300 * factor, 200 * factor)
+        status = hourly_pairs(c.get('hourly_units'), 300 * factor, 200 * factor, complete=c.get('hourly_coverage_complete'))
         if status == 'not_met' and speed is None: status = 'unknown'; missing.append('major_85th_speed')
         if c.get('hourly_units') is None: missing.append('hourly_units')
         status = combine([status, check('typical_day')])
@@ -236,7 +254,7 @@ def evaluate(rule, crashes, end, context):
         else: status = combine([combine([check('signal_4_four_hour_curve_hours',4,'ge'),check('signal_4_peak_curve_hours',1,'ge')],'any'),check('pedestrian_remedies_considered'),check('signal_spacing_review')])
     elif key == 'signal.3':
         lanes = c.get('minor_lanes'); legs = c.get('leg_count')
-        delay = combine([check('peak_delay_vehicle_hours',4 if lanes == 1 else 5,'ge'),check('peak_minor_vehicles',100 if lanes == 1 else 150,'ge'),check('peak_total_vehicles',650 if legs == 3 else 800,'ge')]) if lanes and legs else 'unknown'
+        delay = combine([control_is('minor-stop','stop','all-way-stop'),check('peak_delay_vehicle_hours',4 if lanes == 1 else 5,'ge'),check('peak_minor_vehicles',100 if lanes == 1 else 150,'ge'),check('peak_total_vehicles',650 if legs == 3 else 800,'ge')]) if lanes in (1, 2) and legs and legs >= 3 else 'unknown'
         status = combine([check('unusual_peak'),combine([delay,check('signal_3_curve_hours',1,'ge')],'any'),check('same_peak_hour')])
     elif key == 'signal.5':
         gap = test(c.get('adequate_gaps'), c['evaluation_minutes'], 'lt') if c.get('evaluation_minutes') is not None else 'unknown'
@@ -247,7 +265,7 @@ def evaluate(rule, crashes, end, context):
         other = test(sum(v >= 1000 for v in nonbusiness),5) if nonbusiness is not None else 'unknown'
         status = combine([check('major_route_count',2,'ge'),combine([combine([check('weekday_peak_entering',1000,'ge'),check('five_year_signal_projection')]),other],'any')])
     elif key == 'signal.9':
-        status = combine([check('rail_distance_feet',140,'le'),check('signal_9_curve_met'),check('rail_alternatives_considered')])
+        status = combine([control_is('minor-stop','stop','all-way-stop','yield'),check('rail_distance_feet',140,'le'),check('signal_9_curve_met'),check('rail_alternatives_considered')])
     elif key == 'crosswalk.score':
         points, total = crosswalk_points(c); details = {'points':points,'score':total,'threshold':30}
         if total is None: missing.extend(k for k in rule['requiredInputs'] if c.get(k) is None)
@@ -258,7 +276,7 @@ def evaluate(rule, crashes, end, context):
     elif key == 'crosswalk.treatment':
         level = treatment_level(c) if c.get('existing_control') == 'uncontrolled' else None
         details = {'treatmentLevel':level,'deviceSpecificWarrantsRequired':level == 'H'}
-        status = check('crossing_safety_concern') if c.get('existing_control') in ('signal','minor-stop','all-way-stop') else 'met' if level in ('L','H') else 'not_met' if level == 'C' else 'unknown'
+        status = check('crossing_safety_concern') if c.get('existing_control') in ('signal','minor-stop','all-way-stop') else 'met' if level in ('L','H') else check('crossing_safety_concern') if level == 'C' else 'unknown'
         if level is None: missing.extend(k for k in rule['requiredInputs'] if c.get(k) is None)
     elif key == 'school.crossing':
         status = combine([check('snap_route'),check('school_window_children',10,'gt'),combine([check('adt',500,'gt'),check('school_window_vehicles',50,'gt')],'any'),check('school_spacing_compliant'),check('school_sight_compliant')])
@@ -276,6 +294,9 @@ def evaluate(rule, crashes, end, context):
         status = combine([check('verified_permissive_left_pattern'),check('left_phase_engineering_review')])
     else:
         status = combine([check(field) for field in rule['requiredInputs']])
+    if key in ('all_way.D','signal.1','signal.7') and status == 'unknown' and not c.get('hourly_coverage_complete'):
+        if key != 'signal.7' or details.get('vehicleRoute') == 'unknown':
+            missing.append('hourly_coverage_complete')
     component = status
     # Applying the cited profile is separate from verifying that the jurisdiction adopted it.
     gates = [check('engineering_review'),check('local_rule_applicable'),check('dated_controls')]
@@ -294,7 +315,7 @@ def signal_volume_condition(c, condition, fraction):
     thresholds = {'A': {(1,1):(500,150),(2,1):(600,150),(2,2):(600,200),(1,2):(500,200)},
                   'B': {(1,1):(750,75),(2,1):(900,75),(2,2):(900,100),(1,2):(750,100)}}
     factor = fraction * (.7 if c.get('reduction_eligible') is True else 1)
-    result = hourly_pairs(c.get('hourly_vehicles'),*(v * factor for v in thresholds[condition][(min(major,2),min(minor,2))]))
+    result = hourly_pairs(c.get('hourly_vehicles'),*(v * factor for v in thresholds[condition][(min(major,2),min(minor,2))]), complete=c.get("hourly_coverage_complete"))
     return 'unknown' if result == 'not_met' and c.get('reduction_eligible') is None else result
 
 

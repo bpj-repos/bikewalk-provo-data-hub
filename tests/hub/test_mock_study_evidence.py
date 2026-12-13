@@ -49,3 +49,32 @@ class MockStudyEvidenceTests(unittest.TestCase):
             read_package(p)
             (p/'membership.json').write_text('[]')
             with self.assertRaisesRegex(ValueError,'checksum'):read_package(p)
+
+
+class ReviewPacketTests(unittest.TestCase):
+    def test_pinned_scopes_and_history(self):
+        from scripts.mock_study_evidence import review_packet, DEFAULT_PACKAGE
+        junction = 'provo-city-intersection:cebf16734b497c3e1dcd3e29'
+        segment = 'provo-city:263482'
+        packet = review_packet(DEFAULT_PACKAGE, [junction, segment])
+        self.assertEqual(len(packet['currentRules']), 34)
+        site = packet['components'][junction]
+        self.assertEqual(site['windows']['36']['assigned']['crashes'], 4)
+        self.assertIn('adequate_gaps', site['pinnedMissing']['signal.5'])
+        self.assertTrue(site['schoolContext']['planFeatures'])
+        self.assertEqual(len(packet['union']['evidence']),
+                         len(set().union(*(set(item['assigned'] + item['possible'])
+                                           for item in packet['components'].values()))))
+        older = review_packet(DEFAULT_PACKAGE, [junction], date(2025, 1, 1))
+        self.assertNotIn('pinnedMissing', older['components'][junction])
+        self.assertFalse(older['components'][junction]['schoolContext']['planFeatures'])
+
+    def test_historical_four_leg_comparisons(self):
+        # Provo 4517 and 6534. Preserve the Fir Avenue vs Fir Circle name discrepancy.
+        from scripts.mock_study_evidence import DEFAULT_PACKAGE
+        m, resources = read_package(DEFAULT_PACKAGE)
+        for suffix, total in [('5f85ac73509e26efefae4398', 2), ('9c102cc9376513b45c02cb67', 0)]:
+            data = extract(m, resources, ['provo-city-intersection:' + suffix], date(2025, 1, 1))
+            window = data['windows']['36']
+            self.assertEqual(window['assigned']['crashes'], total)
+            self.assertEqual(window['possibleAdditional']['crashes'], 0)

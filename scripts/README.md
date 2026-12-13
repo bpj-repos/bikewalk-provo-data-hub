@@ -110,3 +110,7 @@ with pandas in a dedicated preparation environment. See
 
 - `python -m scripts.motorist_crashes [--verify-only]` builds or checks the private companion from current accepted receipts. The standard crash updater runs it after AT readiness and on rollback.
 - `python -m scripts.verify_motorist_psw PSW_CHECKOUT NEW_PRIVATE_REVIEW` runs the separate compatibility rehearsal, including the TypeScript checks in `verify_motorist_psw.mjs`. See [operation and recovery](../docs/operations/crash-updates-and-recovery.md#private-motorist-only-companion).
+
+## On-demand neighborhood study inputs
+
+Run `.venv/bin/python -m scripts.mock_study_evidence review --site SITE_ID [--site SITE_ID ...] [--end YYYY-MM-DD]` from the Hub root with the GIS environment. Use the existing find command first. Keep stdout private. Use the [PSW register and template](https://github.com/bpj-repos/streets.watch/tree/main/docs/traffic-studies) for every new review. The command retrieves rules and site-specific gaps, component populations, school context and the deduplicated union. It does not publish a decision or modify existing studies.

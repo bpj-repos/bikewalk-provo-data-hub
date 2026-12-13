@@ -98,6 +98,8 @@ class WarrantTests(unittest.TestCase):
         c={'major_lanes':1,'minor_lanes':1,'reduction_eligible':False,'hourly_vehicles':[{'hour':h,'major':500,'minor':150} for h in range(8)]}
         self.assertEqual(signal_volume(c),'met')
         c['hourly_vehicles'][7]['minor']=149
+        self.assertEqual(signal_volume(c),'unknown')
+        c['hourly_coverage_complete']=True
         self.assertEqual(signal_volume(c),'not_met')
         c['hourly_vehicles'][7]['hour']=6
         with self.assertRaises(ValueError):signal_volume(c)
@@ -114,6 +116,44 @@ class WarrantTests(unittest.TestCase):
         c['adt']=12000;self.assertIsNone(treatment_level(c))
         c['adt']=8000;c['crossing_speed']=30;self.assertEqual(treatment_level(c),'C')
         c['lanes']=3;self.assertEqual(treatment_level(c),'L')
+
+    def test_crossing_warrants_and_threshold_boundaries(self):
+        c = dict(site_type='crossing', school_crossing_established=True, school_peak_children=20,
+                 adequate_gaps=29, evaluation_minutes=30, school_signal_remedies_considered=True,
+                 signal_spacing_review=True)
+        def result(**fields):
+            return evaluate(RULES['signal.5'], [], '2026-01-01', c | fields)['componentStatus']
+        self.assertEqual(result(), 'met')
+        self.assertEqual(result(school_peak_children=19), 'not_met')
+        self.assertEqual(result(adequate_gaps=30), 'not_met')
+        self.assertEqual(evaluate(RULES['signal.4'], [], '2026-01-01', c)['status'], 'unknown')
+        self.assertEqual(treatment_level(dict(lanes=3, crossing_speed=25)), 'L')
+        self.assertEqual(treatment_level(dict(lanes=3, crossing_speed=25, adt=12000)), 'L')
+
+    def test_approach_control_and_independent_curve(self):
+        c = dict(site_type='intersection', unusual_peak=True, minor_lanes=1, leg_count=4,
+                 peak_delay_vehicle_hours=4, peak_minor_vehicles=100, peak_total_vehicles=800,
+                 same_peak_hour=True, rail_distance_feet=100, signal_9_curve_met=True,
+                 rail_alternatives_considered=True, existing_control='uncontrolled')
+        def result(key, **fields):
+            return evaluate(RULES[key], [], '2026-01-01', c | fields)['componentStatus']
+        self.assertEqual(result('signal.3'), 'unknown')
+        self.assertEqual(result('signal.3', signal_3_curve_hours=1), 'met')
+        self.assertEqual(result('signal.3', existing_control='minor-stop'), 'met')
+        self.assertEqual(result('signal.9'), 'not_met')
+        self.assertEqual(result('signal.9', existing_control='yield'), 'met')
+
+    def test_failed_vehicle_route_leaves_pedestrian_route_open(self):
+        rows = crashes(5, 'signal.7', eligible=True)
+        hours = [dict(hour=i, major=50, minor=15) for i in range(24)]
+        c = dict(site_type='intersection', leg_count=4, minor_lanes=1, major_lanes=1,
+                 reduction_eligible=False, alternatives_trial_failed=True,
+                 hourly_coverage_complete=True, hourly_vehicles=hours)
+        for evidence, expected in [(None, 'unknown'), (True, 'met'), (False, 'not_met')]:
+            c['signal_7_pedestrian_met'] = evidence
+            self.assertEqual(evaluate(RULES['signal.7'], rows, '2026-01-01', c)['componentStatus'], expected)
+        c.update(hourly_units=hours[:8], typical_day=True, major_85th_speed=25, hourly_coverage_complete=False)
+        self.assertEqual(evaluate(RULES['all_way.D'], [], '2026-01-01', c)['componentStatus'], 'unknown')
 
     def test_source_label_equivalence(self):
         self.assertEqual(category('No injury'),category('No Injury/PDO'))

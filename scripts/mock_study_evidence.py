@@ -1,4 +1,4 @@
-"""Read pinned all-mode evidence for the count-free mock-study playbook; never publish."""
+"""Read pinned all-mode evidence for the location-based mock-study playbook; never publish."""
 import argparse
 from calendar import monthrange
 from collections import Counter
@@ -77,6 +77,60 @@ def extract(manifest, resources, site_ids, end):
         'meaning': 'Recorded patterns, not qualifying crashes or full warrants. Membership is the pinned Hub assignment, not a reconstructed agency study boundary.'}
 
 
+def review_packet(path, site_ids, end=None):
+    """Private review inputs. Keep pin-era assessments distinct from current definitions."""
+    from scripts.mock_study_context import read_context_package, nearby_context, SCHOOL_PACKAGE
+    manifest, resources = read_package(path)
+    cutoff = date.fromisoformat(manifest['asOfExclusive'])
+    end = end or cutoff
+    union = extract(manifest, resources, site_ids, end)
+    definitions = (ROOT / 'data-definitions/traffic-warrants/rules.json').read_bytes()
+    rules = json.loads(definitions)
+    active = [r for r in rules['rules'] if not r['historicalOnly']]
+    version, digest, layers = read_context_package(SCHOOL_PACKAGE)
+    hashes = {r['path']: r['hash'] for r in manifest['resources']}
+    cache = {}
+
+    def checked(name):
+        if name not in cache:
+            raw = (path / name).read_bytes()
+            if 'sha256:' + hashlib.sha256(raw).hexdigest() != hashes[name]:
+                raise ValueError('Resource checksum mismatch: ' + name)
+            cache[name] = json.loads(raw)
+        return cache[name]
+
+    pinned = checked('rules.json')['rules']
+    if {r['id'] for r in pinned if not r['historicalOnly']} != {r['id'] for r in active}:
+        raise ValueError('Reconcile the active rule catalog with the requested pin')
+    selected = {s['id'] for s in union['sites']}
+    components = {}
+    for site in resources['sites.geojson']['features']:
+        sid = site['id']
+        if sid not in selected:
+            continue
+        single = extract(manifest, resources, [sid], end)
+        item = {'windows': single['windows'],
+                'schoolContext': nearby_context(single['sites'], layers, end),
+                'assigned': [r['id'] for r in single['evidence'] if r['certainAssignment']],
+                'possible': [r['id'] for r in single['evidence'] if not r['certainAssignment']]}
+        if end == cutoff:
+            shard = site['properties']['detailShard']
+            if not re.fullmatch('[0-9a-f]{2}', shard):
+                raise ValueError('Invalid detail shard')
+            detail = checked('assessments-' + shard + '.json')[sid]
+            if detail['siteId'] != sid or detail['asOfExclusive'] != end.isoformat():
+                raise ValueError('Mismatched site or date')
+            item['pinnedMissing'] = {a['ruleId']: a['missing'] for a in detail['assessments']}
+        components[sid] = item
+    return {'asOfExclusive': end.isoformat(), 'union': union, 'components': components,
+            'manifestSha256': hashlib.sha256((path / 'datapackage.json').read_bytes()).hexdigest(),
+            'schoolVersion': version, 'schoolManifestSha256': digest,
+            'methodSha256': hashlib.sha256(definitions).hexdigest(), 'methodVersion': rules['version'],
+            'sources': rules['sources'], 'currentRules': active, 'pinnedRules': pinned,
+            'meaning': 'Private leads only. Component IDs span 60 months. Check window and eligibility separately. '
+                       'Resolve crossing and approach scopes before comparing. Pinned missing fields are advisory.'}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--package', type=Path, default=DEFAULT_PACKAGE)
@@ -84,10 +138,14 @@ def main():
     find = sub.add_parser('find')
     find.add_argument('terms', nargs='+', help='Case-insensitive whole-word names; all terms must match')
     find.add_argument('--type', choices=('intersection', 'segment'))
-    evidence = sub.add_parser('extract')
-    evidence.add_argument('--site', action='append', required=True)
-    evidence.add_argument('--end', type=date.fromisoformat)
+    for command in ('extract', 'review'):
+        evidence = sub.add_parser(command)
+        evidence.add_argument('--site', action='append', required=True)
+        evidence.add_argument('--end', type=date.fromisoformat)
     args = parser.parse_args()
+    if args.command == 'review':
+        print(json.dumps(review_packet(args.package, args.site, args.end), indent=2))
+        return
     manifest, resources = read_package(args.package)
     if args.command == 'find':
         result = [{'id': f['id'], **{k: f['properties'][k] for k in ('name', 'siteType', 'control', 'legCount')},

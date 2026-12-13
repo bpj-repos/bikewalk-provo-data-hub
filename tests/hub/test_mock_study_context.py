@@ -38,6 +38,13 @@ class MockStudyContextTests(unittest.TestCase):
         self.assertFalse(result['planFeatures'])
         self.assertFalse(result['bicycleContext'][FILES[3]])
 
+    def test_later_approval_excluded_even_if_snapshot_predates_review(self):
+        site, layers = self.fixture()
+        layers[FILES[1]][0]['properties']['approvalDate'] = '2026-12-02'
+        result = nearby_context([site], layers, date(2026, 12, 1))
+        self.assertFalse(result['routes'])
+        self.assertFalse(result['bicycleContext'][FILES[3]])
+
     def test_far_or_unapproved_features_excluded(self):
         site, layers = self.fixture()
         layers[FILES[1]][0]['geometry']['coordinates'] = [-111.68, 40.24]

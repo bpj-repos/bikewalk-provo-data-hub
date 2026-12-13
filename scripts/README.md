@@ -116,3 +116,4 @@ with pandas in a dedicated preparation environment. See
 Run `.venv/bin/python -m scripts.mock_study_evidence review --site SITE_ID [--site SITE_ID ...] [--end YYYY-MM-DD]` from the Hub root with the GIS environment. Use the existing find command first. Keep stdout private. Use the [PSW register and template](https://github.com/bpj-repos/streets.watch/tree/main/docs/traffic-studies) for every new review. The command retrieves rules and site-specific gaps, component populations, school context and the deduplicated union. It does not publish a decision or modify existing studies.
 
 [Neighborhood studies](../docs/operations/neighborhood-traffic-studies.md) uses discover_neighborhood_studies for private scans and neighborhood_studies for validation and approval.
+Pass the private candidate studies.json via `--studies` to include possible street matches in the minutes review queue. Poppler enables PDF text extraction.

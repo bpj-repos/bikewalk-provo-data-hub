@@ -123,6 +123,21 @@
           "minItems": 0,
           "uniqueItems": true
         },
+        "requestEvidence": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["kind", "summary", "date", "citations"],
+            "properties": {
+              "kind": {"enum": ["neighborhood_request", "other_request", "concern", "study_question", "restudy_reason"]},
+              "summary": {"type": "string", "pattern": "\\S"},
+              "date": {"anyOf": [{"type": "null"}, {"type": "string", "format": "date"}]},
+              "citations": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/citation"}}
+            }
+          }
+        },
         "outcomes": {
           "type": "array",
           "items": {

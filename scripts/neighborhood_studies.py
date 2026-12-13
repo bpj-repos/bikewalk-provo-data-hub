@@ -61,7 +61,7 @@ def validate(data):
         actions = unique(study['outcomes'], 'id')
         rows = study['observations']+study['outcomes']+study['tests']
         unique(rows, 'id')
-        for row in [study]+rows+([study['crashRefs']] if study['crashRefs'] else []):
+        for row in [study]+rows+study.get('requestEvidence',[])+([study['crashRefs']] if study['crashRefs'] else []):
             require(all(c['sourceVersionId'] in sources for c in row['citations']), 'missing citation')
             if row.get('scope','study') != 'study':
                 require(set(row['scope']) <= selected, 'invalid scope')

@@ -1,6 +1,7 @@
 # Documentation map
 
 - [System design](system-design.md) explains data flow, release contracts and future work.
+- [Motorist-only crash export plan](research/motorist-crash-export.md) reviews the AT pipeline, historical coverage and proposed Streets Watch map layer.
 - [Ownership](ownership.md) assigns shared rules and consumer responsibilities.
 - [Operations](operations/README.md) covers setup, updates, publication and recovery.
 - [Datasets](datasets/README.md) explains product scope and where definitions live.

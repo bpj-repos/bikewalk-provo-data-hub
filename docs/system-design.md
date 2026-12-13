@@ -231,6 +231,8 @@ The experimental source captures and review evidence are retained privately unde
 
 ## Prioritized future improvements
 
+The [motorist-only crash export proposal](research/motorist-crash-export.md) reviews the current AT pipeline and proposes a separate managed population, historical factor recovery, versioned companions and an opt-in Streets Watch layer. It leaves current admissions, public pins, schedules and consumer behavior unchanged.
+
 These proposals follow the verified implementation above. Default to existing tools, static files and zero incremental service cost. Each item needs its own scoped change and evidence before adoption.
 
 The December 4 [citizen data hub research](research/citizen-data-hub-opportunities.md) records owner-selected exploration of traffic volumes, parking, transit access, housing affordability and regional transportation investment. It preserves dated source/schema observations, possible shared measures, consumer applications and unresolved coverage/accounting questions. These remain proposals: documentation adds no acquisition job, transformation, dependency, dataset contract, hosted service, release or consumer adoption. Future implementations follow the existing ownership and publication boundaries and need their own source receipts, reviewed definitions and verification.

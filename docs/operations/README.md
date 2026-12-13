@@ -15,3 +15,5 @@
 Use [module commands](../../scripts/README.md) from the repository root. Local path overrides belong in config/paths.local.json, using [the example](../../config/paths.example.json). Crash tools need the editable pipeline environment. The [hub test group](../../tests/README.md) uses the Python standard library.
 
 - [Traffic warrant updates](traffic-warrants.md): all-mode inputs, validation, immutable publication and automatic consumer handoff.
+
+[Neighborhood study operations](neighborhood-traffic-studies.md)

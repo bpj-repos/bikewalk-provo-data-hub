@@ -6,6 +6,17 @@ Build one parallel Hub collection of reported motorist-only crashes. Give Provo 
 
 The first deliverable should be a private population comparison. The review below found a historical data gap that would otherwise remove nine years, and two existing definitions of motoring that disagree. This proposal leaves the existing exports, publication workflow, schedule and PSW unchanged.
 
+## Required exclusion of AT crashes
+
+**AT takes precedence for the entire event.** Enforce this in the Hub before creating any motorist-only totals, points, details, summaries, downloads or consumer indexes. A hidden, unlocated or out-of-boundary AT crash is still an AT crash. A PSW filter cannot change that decision.
+
+1. Pin the complete paired AT collection and expand each group into its source identities, including nested Portal observations, prior aliases and reviewed associations. Treat Portal and UDOT state IDs as one namespace. Keep police cases and FARS year/case keys source-qualified. Compare events across the two collections before assigning display IDs.
+2. Exclude confirmed overlaps. Hold contested IDs and credible unresolved cross-source matches privately until reviewed. A similar date, rounded point or street alone cannot establish identity. A different opaque map ID cannot establish independence.
+3. Check the final event and alias intersections again at export and adoption. Require both to be empty. Block incompatible pairs and verify that the combined distinct count equals the sum of the two filtered counts. Record both pins, exclusion and hold counts, and review outcomes. Keep the identity crosswalk private.
+4. Recheck on changes to **either** population, even if the motorist receipt is unchanged. Test a previously motorist-only crash gaining AT evidence. Remove it from every new motorist output before enabling the new pair. Keep prior immutable pairs together, subject to withdrawals.
+
+**Offline check.** The 24,959 potential motorist events shared zero state IDs with the 1,909 distinct state IDs in the full managed AT collection or the 1,350 in PSW map details. All 19 accepted FARS observations were linked to state groups. For the 18 police-only AT groups, a separate [matching screen](../../pipelines/crashes/src/danger_zones/match_review.py) against those motorist Portal candidates returned 13 unresolved and five with contradictory evidence only. No lead established a duplicate. Review those leads and retain the identity limitations before release. Zero state-ID overlap alone cannot prove that every event is distinct.
+
 ## Decide what the checkbox means
 
 “Motorist-only” describes people. “Automobile-only” also restricts vehicles. Keep both answers in one release so a label change does not require rebuilding crash identities.
@@ -72,7 +83,7 @@ Apply the [parked-unit decision](../decisions/parked-vehicle-crash-membership.md
 | Check | Finding and action |
 |---|---|
 | Remaining participant holds | 227 incomplete links, 70 missing rosters, 51 conflicting harmful events (22–24), seven all-parked and one vehicle-count problem. Keep all 356 out pending review. |
-| AT overlap | Zero of the 24,959 candidates had an AT mode in the latest Portal parse or a state ID in the managed AT collection. This does not check unlinked police-only or federal identities. Compare aliases and plausible cross-source duplicates before release. |
+| AT overlap | Zero of the 24,959 candidates had an AT mode in the latest Portal parse or a state ID in the managed AT collection. Apply the full AT exclusion check above before release. |
 | UDOT | On the retained normalized receipt `c03250a9…`, 12,945 candidates shared state IDs. 12,941 passed the existing join. Hold the other four as one unresolved event each. Separately, 197 in-boundary UDOT IDs were absent from the workbook, including five with AT flags. Do not assume the remaining 192 have complete motorist rosters. |
 | PSW Trends | Reproduced all 17 annual motoring rows from the latest workbook. [Its classifier](https://github.com/bpj-repos/streets.watch/blob/ca663cb503cc21eff45af66ba1f30dc0febfc071/scripts/extract-crash-mode-counts.py) accepts known motorist roles **or** explicit negative flags and requires a qualifying vehicle. Of 24,986 Trends events, 24,691 met the restored Hub rule and 295 were holds. Another 268 Hub candidates lacked a qualifying Trends body type. Preserve both series and report the differences by year and reason. |
 | Geography and density | Six included Portal points fell outside the pinned polygon. No corroborated UDOT fallback brought them inside. The 24,953 inside points occupy only 9,064 distinct rounded positions, with up to 204 at one position. Test coincident-point selection separately from zoom clustering. Distinct crashes can share a point. |

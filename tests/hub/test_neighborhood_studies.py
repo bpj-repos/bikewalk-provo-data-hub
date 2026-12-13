@@ -1,3 +1,4 @@
+from unittest.mock import patch
 import tempfile
 import unittest
 from pathlib import Path
@@ -10,7 +11,7 @@ class Studies(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             root=Path(t)
             def fixture(url):
-                return b'<a href="/DocumentCenter/View/818281/name">Study</a>' if 'District' in url else b'%PDF-first'
+                return b'<a href="/DocumentCenter/View/818281/name">Study minutes</a>' if 'District' in url else b'%PDF-first'
             self.assertIn('818281',scan(root,fixture)['added'])
             self.assertFalse(any(scan(root,fixture).values()))
             self.assertEqual(['818281'],scan(root,lambda u:fixture(u).replace(b'first',b'new'))['revised'])
@@ -19,6 +20,34 @@ class Studies(unittest.TestCase):
                 scan(root,lambda u:b'bad response')
             self.assertEqual(before,(root/'last-success.json').read_bytes())
             self.assertEqual(['a'],changes({'a':{}},{})['missing'])
+
+    def test_meeting_review(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            def download(url):
+                if url.endswith('-District'):
+                    return (b'<a href="/AgendaCenter/ViewFile/ArchivedMinutes/_01012024-20">January</a>'
+                            b'<a href="/DocumentCenter/View/123/Meeting-Minutes">February</a>')
+                return b'%PDF-example'
+            pages = ['Residents asked about 6th East near the intersection.', '', 'A work order was approved.']
+            with patch('scripts.discover_neighborhood_studies.subprocess.run') as run:
+                run.return_value.stdout = '\f'.join(pages).encode()
+                scan(root, download, [dict(studyId='six', location='600 E near 300 S')])
+                receipt = read(root/'last-success.json')
+                queue = read(root/receipt['minutesQueue'])
+                self.assertEqual(len(queue), 2)
+                self.assertEqual(queue['123']['unreadable'], [2])
+                self.assertEqual(queue['123']['pages'], [dict(page=1, possibleStudies=['six']),
+                                                        dict(page=3, possibleStudies=[])])
+                run.side_effect = FileNotFoundError()
+                scan(root, download)
+                failed = read(root/read(root/'last-success.json')['minutesQueue'])
+                self.assertTrue(failed['123']['extractionFailed'])
+                before = read(root/'last-success.json')
+                with self.assertRaisesRegex(ValueError, 'Missing minutes'):
+                    scan(root, lambda url: b'<a href="/DocumentCenter/View/444">Study</a>'
+                         if url.endswith('-District') else b'%PDF-study')
+                self.assertEqual(before, read(root/'last-success.json'))
 
     def test_incomplete_review(self):
         data=dict(studies=[],sources=[],sites=dict(type='FeatureCollection',features=[]))
@@ -50,6 +79,12 @@ class Studies(unittest.TestCase):
                      label='Test',kind='segment',hubSiteIds=[],studyIds=['sample']))
         data=dict(studies=[study],sources=[source],sites=dict(type='FeatureCollection',features=[feature]))
         validate(data)
+        study['requestEvidence'] = [dict(kind='concern', summary='Speeding', date=None, citations=cite)]
+        validate(data)
+        study['requestEvidence'][0]['citations'] = [dict(sourceVersionId='absent', locator='Page 1')]
+        with self.assertRaisesRegex(ValueError, 'missing citation'):
+            validate(data)
+        study.pop('requestEvidence')
         outcome['status']='completed'
         with self.assertRaisesRegex(ValueError,'completion'):
             validate(data)

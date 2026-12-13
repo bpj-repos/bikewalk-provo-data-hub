@@ -1,5 +1,7 @@
 # Provo motorist-only crash export for Streets Watch
 
+> December 13 implementation update. The [private dataset and compatibility rehearsal](../datasets/motorist-only-crashes.md) now exist. Public release and the PSW checkbox remain proposals.
+
 **Design proposal and source review · December 13, 2026**
 
 Build one parallel Hub collection of reported motorist-only crashes. Give Provo Streets Watch (PSW) a separately pinned map layer and an explicit vehicle-type filter. Keep today's active transportation (AT) map as the default. A driver hitting a cyclist stays in AT exactly once, even when the layer is on.

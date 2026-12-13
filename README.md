@@ -26,6 +26,7 @@ Start with the [contributor quick start and reuse terms](CONTRIBUTING.md) to bui
 |---|---|---|
 | Annual transportation counts | [Guide](docs/datasets/annual-transportation-counts.md) | [Release pin](releases/baseline-pins/counts-1.0.1.json) · [Published ZIP](https://bikewalk-provo-data-hub.vercel.app/downloads/annual-transportation-counts/1.0.1/annual-transportation-counts-1.0.1.zip) |
 | Safe Routes to School | [Guide](docs/datasets/safe-routes-to-school.md) | [Repository packages](releases/datasets/safe-routes-to-school/) |
+| Motorist-only crashes | [Private dataset](docs/datasets/motorist-only-crashes.md) | [Refresh and PSW rehearsal](docs/operations/crash-updates-and-recovery.md#private-motorist-only-companion) |
 | Active transportation crashes | [Guide](docs/datasets/annual-at-crash-aggregates.md) | [Repository packages](releases/datasets/annual-at-crash-aggregates/) |
 | Provo bicycle traffic stress | [Guide](docs/datasets/provo-bicycle-traffic-stress.md) | [Repository packages](releases/datasets/provo-bicycle-traffic-stress/) |
 | Active transportation activity | [Guide](docs/datasets/provo-active-transportation-activity.md) | Private candidate; source reuse and exact-release approval pending |

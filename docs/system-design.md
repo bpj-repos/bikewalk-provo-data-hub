@@ -231,8 +231,6 @@ The experimental source captures and review evidence are retained privately unde
 
 ## Prioritized future improvements
 
-The [motorist-only crash export proposal](research/motorist-crash-export.md) reviews the current AT pipeline and proposes a separate managed population, historical factor recovery, versioned companions and an opt-in Streets Watch layer. It leaves current admissions, public pins, schedules and consumer behavior unchanged.
-
 These proposals follow the verified implementation above. Default to existing tools, static files and zero incremental service cost. Each item needs its own scoped change and evidence before adoption.
 
 The December 4 [citizen data hub research](research/citizen-data-hub-opportunities.md) records owner-selected exploration of traffic volumes, parking, transit access, housing affordability and regional transportation investment. It preserves dated source/schema observations, possible shared measures, consumer applications and unresolved coverage/accounting questions. These remain proposals: documentation adds no acquisition job, transformation, dependency, dataset contract, hosted service, release or consumer adoption. Future implementations follow the existing ownership and publication boundaries and need their own source receipts, reviewed definitions and verification.
@@ -474,3 +472,11 @@ The complete archived fields remain independently indexed for filtering; this
 presentation-only change does not change released values or pins. Publication and consumer adoption still
 require the summary-readiness gate and exact release pins. See the
 [FARS operations notes](operations/crash-updates-and-recovery.md#fars-source-intake).
+
+## Private motorist-only companion (December 13, 2026)
+
+The [private motorist contract](datasets/motorist-only-crashes.md) implements the population and adapter tests from the [PSW plan](research/motorist-crash-export.md). Accepted Provo receipts, UDOT and the entire AT identity set feed separate, checksummed year files under the configured private crash root. The Hub owns admission, historical factor provenance, conflict holds, occupant outcomes and City road assignments. The verified annual comparison and private map eligibility use different denominators. PSW owns future presentation.
+
+The [normal updater and recovery workflow](operations/crash-updates-and-recovery.md#private-motorist-only-companion) checks the companion after AT summary readiness and road preparation and on rollback. The coordinator checks the pair again on resume. The dependency hash binds source, definition, geometry and producer changes. The intake lock protects pointer replacement after validation. A failure after intake is reported as partial. Only the private motorist pointer is written by the companion. The existing Monday schedule and consumer publication steps remain unchanged. No new hosting, disclosure or consumer dependency enters the routine producer.
+
+The separate compatibility harness uses an installed PSW checkout and its Node tooling in an isolated private output. It passed the 17-year data checks. The existing PSW allowlist excludes Motorist and the standard importer requires reviewed prose. The checkbox, full public release workflow and motorist-specific FARS intake remain proposals.

@@ -160,6 +160,7 @@ class Run:
             save(work/'pointer.json', result['collection'])
             return result
         intake_result = self.step('intake', intake)
+        self.state['motoristOnly'] = intake_result['stages']['motoristOnly']
         if through == 'intake': return self.status('intake-complete')
         # Recheck readiness on every resume: drafts are reviewed outside the deterministic producer.
         ready = pending_work()
@@ -176,6 +177,10 @@ class Run:
             if {g['id']:summary_basis(g) for g in old['records']} != {g['id']:summary_basis(g) for g in new['records']}:
                 raise ValueError('Collection reporting changed; start a new run')
             if 'base' in self.state['stages']: raise ValueError('Collection changed after consumer preparation; start a new run')
+        # A summary application can advance the paired collection outside this run.
+        # Never use an intake checkpoint as evidence for a different AT pin.
+        from scripts.motorist_crashes import refresh as motorist_refresh
+        self.state['motoristOnly'] = motorist_refresh(verify_only=True, expected=pointer['sha256'])
         self.state['reviewedCollection'] = pointer; save(self.file,self.state)
         def baseline(work):
             stress, entry = latest('provo-bicycle-traffic-stress')
@@ -252,7 +257,7 @@ class Run:
     def status(self, status):
         self.state['status']=status; self.state.pop('error',None); save(self.file,self.state)
         return {'run':str(self.folder),'status':status,'stage':self.state.get('stage'),
-                **{k:self.state[k] for k in ('adoption','summaryReview') if k in self.state}}
+                **{k:self.state[k] for k in ('adoption','summaryReview','motoristOnly') if k in self.state}}
 
     def apply(self, pin):
         result = self.prepare()

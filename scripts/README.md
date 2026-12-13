@@ -105,3 +105,8 @@ checked-in dictionary from official SAS packages and the auxiliary format
 program, use `python -m scripts.prepare_fars_labels SAS_DIRECTORY NEW_JSON`
 with pandas in a dedicated preparation environment. See
 [FARS intake](../docs/operations/crash-updates-and-recovery.md#fars-source-intake).
+
+## Private motorist-only crashes
+
+- `python -m scripts.motorist_crashes [--verify-only]` builds or checks the private companion from current accepted receipts. The standard crash updater runs it after AT readiness and on rollback.
+- `python -m scripts.verify_motorist_psw PSW_CHECKOUT NEW_PRIVATE_REVIEW` runs the separate compatibility rehearsal, including the TypeScript checks in `verify_motorist_psw.mjs`. See [operation and recovery](../docs/operations/crash-updates-and-recovery.md#private-motorist-only-companion).

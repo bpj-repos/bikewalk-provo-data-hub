@@ -22,6 +22,8 @@ def local_value(raw):
         return date.fromisoformat(raw), None
     if re.fullmatch(r'\d+/\d+/\d{4} \d+:\d\d:\d\d [AP]M', raw):
         stamp = datetime.strptime(raw, '%m/%d/%Y %I:%M:%S %p')
+    elif re.fullmatch(r'\d{4}-\d\d-\d\d \d{1,2}:\d\d:\d\d [AP]M', raw):
+        stamp = datetime.strptime(raw, '%Y-%m-%d %I:%M:%S %p')
     elif re.fullmatch(r'\d{4}-\d\d-\d\d[T ]\d\d:\d\d(?::\d\d(?:\.\d+)?)?(?:Z|[+-]\d\d:\d\d)?', raw):
         stamp = datetime.fromisoformat(re.sub(r'\.([0-9]+)', lambda m: '.' + m[1][:6].ljust(6, '0'), raw).replace('Z', '+00:00'))
     else:

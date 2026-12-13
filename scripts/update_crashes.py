@@ -59,6 +59,12 @@ def run():
                     stage = 'roadSegments'
                     result['stages'][stage] = refresh(offline=True)
                     result['status'] = 'ready-for-consumer-preparation'
+            if result['status'] == 'needs-summary-review':
+                result['stages']['motoristOnly'] = {'status': 'waiting-for-summary-review'}
+            else:
+                stage = 'motoristOnly'
+                from scripts.motorist_crashes import refresh as motorist_refresh
+                result['stages'][stage] = motorist_refresh(parsed[1], expected=pointer['sha256'])
     except Exception as exc:
         result['stages'][stage] = {'status': 'failed', 'error': str(exc)}
         result['status'] = 'partially-complete' if 'intake' in result['stages'] and result['stages']['intake'].get('releaseId') else 'failed'

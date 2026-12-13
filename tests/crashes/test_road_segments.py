@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
-from unittest.mock import patch
+from unittest.mock import ANY, patch
 from shapely.geometry import Point, LineString, box, mapping
 from shapely.ops import transform
 
@@ -162,10 +162,12 @@ class RoadSegmentsTest(unittest.TestCase):
                 self.assertEqual((root/'operations/candidate.json').read_bytes(),saved)
                 self.assertTrue(Path(first['path']).exists())
 
-    def test_update_wrapper_rebuilds_after_ready_even_on_offline_noop(self):
+    @patch('scripts.motorist_crashes.refresh', return_value={'status': 'unchanged'})
+    def test_update_wrapper_rebuilds_after_ready_even_on_offline_noop(self, motorist):
         from scripts.update_crashes import run as update
-        with patch('scripts.update_crashes.producer_preflight'),patch('scripts.update_crashes.read_json',return_value={}),patch('scripts.update_crashes.main',return_value={'releaseId':'test'}),patch('scripts.crash_summaries.pending_work',return_value={'pending':[]}),patch('scripts.crash_road_segments.refresh',return_value={'status':'unchanged'}) as rebuild,patch('sys.argv',['update_crashes.py','--offline']),patch('builtins.print'):
+        with patch('scripts.update_crashes.producer_preflight'),patch('scripts.update_crashes.read_json',return_value={'sha256':'active'}),patch('scripts.update_crashes.main',return_value={'releaseId':'test'}),patch('scripts.crash_summaries.pending_work',return_value={'pending':[]}),patch('scripts.crash_road_segments.refresh',return_value={'status':'unchanged'}) as rebuild,patch('sys.argv',['update_crashes.py','--offline']),patch('builtins.print'):
             self.assertEqual(update(),0);rebuild.assert_called_once_with(offline=True)
+            motorist.assert_called_once_with(ANY, expected='active')
 
     def test_online_update_captures_roads_before_intake_and_fails_closed(self):
         from scripts.update_crashes import run as update

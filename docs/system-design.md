@@ -465,7 +465,10 @@ includes the accepted public FARS facts and labeled source tables. The
 Streets Watch projects all retained public FARS tables and rows into the existing
 crash detail, showing official field titles, source columns, readable values and
 original codes. Compact fields remain for established consumer calculations;
-complete source-table fields are displayed without suppression and independently
-indexed for filtering. Publication and consumer adoption still
+complete source-table fields use the same supporting-detail and duplicate-display
+rules as other sources, including FARS wording for unknown/not-applicable values
+and decoded base/NAME companions. Source codes remain visible in expanded details.
+The complete archived fields remain independently indexed for filtering; this
+presentation-only change does not change released values or pins. Publication and consumer adoption still
 require the summary-readiness gate and exact release pins. See the
 [FARS operations notes](operations/crash-updates-and-recovery.md#fars-source-intake).

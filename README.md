@@ -56,3 +56,4 @@ Traffic warrant screening: [dataset contract](docs/datasets/traffic-warrant-asse
 For neighborhood study requests, use the [preliminary traffic study instructions in PSW](docs/research/mock-traffic-study/README.md), including verified source pointers and prepared local study evidence.
 
 See [neighborhood traffic study history](docs/datasets/neighborhood-traffic-studies.md) for the proposed City evidence export.
+Use [the private crash window replay](docs/operations/traffic-warrants.md#historical-window-checks) to compare historical study periods.

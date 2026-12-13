@@ -60,6 +60,10 @@ class ReviewPacketTests(unittest.TestCase):
         self.assertEqual(len(packet['currentRules']), 34)
         site = packet['components'][junction]
         self.assertEqual(site['windows']['36']['assigned']['crashes'], 4)
+        branches = site['crashWindows']['all_way.A']['branches']
+        self.assertEqual([b['latest']['months'] for b in branches], [12, 36])
+        self.assertEqual(branches[1]['calendar']['endExclusive'], '2026-01-01')
+        self.assertNotIn('crashWindows', packet['components'][segment])
         self.assertIn('adequate_gaps', site['pinnedMissing']['signal.5'])
         self.assertTrue(site['schoolContext']['planFeatures'])
         self.assertEqual(len(packet['union']['evidence']),
@@ -78,3 +82,18 @@ class ReviewPacketTests(unittest.TestCase):
             window = data['windows']['36']
             self.assertEqual(window['assigned']['crashes'], total)
             self.assertEqual(window['possibleAdditional']['crashes'], 0)
+
+
+class ReplayTests(unittest.TestCase):
+    def test_duplicates_missing_and_uncertainty(self):
+        from scripts.replay_crash_windows import score, select
+        test = dict(criterion='all_way.A', result='met')
+        studies = [dict(studyId='a', studyDate='2025', tests=[test,test], siteIds=[]),
+                   dict(studyId='b', studyDate='2025', tests=[dict(test,result='not_reported')], siteIds=[])]
+        cases = list(select(studies, []))
+        self.assertEqual(len(cases),2)
+        cases[0]['screen'] = {k:dict(assigned='not_met', includingUncertain='met')
+                              for k in ('latest','calendar','rolling')}
+        totals = score(cases, studies)['totals']
+        self.assertEqual(totals['calendar']['assigned']['fn'],1)
+        self.assertEqual(totals['rolling']['includingUncertain']['tp'],1)

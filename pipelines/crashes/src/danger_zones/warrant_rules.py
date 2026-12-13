@@ -4,7 +4,9 @@ These tests do not infer preventability, heading, phase, or an installation orde
 Context values enter through the dated, source-referenced evidence intake.
 """
 from calendar import monthrange
-from datetime import date
+from datetime import date, timedelta
+from bisect import bisect_left, bisect_right
+from functools import lru_cache
 import math
 
 
@@ -187,7 +189,69 @@ def treatment_level(c):
     return levels.pop() if len(levels) == 1 else None
 
 
-def evaluate(rule, crashes, end, context):
+@lru_cache(maxsize=16)
+def _calendar(end, months):
+    """All daily exclusive endpoints with the full window inside five years."""
+    floor = months_before(end, 60)
+    days = tuple(floor + timedelta(days=i) for i in range((end - floor).days + 1))
+    starts = tuple(months_before(day, months) for day in days)
+    first = bisect_left(starts, floor)
+    return days[first:], starts[first:]
+
+
+def compare_windows(crashes, key, end, branches, context):
+    """Compare numerical branches only. Never promote past results to a current finding."""
+    cutoff = date.fromisoformat(end) if isinstance(end, str) else end
+    calendar = date(cutoff.year, 1, 1)
+    result = []
+    for latest in branches:
+        if 'threshold' not in latest:
+            continue
+        months = latest['months']
+        maximum = latest['comparison'] == '<='
+        rows = crashes
+        if key == 'yield.conditions' and maximum:
+            rows = [{**r, 'eligibility': {key: 'eligible'}} for r in crashes]
+
+        def at(day):
+            if day == cutoff:
+                return latest
+            counts = bounds(rows, key, months, day.isoformat(), injury=latest['injuryOnly'])
+            # Current coverage alone does not certify earlier years.
+            return count_result(counts, latest['threshold'], context.get('five_year_coverage_complete', False),
+                                maximum=maximum)
+
+        days, starts = _calendar(cutoff, months)
+        # Membership changes only just after an event or when the lower bound
+        # passes it. Bisect handles repeated Feb 28 starts and Feb 29 cutoffs.
+        changes = {0, len(days)-1, len(days)}
+        for row in rows:
+            for value in row.get('dates', [row.get('date')]):
+                if value:
+                    event = date.fromisoformat(value)
+                    changes.update((bisect_right(days, event), bisect_right(starts, event)))
+        indices = sorted(changes)
+        spans = []
+        for i,j in zip(indices, indices[1:]):
+            spans.append(dict(firstEndExclusive=days[i].isoformat(),
+                              lastEndExclusive=days[j-1].isoformat(), days=j-i,
+                              counts=at(days[i])))
+        summary = {}
+        for field in ('confirmed', 'screened'):
+            if maximum:
+                # The yield maximum concerns total events, never an angle-only proxy.
+                break
+            hits = [s for s in spans if s['counts'][field] >= latest['threshold']]
+            summary[field] = dict(
+                qualifyingEndpoints=sum(s['days'] for s in hits),
+                firstEndExclusive=hits[0]['firstEndExclusive'] if hits else None,
+                lastEndExclusive=hits[-1]['lastEndExclusive'] if hits else None)
+        result.append(dict(latest=latest, calendar=at(calendar), rolling=spans,
+                           rollingSummary=summary))
+    return result
+
+
+def evaluate(rule, crashes, end, context, *, compare_periods=True):
     """Evaluate one rule; component status never silently becomes a full warrant."""
     key = rule['id']; c = context; missing = []; components = []; branches = []; details = {}
     def check(name, value=True, op='eq'):
@@ -297,6 +361,8 @@ def evaluate(rule, crashes, end, context):
     if key in ('all_way.D','signal.1','signal.7') and status == 'unknown' and not c.get('hourly_coverage_complete'):
         if key != 'signal.7' or details.get('vehicleRoute') == 'unknown':
             missing.append('hourly_coverage_complete')
+    if compare_periods and branches:
+        details['crashWindows'] = compare_windows(crashes, key, end, branches, c)
     component = status
     # Applying the cited profile is separate from verifying that the jurisdiction adopted it.
     gates = [check('engineering_review'),check('local_rule_applicable'),check('dated_controls')]

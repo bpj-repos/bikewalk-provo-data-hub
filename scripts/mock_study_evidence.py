@@ -79,6 +79,7 @@ def extract(manifest, resources, site_ids, end):
 
 def review_packet(path, site_ids, end=None):
     """Private review inputs. Keep pin-era assessments distinct from current definitions."""
+    from pipelines.crashes.src.danger_zones.warrant_rules import evaluate
     from scripts.mock_study_context import read_context_package, nearby_context, SCHOOL_PACKAGE
     manifest, resources = read_package(path)
     cutoff = date.fromisoformat(manifest['asOfExclusive'])
@@ -113,6 +114,16 @@ def review_packet(path, site_ids, end=None):
                 'schoolContext': nearby_context(single['sites'], layers, end),
                 'assigned': [r['id'] for r in single['evidence'] if r['certainAssignment']],
                 'possible': [r['id'] for r in single['evidence'] if not r['certainAssignment']]}
+        if site['properties']['siteType'] == 'intersection':
+            rows = [dict(r, uncertainMembership=not r['certainAssignment']) for r in single['evidence']]
+            context = {'site_type': 'intersection', 'leg_count': site['properties'].get('legCount')}
+            item['crashWindows'] = {}
+            for rule in active:
+                if rule['id'] in ('all_way.A', 'minor_stop.crash', 'signal.7'):
+                    assessment = evaluate(rule, rows, end.isoformat(), context)
+                    item['crashWindows'][rule['id']] = {
+                        'branches': assessment['details'].get('crashWindows', []),
+                        'missing': assessment['missing']}
         if end == cutoff:
             shard = site['properties']['detailShard']
             if not re.fullmatch('[0-9a-f]{2}', shard):

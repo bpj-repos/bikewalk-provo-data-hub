@@ -86,7 +86,8 @@ def prepare(receipt_path, output, version='1.0.0', previous=None):
               'crash_coverage_complete':False,'geometry_applicable':None,**context}
         # Reported source completeness is not proof of complete site attribution.
         # A site-specific review can establish this prerequisite through evidence intake.
-        assessments=[evaluate(rule,rows,end,base) for rule in rules['rules'] if not rule['historicalOnly'] and
+        # Full daily comparisons are private study evidence, outside the published schema.
+        assessments=[evaluate(rule,rows,end,base,compare_periods=False) for rule in rules['rules'] if not rule['historicalOnly'] and
                      (prop['siteType'] in rule['siteTypes'] or prop['siteType']=='intersection' and bool({'approach','crossing'} & set(rule['siteTypes'])))]
         study_candidates=study_screening(rules['rules'],assessments,rows,end,prop,base)
         profile=burden(rows,end)

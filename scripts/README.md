@@ -117,3 +117,4 @@ Run `.venv/bin/python -m scripts.mock_study_evidence review --site SITE_ID [--si
 
 [Neighborhood studies](../docs/operations/neighborhood-traffic-studies.md) uses discover_neighborhood_studies for private scans and neighborhood_studies for validation and approval.
 Pass the private candidate studies.json via `--studies` to include possible street matches in the minutes review queue. Poppler enables PDF text extraction.
+[replay_crash_windows](../docs/operations/traffic-warrants.md#historical-window-checks) compares private City study records with three dated crash screens.

@@ -202,4 +202,62 @@ class WarrantTests(unittest.TestCase):
         self.assertTrue(all(r['independentEligibility']=='not-validated' for r in result['studies']))
 
 
-if __name__=='__main__':unittest.main()
+
+
+class CrashWindowTests(unittest.TestCase):
+    def test_every_day_against_brute_force(self):
+        from datetime import timedelta
+        rows = crashes(6, eligible=True)
+        for row, stamp in zip(rows, ['2020-02-29','2021-02-28','2022-01-01',
+                                     '2023-12-31','2024-02-29','2025-02-28']):
+            row['date'] = stamp
+        rows[2].update(dates=['2021-12-31','2022-01-01'], conflicts=['date'])
+        cutoff = date(2025,2,28)
+        result = evaluate(RULES['all_way.A'], rows, cutoff.isoformat(),
+                          dict(site_type='intersection', leg_count=4))
+        for group in result['details']['crashWindows']:
+            self.assertEqual(group['calendar']['endExclusive'], '2025-01-01')
+            months = group['latest']['months']
+            day = months_before(cutoff, 60)
+            while months_before(day, months) < months_before(cutoff,60):
+                day += timedelta(days=1)
+            for span in group['rolling']:
+                self.assertEqual(span['firstEndExclusive'], day.isoformat())
+                for _ in range(span['days']):
+                    expected = bounds(rows,'all_way.A',months,day.isoformat())
+                    for field in ('confirmedIds','unresolvedIds','screenedIds'):
+                        self.assertEqual(span['counts'][field], expected[field])
+                    day += timedelta(days=1)
+                self.assertEqual(span['lastEndExclusive'], (day-timedelta(days=1)).isoformat())
+            self.assertEqual(day, cutoff+timedelta(days=1))
+
+    def test_old_hit_does_not_change_current_or_imply_coverage(self):
+        rows = crashes(5, eligible=True)
+        for row in rows:
+            row['date'] = '2021-09-12'
+        args = (RULES['all_way.A'], rows, '2026-07-01',
+                dict(site_type='intersection',leg_count=4,crash_coverage_complete=True))
+        result = evaluate(*args)
+        self.assertEqual(result['componentStatus'], 'not_met')
+        year,three = result['details']['crashWindows']
+        self.assertEqual(year['calendar']['status'],'unknown')
+        self.assertEqual(year['rollingSummary']['confirmed']['lastEndExclusive'],'2022-09-12')
+        self.assertIsNone(three['rollingSummary']['confirmed']['firstEndExclusive'])
+        self.assertNotIn('crashWindows',evaluate(*args,compare_periods=False)['details'])
+
+    def test_signal_gates_and_historical_profile(self):
+        rows = crashes(6, 'signal.7', eligible=True)
+        args = dict(site_type='intersection',leg_count=4)
+        result = evaluate(RULES['signal.7'], rows, '2026-01-01', args)
+        self.assertEqual(result['componentStatus'], 'unknown')
+        groups = result['details']['crashWindows']
+        self.assertEqual(len(groups),4)
+        self.assertEqual(groups[0]['calendar'],groups[0]['latest'])
+        self.assertEqual(groups[1]['rollingSummary']['confirmed']['qualifyingEndpoints'],0)
+        args['rule_profile']='utah-2011-study'
+        old = evaluate(RULES['signal.7'], rows, '2026-01-01', args)
+        self.assertEqual(len(old['details']['crashWindows']),1)
+
+
+if __name__ == '__main__':
+    unittest.main()

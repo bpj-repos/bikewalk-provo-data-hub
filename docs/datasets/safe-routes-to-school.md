@@ -8,4 +8,4 @@
 
 Release 1.3.1 refreshes stress inputs through November 14, 2026. The three UDOT school-plan layers matched the predecessor by feature identity, geometry and attributes. The independent rebuild matched all released bytes.
 
-The [mock traffic-study context screen](../research/mock-traffic-study/context-and-coverage.md) reads the 1.3.1 pin for neighborhood study scope. It preserves plan provenance, excludes planned-campus/future-snapshot geometry, and labels 25 m proximity as discovery rather than a confirmed crossing or warrant. Existing published definitions and bytes remain unchanged.
+The [PSW traffic study context screen](../research/mock-traffic-study/README.md) reads the 1.3.1 pin for neighborhood study scope. It preserves plan provenance, excludes planned-campus/future-snapshot geometry, and labels 25 m proximity as discovery rather than a confirmed crossing or warrant. Existing published definitions and bytes remain unchanged.

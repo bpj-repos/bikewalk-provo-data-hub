@@ -498,3 +498,7 @@ On-demand traffic studies now compare latest, completed calendar and daily rolli
 ### December 14 weekly crash release
 
 The existing online coordinator refreshed Portal, UDOT, City roads and FARS, completed five evidence-reviewed summaries and verified the paired private motorist release. Annual AT 2.0.2 adds one December 9 cyclist crash to provisional 2026, totaling 94; prior years are unchanged. The prepared map adds the same crash, reaching 1,365 points, with street/time 1.2.11 and road locations 1.12.0. Source corrections, case-watch comparison and separate publication/adoption evidence follow the [crash recovery guide](operations/crash-updates-and-recovery.md#december-14-2026-weekly-refresh). Data ownership and disclosure boundaries are unchanged.
+
+### December 17 crash refresh
+
+The existing coordinator prepared annual AT 2.0.3, street and occurrence time 1.2.12 and road locations 1.13.0. The map and annual series each gain one Provo bicyclist crash. The paired motorist collection passed verification with no overlapping state IDs. Ownership, geographic filters and publication boundaries are unchanged. See the [refresh record](operations/crash-updates-and-recovery.md#december-17-2026-refresh).

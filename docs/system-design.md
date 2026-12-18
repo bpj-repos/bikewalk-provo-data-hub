@@ -502,3 +502,5 @@ The existing online coordinator refreshed Portal, UDOT, City roads and FARS, com
 ### December 17 crash refresh
 
 The existing coordinator prepared annual AT 2.0.3, street and occurrence time 1.2.12 and road locations 1.13.0. The map and annual series each gain one Provo bicyclist crash. The paired motorist collection passed verification with no overlapping state IDs. Ownership, geographic filters and publication boundaries are unchanged. See the [refresh record](operations/crash-updates-and-recovery.md#december-17-2026-refresh).
+
+Production verification passed for the complete catalog, Projects 2.0.3, PSW map and Trends, and all 16 concern histories. The PSW importer preserved the two separately reviewed motorist entries. The public motorist layer retains its existing 24,940 features.

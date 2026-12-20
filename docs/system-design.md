@@ -504,3 +504,7 @@ The existing online coordinator refreshed Portal, UDOT, City roads and FARS, com
 The existing coordinator prepared annual AT 2.0.3, street and occurrence time 1.2.12 and road locations 1.13.0. The map and annual series each gain one Provo bicyclist crash. The paired motorist collection passed verification with no overlapping state IDs. Ownership, geographic filters and publication boundaries are unchanged. See the [refresh record](operations/crash-updates-and-recovery.md#december-17-2026-refresh).
 
 Production verification passed for the complete catalog, Projects 2.0.3, PSW map and Trends, and all 16 concern histories. The PSW importer preserved the two separately reviewed motorist entries. The public motorist layer retains its existing 24,940 features.
+
+### December 20 crash refresh
+
+The [December 20 refresh](operations/crash-updates-and-recovery.md#december-20-2026-refresh) prepares annual AT 2.0.4, street membership and occurrence time 1.2.13, and road locations 1.14.0. Streets Watch now uses its own adoption script to verify the paired private motorist release against the staged active transportation map. It builds the public motorist layer, index and details with the same Portal receipt as Trends. Check the motorist manifest hash and mapped count against the coordinator before adoption and verify both layers after deployment. Private motorist inputs stay out of the public Hub catalog and concern export.

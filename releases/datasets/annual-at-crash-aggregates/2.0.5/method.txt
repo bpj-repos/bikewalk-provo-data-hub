@@ -1,0 +1,2 @@
+Distinct managed Provo active transportation crashes from the integrated Utah Crash Portal, UDOT and FARS collection. Portal city assignment has priority. Located state or FARS records without Portal evidence use the pinned Provo boundary. Use recorded Portal modes, then UDOT modes, then FARS modes. Report alternate source classifications alongside the resolved modes. A multimode crash counts once in the total.
+annual.csv includes the 2010-2017 Provo archive. Use annual-from-2018.csv to exclude that archive.

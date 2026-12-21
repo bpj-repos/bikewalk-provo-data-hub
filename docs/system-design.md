@@ -510,3 +510,7 @@ Production verification passed for the complete catalog, Projects 2.0.3, PSW map
 The [December 20 refresh](operations/crash-updates-and-recovery.md#december-20-2026-refresh) prepares annual AT 2.0.4, street membership and occurrence time 1.2.13, and road locations 1.14.0. Streets Watch now uses its own adoption script to verify the paired private motorist release against the staged active transportation map. It builds the public motorist layer, index and details with the same Portal receipt as Trends. Check the motorist manifest hash and mapped count against the coordinator before adoption and verify both layers after deployment. Private motorist inputs stay out of the public Hub catalog and concern export.
 
 The December 20 releases are live. Projects serves annual AT 2.0.4. Streets Watch serves 1,367 active transportation crashes by default and 24,979 additional motorist-only crashes on request. Both layers, the combined index, Trends and all 16 concern histories passed production checks.
+
+### December 21 weekly crash refresh
+
+The [December 21 refresh](operations/crash-updates-and-recovery.md#december-21-2026-weekly-refresh) prepares annual AT 2.0.5, street membership and occurrence time 1.2.14 and road locations 1.15.0. One UDOT pedestrian crash adds a Provo map point and increases the integrated annual count while Portal-only Trends stays unchanged. Both map layers share the accepted workbook. The motorist source remains private. Consumer deployment requires independent verification.

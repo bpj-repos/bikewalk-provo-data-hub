@@ -502,3 +502,11 @@ Hub commit `c7e0f8d` deployed as `dpl_4BtiHLES5qNyP1u5AZR9HTkSGV3E` after the us
 [Projects PR #9](https://github.com/bpj-repos/bikewalk-provo/pull/9) merged and deployment `dpl_45FQnBeWmcBt9tunqX73ZSMLcBXa` serves 2.0.4. Both CI checks passed, along with 42 local, 12 staged and nine production browser checks. [Streets Watch PR #497](https://github.com/bpj-repos/streets.watch/pull/497) merged after required CI and deployed as `dpl_AKTgis9edWxbUXHCTi5hTnRHidNE`. Its population chart note was shortened to satisfy the existing layout check. The transaction refreshed 15 histories and left one unchanged. Verification matched 213 headings on 16 public pages, the paired motorist layer and index, and the new crash details. Four production browser checks passed. The full nightly suite was not rerun.
 
 The coordinator recorded live verification at 23:50:04 UTC on December 20. Both consumer worktrees were removed without force after preserving verification evidence and diagnostics. The private cleanup receipts identify the retained branches, commits and backup locations.
+
+## December 21, 2026 weekly refresh
+
+The full Provo Portal export through December 19 retained 26,698 crash IDs. Five motorist roadway geometry flags changed. Person, vehicle and crash rows matched after accounting for row order. The online run refreshed UDOT and City roads, checked FARS through 2024 and retained all 19 accepted Provo matches. No new police delivery was found. The same four records absent from the latest UDOT extract remain in the collection.
+
+Two pedestrian crashes arrived from UDOT. Only the December 16 crash fell inside the Provo boundary. It adds one point and raises the integrated provisional 2026 total from 96 to 97, including 48 bicycle, 38 pedestrian and 11 other crashes. The Portal-only Trends counts and integrated totals for prior years stayed unchanged. A corrected location outside Provo remains excluded. Three reviewed summaries were applied. One existing ambiguous state ID remains separate.
+
+The sealed Streets Watch preview contains 1,368 active transportation points and 24,979 motorist-only points with no overlap or removals. Check both layers against the same Portal receipt on adoption. The preview preserves membership across all 16 concern histories. Publication, consumer adoption and live checks have separate receipts.

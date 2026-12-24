@@ -510,3 +510,9 @@ The full Provo Portal export through December 19 retained 26,698 crash IDs. Five
 Two pedestrian crashes arrived from UDOT. Only the December 16 crash fell inside the Provo boundary. It adds one point and raises the integrated provisional 2026 total from 96 to 97, including 48 bicycle, 38 pedestrian and 11 other crashes. The Portal-only Trends counts and integrated totals for prior years stayed unchanged. A corrected location outside Provo remains excluded. Three reviewed summaries were applied. One existing ambiguous state ID remains separate.
 
 The sealed Streets Watch preview contains 1,368 active transportation points and 24,979 motorist-only points with no overlap or removals. Check both layers against the same Portal receipt on adoption. The preview preserves membership across all 16 concern histories. Publication, consumer adoption and live checks have separate receipts.
+
+## December 23, 2026 refresh
+
+The Portal filter ends December 22. FARS archive checks covered 2010–2024. No new police delivery was available. The reviewed collection contains 1,934 groups. One revised bicycle record gained person and maneuver information. The existing ambiguous state identifier remains separate. The integrated annual product stays at 2.0.5 with 97 provisional 2026 crashes. The Portal-only city series has 91 for the same year.
+
+The paired preview retains 1,368 active transportation points, with one location revision, and adds five motorist-only points for 24,984. The layers have no shared state IDs. The concern preview preserves membership across 16 concerns and 213 entries. Verify the paired consumer receipt, the concern backup and live headings after deployment. Use the December 21 pins and the retained before-values for recovery.

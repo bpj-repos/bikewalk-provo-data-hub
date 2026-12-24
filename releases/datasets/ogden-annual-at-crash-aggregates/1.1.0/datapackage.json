@@ -1,0 +1,61 @@
+{
+  "name": "ogden-annual-at-crash-aggregates",
+  "version": "1.1.0",
+  "title": "Ogden active transportation crashes by year",
+  "source": "https://highwaysafety.utah.gov/crash-data-and-statistics/",
+  "attribution": "Utah Crash Data Portal. Annual statistics prepared by BikeWalk Provo.",
+  "reuse": "Credit the Utah Crash Data Portal and BikeWalk Provo when reusing these annual statistics. These terms apply to the published aggregates only.",
+  "years": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "completeThrough": 2025,
+  "latestEvent": "2026-10-23",
+  "coverageNote": "Latest event in this selection. Full calendar year describes the reporting period. Cases can still be amended. Treat the partial year as provisional and exclude it from full-year trend comparisons.",
+  "dateGuidance": "https://sites.google.com/utah.gov/udot-safety-standards/training-tools-and-resources/crash-analysis-date-range-faq",
+  "sourceSelection": [
+    "Jan 01, 2010 to Dec 22, 2026 for 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026"
+  ],
+  "citation": "BikeWalk Provo. Ogden active transportation crashes by year, 1.1.0. https://bikewalk-provo-data-hub.vercel.app/datasets/ogden-annual-at-crash-aggregates/1.1.0/datapackage.json",
+  "resources": [
+    {
+      "name": "annual-from-2018",
+      "path": "annual-from-2018.csv",
+      "bytes": 242,
+      "hash": "sha256:29ca16be1a195c3316596e2450c014d0dd83cab4250bd0b9629cca455605b13c"
+    },
+    {
+      "name": "annual",
+      "path": "annual.csv",
+      "bytes": 418,
+      "hash": "sha256:72008fe040a4d13b92dffd5718a1890028d63fe4428731ce127746b573b08508"
+    },
+    {
+      "name": "dictionary",
+      "path": "dictionary.json",
+      "bytes": 753,
+      "hash": "sha256:75d9d979aac7e62f675f878ed7eef45d76edfee37d59bdfecd55155e2da666eb"
+    },
+    {
+      "name": "method",
+      "path": "method.txt",
+      "bytes": 369,
+      "hash": "sha256:94bfddd7707b5c9a055c7b33caebec0a5512680763d39e15f147b35bd3b470aa"
+    }
+  ]
+}

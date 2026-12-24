@@ -2,381 +2,381 @@
   {
     "city": "Salt Lake City",
     "portal": {
-      "count": 3965,
+      "count": 3992,
       "years": "2010–2026",
-      "latest": "2026-10-21"
+      "latest": "2026-11-12"
     },
     "udot": {
-      "count": 2027,
+      "count": 2060,
       "years": "2018–2026",
-      "latest": "2026-11-09"
+      "latest": "2026-12-17"
     },
     "dataset": {
       "id": "salt-lake-city-annual-at-crash-aggregates",
-      "version": "1.1.1",
-      "sha256": "e3c96a9095517b8938414e40e965c75fcc60ff3e119429ec73aa714ac96d92c4",
-      "zip": "releases/datasets/salt-lake-city-annual-at-crash-aggregates/1.1.1/salt-lake-city-annual-at-crash-aggregates-1.1.1.zip"
+      "version": "1.1.2",
+      "sha256": "f61dcbde2b90fc7a0923a706335125b2d272bd27bed663ec020df123c1b80aa1",
+      "zip": "releases/datasets/salt-lake-city-annual-at-crash-aggregates/1.1.2/salt-lake-city-annual-at-crash-aggregates-1.1.2.zip"
     }
   },
   {
     "city": "Midvale",
     "portal": {
-      "count": 476,
+      "count": 480,
       "years": "2010–2026",
-      "latest": "2026-09-24"
+      "latest": "2026-11-06"
     },
     "udot": {
-      "count": 259,
+      "count": 260,
       "years": "2018–2026",
-      "latest": "2026-11-05"
+      "latest": "2026-11-23"
     },
     "dataset": {
       "id": "midvale-annual-at-crash-aggregates",
-      "version": "1.0.0",
-      "sha256": "3d23af7d524c14786fa2d0f79b8bb4c9139d68d7b203da2785a6d6b1dfd6865e",
-      "zip": "releases/datasets/midvale-annual-at-crash-aggregates/1.0.0/midvale-annual-at-crash-aggregates-1.0.0.zip"
+      "version": "1.1.0",
+      "sha256": "296565336c9204e2ef7f4a1ec7950efe7773d85692eb9dd6dd129e4e09c48516",
+      "zip": "releases/datasets/midvale-annual-at-crash-aggregates/1.1.0/midvale-annual-at-crash-aggregates-1.1.0.zip"
     }
   },
   {
     "city": "West Valley City",
     "portal": {
-      "count": 1613,
+      "count": 1625,
       "years": "2010–2026",
-      "latest": "2026-10-20"
+      "latest": "2026-12-01"
     },
     "udot": {
-      "count": 838,
+      "count": 854,
       "years": "2018–2026",
-      "latest": "2026-11-08"
+      "latest": "2026-12-19"
     },
     "dataset": {
       "id": "west-valley-city-annual-at-crash-aggregates",
-      "version": "1.1.1",
-      "sha256": "d48a16cd0259cb70efda65bd932ae004fb622acc2c768ec6d7916bb4187ba4c9",
-      "zip": "releases/datasets/west-valley-city-annual-at-crash-aggregates/1.1.1/west-valley-city-annual-at-crash-aggregates-1.1.1.zip"
+      "version": "1.1.2",
+      "sha256": "2f697172d066e965d17f23d2197a067d747c1505e3b160f8883399c91a244ccf",
+      "zip": "releases/datasets/west-valley-city-annual-at-crash-aggregates/1.1.2/west-valley-city-annual-at-crash-aggregates-1.1.2.zip"
     }
   },
   {
     "city": "Logan",
     "portal": {
-      "count": 680,
+      "count": 689,
       "years": "2010–2026",
-      "latest": "2026-10-08"
+      "latest": "2026-11-11"
     },
     "udot": {
-      "count": 382,
+      "count": 393,
       "years": "2018–2026",
-      "latest": "2026-11-11"
+      "latest": "2026-12-11"
     },
     "dataset": {
       "id": "logan-annual-at-crash-aggregates",
-      "version": "1.1.0",
-      "sha256": "4d9c4d8adacb2fc932dbe2bc0c1be5b4c506b409d26d62200b97c293894f2836",
-      "zip": "releases/datasets/logan-annual-at-crash-aggregates/1.1.0/logan-annual-at-crash-aggregates-1.1.0.zip"
+      "version": "1.1.1",
+      "sha256": "217ff8033938601ce54f4045b275fda93a109f923bca9c69f7036300c7a663ad",
+      "zip": "releases/datasets/logan-annual-at-crash-aggregates/1.1.1/logan-annual-at-crash-aggregates-1.1.1.zip"
     }
   },
   {
     "city": "Provo",
     "portal": {
-      "count": 1339,
+      "count": 1345,
       "years": "2010–2026",
-      "latest": "2026-10-21"
+      "latest": "2026-11-12"
     },
     "udot": {
-      "count": 697,
+      "count": 702,
       "years": "2018–2026",
-      "latest": "2026-11-17"
+      "latest": "2026-12-16"
     },
     "dataset": {
       "id": "provo-annual-at-crash-aggregates",
-      "version": "1.1.3",
-      "sha256": "b1416c8e9b7e9c00a5b27a291a2a8e8bd3ba05b648ba8d8fba6519ff79a3b295",
-      "zip": "releases/datasets/provo-annual-at-crash-aggregates/1.1.3/provo-annual-at-crash-aggregates-1.1.3.zip"
+      "version": "1.1.4",
+      "sha256": "40f66c64f3e732c99d949fd0ef3aadb2af3864ee388210af019dadd73769f4f1",
+      "zip": "releases/datasets/provo-annual-at-crash-aggregates/1.1.4/provo-annual-at-crash-aggregates-1.1.4.zip"
     }
   },
   {
     "city": "Ogden",
     "portal": {
-      "count": 1336,
+      "count": 1340,
       "years": "2010–2026",
-      "latest": "2026-09-30"
+      "latest": "2026-10-23"
     },
     "udot": {
-      "count": 744,
+      "count": 754,
       "years": "2018–2026",
-      "latest": "2026-11-11"
+      "latest": "2026-12-19"
     },
     "dataset": {
       "id": "ogden-annual-at-crash-aggregates",
-      "version": "1.0.0",
-      "sha256": "f1b68d7882d8b94eb7adc4b2d855ba0c2ae3f4a33cd3645b56b0dac3ce1edda6",
-      "zip": "releases/datasets/ogden-annual-at-crash-aggregates/1.0.0/ogden-annual-at-crash-aggregates-1.0.0.zip"
+      "version": "1.1.0",
+      "sha256": "6b5887ac34447f515698547aa3aa1d1781f3d7f0595db70fa4fb74474e474fc8",
+      "zip": "releases/datasets/ogden-annual-at-crash-aggregates/1.1.0/ogden-annual-at-crash-aggregates-1.1.0.zip"
     }
   },
   {
     "city": "Kearns",
     "portal": {
-      "count": 324,
+      "count": 326,
       "years": "2010–2026",
-      "latest": "2026-10-17"
+      "latest": "2026-10-31"
     },
     "udot": {
-      "count": 160,
+      "count": 161,
       "years": "2018–2026",
-      "latest": "2026-10-31"
+      "latest": "2026-12-11"
     },
     "dataset": {
       "id": "kearns-annual-at-crash-aggregates",
-      "version": "1.1.0",
-      "sha256": "56fc638491811cb269fcdb8426f93a6c4b1104b89ebd9c4441e2dd84e8288307",
-      "zip": "releases/datasets/kearns-annual-at-crash-aggregates/1.1.0/kearns-annual-at-crash-aggregates-1.1.0.zip"
+      "version": "1.1.1",
+      "sha256": "4897ee7a0965351b2a53f764085a4782d55bf4fdcbfe48232f4cfccc4d528b15",
+      "zip": "releases/datasets/kearns-annual-at-crash-aggregates/1.1.1/kearns-annual-at-crash-aggregates-1.1.1.zip"
     }
   },
   {
     "city": "Clearfield",
     "portal": {
-      "count": 366,
+      "count": 370,
       "years": "2010–2026",
-      "latest": "2026-10-18"
+      "latest": "2026-11-04"
     },
     "udot": {
-      "count": 198,
+      "count": 200,
       "years": "2018–2026",
-      "latest": "2026-11-05"
+      "latest": "2026-11-25"
     },
     "dataset": {
       "id": "clearfield-annual-at-crash-aggregates",
-      "version": "1.1.0",
-      "sha256": "d8493ad1d9dd90e0af294f7f9bfc4892ed7942ee95772d433abd5899f1336f15",
-      "zip": "releases/datasets/clearfield-annual-at-crash-aggregates/1.1.0/clearfield-annual-at-crash-aggregates-1.1.0.zip"
+      "version": "1.1.1",
+      "sha256": "ad30cabaae0c6f1f79702ba97b47884fa2ce78bdf6bc493c350c006f2de63ba0",
+      "zip": "releases/datasets/clearfield-annual-at-crash-aggregates/1.1.1/clearfield-annual-at-crash-aggregates-1.1.1.zip"
     }
   },
   {
     "city": "Taylorsville",
     "portal": {
-      "count": 625,
+      "count": 627,
       "years": "2010–2026",
-      "latest": "2026-10-16"
+      "latest": "2026-11-11"
     },
     "udot": {
-      "count": 283,
+      "count": 286,
       "years": "2018–2026",
-      "latest": "2026-10-16"
+      "latest": "2026-12-20"
     },
     "dataset": {
       "id": "taylorsville-annual-at-crash-aggregates",
-      "version": "1.0.0",
-      "sha256": "607c869658ff9fba7d67b7c416e5a2e01602358aca736464341c815dc422adae",
-      "zip": "releases/datasets/taylorsville-annual-at-crash-aggregates/1.0.0/taylorsville-annual-at-crash-aggregates-1.0.0.zip"
+      "version": "1.1.0",
+      "sha256": "660959d2414fd5afbda54c07e18e48dee0c9340cec092c468ad4e3813d897a1f",
+      "zip": "releases/datasets/taylorsville-annual-at-crash-aggregates/1.1.0/taylorsville-annual-at-crash-aggregates-1.1.0.zip"
     }
   },
   {
     "city": "St. George",
     "portal": {
-      "count": 872,
+      "count": 884,
       "years": "2010–2026",
-      "latest": "2026-10-16"
+      "latest": "2026-11-07"
     },
     "udot": {
-      "count": 595,
+      "count": 604,
       "years": "2018–2026",
-      "latest": "2026-11-07"
+      "latest": "2026-12-21"
     },
     "dataset": {
       "id": "st-george-annual-at-crash-aggregates",
-      "version": "1.1.0",
-      "sha256": "4ee0e1ad4199eaa1fd76292fdba42ba3ff9e1d4200933d09c2d79697d887da69",
-      "zip": "releases/datasets/st-george-annual-at-crash-aggregates/1.1.0/st-george-annual-at-crash-aggregates-1.1.0.zip"
+      "version": "1.1.1",
+      "sha256": "862a80adae1022aefb07857a8199f7af40efe3c0474cee9e24da386156be1b25",
+      "zip": "releases/datasets/st-george-annual-at-crash-aggregates/1.1.1/st-george-annual-at-crash-aggregates-1.1.1.zip"
     }
   },
   {
     "city": "West Jordan",
     "portal": {
-      "count": 700,
+      "count": 711,
       "years": "2010–2026",
-      "latest": "2026-10-09"
+      "latest": "2026-11-12"
     },
     "udot": {
-      "count": 385,
+      "count": 396,
       "years": "2018–2026",
-      "latest": "2026-10-30"
+      "latest": "2026-12-10"
     },
     "dataset": {
       "id": "west-jordan-annual-at-crash-aggregates",
-      "version": "1.0.0",
-      "sha256": "a2bfa957c61da9ff84775431cd13b49a343d1b7d9443c05b5bda146c81459c25",
-      "zip": "releases/datasets/west-jordan-annual-at-crash-aggregates/1.0.0/west-jordan-annual-at-crash-aggregates-1.0.0.zip"
+      "version": "1.1.0",
+      "sha256": "4d5e00eee8976b7307d273a23280f0ba821a1c0752669f18b523cbef3ccde601",
+      "zip": "releases/datasets/west-jordan-annual-at-crash-aggregates/1.1.0/west-jordan-annual-at-crash-aggregates-1.1.0.zip"
     }
   },
   {
     "city": "Layton",
     "portal": {
-      "count": 651,
+      "count": 658,
       "years": "2010–2026",
-      "latest": "2026-10-20"
+      "latest": "2026-11-11"
     },
     "udot": {
-      "count": 382,
+      "count": 390,
       "years": "2018–2026",
-      "latest": "2026-11-04"
+      "latest": "2026-12-17"
     },
     "dataset": {
       "id": "layton-annual-at-crash-aggregates",
-      "version": "1.1.0",
-      "sha256": "0e851200dabbd7a5d948d612f829eebb4adda376a712913091c34af88d04fdc0",
-      "zip": "releases/datasets/layton-annual-at-crash-aggregates/1.1.0/layton-annual-at-crash-aggregates-1.1.0.zip"
+      "version": "1.1.1",
+      "sha256": "45543d1ade63415bd822c6bc8414c1a486a0c70cb5509ec19a8c49f6d9a8df26",
+      "zip": "releases/datasets/layton-annual-at-crash-aggregates/1.1.1/layton-annual-at-crash-aggregates-1.1.1.zip"
     }
   },
   {
     "city": "Sandy",
     "portal": {
-      "count": 769,
+      "count": 774,
       "years": "2010–2026",
-      "latest": "2026-10-21"
+      "latest": "2026-11-04"
     },
     "udot": {
-      "count": 407,
+      "count": 412,
       "years": "2018–2026",
-      "latest": "2026-11-03"
+      "latest": "2026-12-15"
     },
     "dataset": {
       "id": "sandy-annual-at-crash-aggregates",
-      "version": "1.1.0",
-      "sha256": "bfebaff430baaba093c626c846853728edfd1afb670433d97dabbc75f5b94c7b",
-      "zip": "releases/datasets/sandy-annual-at-crash-aggregates/1.1.0/sandy-annual-at-crash-aggregates-1.1.0.zip"
+      "version": "1.1.1",
+      "sha256": "1ea628baa1d0d52d98354113c8ad0a66852cba10c90e0ddca70b8be5f5900f25",
+      "zip": "releases/datasets/sandy-annual-at-crash-aggregates/1.1.1/sandy-annual-at-crash-aggregates-1.1.1.zip"
     }
   },
   {
     "city": "Bountiful",
     "portal": {
-      "count": 320,
+      "count": 323,
       "years": "2010–2026",
-      "latest": "2026-10-22"
+      "latest": "2026-11-21"
     },
     "udot": {
-      "count": 157,
+      "count": 164,
       "years": "2018–2026",
-      "latest": "2026-11-11"
+      "latest": "2026-12-21"
     },
     "dataset": {
       "id": "bountiful-annual-at-crash-aggregates",
-      "version": "1.1.0",
-      "sha256": "681f4e6f7315255c1c325f99ea19bd09b9acae10f18c13c5a53ffb6953e75a4d",
-      "zip": "releases/datasets/bountiful-annual-at-crash-aggregates/1.1.0/bountiful-annual-at-crash-aggregates-1.1.0.zip"
+      "version": "1.1.1",
+      "sha256": "14c96d83e0eeec8a984146aabc4bb862c416a18713a72b3dcdbefe7c075f3752",
+      "zip": "releases/datasets/bountiful-annual-at-crash-aggregates/1.1.1/bountiful-annual-at-crash-aggregates-1.1.1.zip"
     }
   },
   {
     "city": "Millcreek",
     "portal": {
-      "count": 684,
+      "count": 687,
       "years": "2010–2026",
-      "latest": "2026-10-21"
+      "latest": "2026-11-09"
     },
     "udot": {
-      "count": 352,
+      "count": 361,
       "years": "2018–2026",
-      "latest": "2026-11-09"
+      "latest": "2026-12-10"
     },
     "dataset": {
       "id": "millcreek-annual-at-crash-aggregates",
-      "version": "1.1.0",
-      "sha256": "ef3bb963f3893d895dc5389a54f02e30998e6170c335f0a5f0648b6ae182c238",
-      "zip": "releases/datasets/millcreek-annual-at-crash-aggregates/1.1.0/millcreek-annual-at-crash-aggregates-1.1.0.zip"
+      "version": "1.1.1",
+      "sha256": "bbf0b32175f50fa5a63aa3c72b362b7a862a8daa7a309036df746093eb8bd8b8",
+      "zip": "releases/datasets/millcreek-annual-at-crash-aggregates/1.1.1/millcreek-annual-at-crash-aggregates-1.1.1.zip"
     }
   },
   {
     "city": "Murray",
     "portal": {
-      "count": 634,
+      "count": 637,
       "years": "2010–2026",
-      "latest": "2026-09-23"
+      "latest": "2026-11-10"
     },
     "udot": {
-      "count": 286,
+      "count": 293,
       "years": "2018–2026",
-      "latest": "2026-11-07"
+      "latest": "2026-12-19"
     },
     "dataset": {
       "id": "murray-annual-at-crash-aggregates",
-      "version": "1.0.0",
-      "sha256": "121461a56ff36425790d4b19d5bfdd2cb5729aeb2f3b0a71827cc66280bc423c",
-      "zip": "releases/datasets/murray-annual-at-crash-aggregates/1.0.0/murray-annual-at-crash-aggregates-1.0.0.zip"
+      "version": "1.1.0",
+      "sha256": "7875ef00c4d3ce88b7f79d9bfd4d931d046094b2a97ea2487b40a568209266a4",
+      "zip": "releases/datasets/murray-annual-at-crash-aggregates/1.1.0/murray-annual-at-crash-aggregates-1.1.0.zip"
     }
   },
   {
     "city": "Orem",
     "portal": {
-      "count": 844,
+      "count": 850,
       "years": "2010–2026",
-      "latest": "2026-10-26"
+      "latest": "2026-11-11"
     },
     "udot": {
-      "count": 479,
+      "count": 488,
       "years": "2018–2026",
-      "latest": "2026-11-11"
+      "latest": "2026-12-15"
     },
     "dataset": {
       "id": "orem-annual-at-crash-aggregates",
-      "version": "1.1.0",
-      "sha256": "299c64f976d899e855645af3c0e4b77bef647d9c782572975373b54017a55a18",
-      "zip": "releases/datasets/orem-annual-at-crash-aggregates/1.1.0/orem-annual-at-crash-aggregates-1.1.0.zip"
+      "version": "1.1.1",
+      "sha256": "e947b6cbcefcd40d2cbdeb28f225f5cda07023af45b04e7feac3435ab8e96fd4",
+      "zip": "releases/datasets/orem-annual-at-crash-aggregates/1.1.1/orem-annual-at-crash-aggregates-1.1.1.zip"
     }
   },
   {
     "city": "Lehi",
     "portal": {
-      "count": 311,
+      "count": 318,
       "years": "2010–2026",
-      "latest": "2026-10-15"
+      "latest": "2026-11-13"
     },
     "udot": {
-      "count": 229,
+      "count": 232,
       "years": "2018–2026",
-      "latest": "2026-10-28"
+      "latest": "2026-11-13"
     },
     "dataset": {
       "id": "lehi-annual-at-crash-aggregates",
-      "version": "1.0.0",
-      "sha256": "83e551116eaf045edda4087ac6dcb34b679c566d6d07c881440482f56ccc4e02",
-      "zip": "releases/datasets/lehi-annual-at-crash-aggregates/1.0.0/lehi-annual-at-crash-aggregates-1.0.0.zip"
+      "version": "1.1.0",
+      "sha256": "a864c5db9ca422ebebe134cf4ffa13cd3c020add7c49106e8831b43300b065cc",
+      "zip": "releases/datasets/lehi-annual-at-crash-aggregates/1.1.0/lehi-annual-at-crash-aggregates-1.1.0.zip"
     }
   },
   {
     "city": "Springville",
     "portal": {
-      "count": 246,
+      "count": 248,
       "years": "2010–2026",
-      "latest": "2026-07-07"
+      "latest": "2026-10-17"
     },
     "udot": {
-      "count": 135,
+      "count": 137,
       "years": "2018–2026",
-      "latest": "2026-10-17"
+      "latest": "2026-11-19"
     },
     "dataset": {
       "id": "springville-annual-at-crash-aggregates",
-      "version": "1.1.0",
-      "sha256": "a0ac28030af174e78039e431463a1f7d7afb1bf09adc2668e14c1f3a2753dc13",
-      "zip": "releases/datasets/springville-annual-at-crash-aggregates/1.1.0/springville-annual-at-crash-aggregates-1.1.0.zip"
+      "version": "1.1.1",
+      "sha256": "593e5e719c7456bea79352d9877e8843f9abfade40f3f0a2831165b197bc638c",
+      "zip": "releases/datasets/springville-annual-at-crash-aggregates/1.1.1/springville-annual-at-crash-aggregates-1.1.1.zip"
     }
   },
   {
     "city": "Spanish Fork",
     "portal": {
-      "count": 231,
+      "count": 240,
       "years": "2010–2026",
-      "latest": "2026-09-22"
+      "latest": "2026-11-12"
     },
     "udot": {
-      "count": 141,
+      "count": 148,
       "years": "2018–2026",
-      "latest": "2026-11-10"
+      "latest": "2026-12-05"
     },
     "dataset": {
       "id": "spanish-fork-annual-at-crash-aggregates",
-      "version": "1.0.0",
-      "sha256": "1b920cea9126779b0f1c7b8f22925388a81de511f78d7db3321784978bb37705",
-      "zip": "releases/datasets/spanish-fork-annual-at-crash-aggregates/1.0.0/spanish-fork-annual-at-crash-aggregates-1.0.0.zip"
+      "version": "1.1.0",
+      "sha256": "3bd8b016877edf453fe0ec9cdae993a43bdb6a2f798cf76ec32421cc0e66a779",
+      "zip": "releases/datasets/spanish-fork-annual-at-crash-aggregates/1.1.0/spanish-fork-annual-at-crash-aggregates-1.1.0.zip"
     }
   },
   {
@@ -387,34 +387,34 @@
       "latest": "2026-10-07"
     },
     "udot": {
-      "count": 227,
+      "count": 232,
       "years": "2018–2026",
-      "latest": "2026-10-07"
+      "latest": "2026-12-15"
     },
     "dataset": {
       "id": "south-jordan-annual-at-crash-aggregates",
-      "version": "1.1.0",
-      "sha256": "920cc6973b13622a46f831eecb1a021cbc214dbee02a08078530355e7b148e97",
-      "zip": "releases/datasets/south-jordan-annual-at-crash-aggregates/1.1.0/south-jordan-annual-at-crash-aggregates-1.1.0.zip"
+      "version": "1.1.1",
+      "sha256": "389c5ace19046516d13415751c98fa5a0d46a195230b9b03b52059c3a06d37ce",
+      "zip": "releases/datasets/south-jordan-annual-at-crash-aggregates/1.1.1/south-jordan-annual-at-crash-aggregates-1.1.1.zip"
     }
   },
   {
     "city": "South Salt Lake",
     "portal": {
-      "count": 590,
+      "count": 596,
       "years": "2010–2026",
-      "latest": "2026-10-08"
+      "latest": "2026-11-11"
     },
     "udot": {
-      "count": 303,
+      "count": 309,
       "years": "2018–2026",
-      "latest": "2026-11-06"
+      "latest": "2026-12-15"
     },
     "dataset": {
       "id": "south-salt-lake-annual-at-crash-aggregates",
-      "version": "1.1.0",
-      "sha256": "6c3980139a4c5e466dc079dd45614af6c2bb1a8fc7e14693c4a21e1119e77215",
-      "zip": "releases/datasets/south-salt-lake-annual-at-crash-aggregates/1.1.0/south-salt-lake-annual-at-crash-aggregates-1.1.0.zip"
+      "version": "1.1.1",
+      "sha256": "5c5868f772655411b0ff5121ddfaa6173d3465f5abd2ec1026ec497dfa5b79f7",
+      "zip": "releases/datasets/south-salt-lake-annual-at-crash-aggregates/1.1.1/south-salt-lake-annual-at-crash-aggregates-1.1.1.zip"
     }
   }
 ]

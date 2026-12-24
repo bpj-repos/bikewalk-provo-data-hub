@@ -84,3 +84,7 @@ On November 11, 2026, Hub deployment `dpl_4MBtg4kuhEmPuPr1wZ8C5tNKMvz4` publishe
 The annual crash guide table links complete city versions selected in the ledger’s publicCityReleases list and not withdrawn. Provo links to its original public annual-at-crash-aggregates product. Other coverage rows show “Not yet available.” After publishing a city version, rerun its registration command to refresh the table.
 
 The managed crash updater now uses the same hosted service precedence. City coverage and managed intake share the hosted event-time correction: provider UTC-tagged civil components are interpreted in America/Denver, corroborated against overlapping Portal records. Archive epoch times retain their UTC meaning. City coverage remains a separate screening report, while managed intake performs cross-source reconciliation and required summary review.
+
+## December 23, 2026 refresh
+
+All 22 city packages were built twice from city-filtered Portal exports covering January 2010 through December 22, 2026. The two builds produced matching manifest hashes for each city. Only provisional 2026 counts changed. The catalog retains the existing selection of 14 non-Provo cities. Salt Lake City and West Valley City advance to 1.1.2 and the other 12 to 1.1.1. The seven additional city packages at 1.1.0 remain repository downloads. Provo's Portal-only 1.1.4 package remains separate from the integrated public annual 2.0.5 download.

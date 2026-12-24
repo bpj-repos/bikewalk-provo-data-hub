@@ -639,6 +639,136 @@
       "dataset": "annual-at-crash-aggregates",
       "version": "2.0.5",
       "sha256": "f8dcf1f6e70264482bb8d08e924de1586956d35f5bb9549522713afbd7502922"
+    },
+    {
+      "dataset": "provo-traffic-warrant-assessments",
+      "sha256": "33ecf0f6520cec7036f667d61e53ca8092ba061ea0b8a9cac845270da17c6a99",
+      "version": "1.1.2"
+    },
+    {
+      "dataset": "provo-crash-street-membership",
+      "version": "1.2.15",
+      "sha256": "33c730a27ba32bd7cbcfeb1be59d8e7e384e7f727cbf7eda2335e4e25b8f42be"
+    },
+    {
+      "dataset": "provo-crash-occurrence-time",
+      "version": "1.2.15",
+      "sha256": "bd5d4a320fca9aebe352be6d3444cfaed0376571edd138a58608461af1275978"
+    },
+    {
+      "dataset": "provo-crash-road-segments",
+      "version": "1.16.0",
+      "sha256": "8a74370b137157e9235fb73f422c83f8d50fc5f790bd550f8183e5795b8def21"
+    },
+    {
+      "dataset": "salt-lake-city-annual-at-crash-aggregates",
+      "version": "1.1.2",
+      "sha256": "f61dcbde2b90fc7a0923a706335125b2d272bd27bed663ec020df123c1b80aa1"
+    },
+    {
+      "dataset": "midvale-annual-at-crash-aggregates",
+      "version": "1.1.0",
+      "sha256": "296565336c9204e2ef7f4a1ec7950efe7773d85692eb9dd6dd129e4e09c48516"
+    },
+    {
+      "dataset": "west-valley-city-annual-at-crash-aggregates",
+      "version": "1.1.2",
+      "sha256": "2f697172d066e965d17f23d2197a067d747c1505e3b160f8883399c91a244ccf"
+    },
+    {
+      "dataset": "logan-annual-at-crash-aggregates",
+      "version": "1.1.1",
+      "sha256": "217ff8033938601ce54f4045b275fda93a109f923bca9c69f7036300c7a663ad"
+    },
+    {
+      "dataset": "provo-annual-at-crash-aggregates",
+      "version": "1.1.4",
+      "sha256": "40f66c64f3e732c99d949fd0ef3aadb2af3864ee388210af019dadd73769f4f1"
+    },
+    {
+      "dataset": "ogden-annual-at-crash-aggregates",
+      "version": "1.1.0",
+      "sha256": "6b5887ac34447f515698547aa3aa1d1781f3d7f0595db70fa4fb74474e474fc8"
+    },
+    {
+      "dataset": "kearns-annual-at-crash-aggregates",
+      "version": "1.1.1",
+      "sha256": "4897ee7a0965351b2a53f764085a4782d55bf4fdcbfe48232f4cfccc4d528b15"
+    },
+    {
+      "dataset": "clearfield-annual-at-crash-aggregates",
+      "version": "1.1.1",
+      "sha256": "ad30cabaae0c6f1f79702ba97b47884fa2ce78bdf6bc493c350c006f2de63ba0"
+    },
+    {
+      "dataset": "taylorsville-annual-at-crash-aggregates",
+      "version": "1.1.0",
+      "sha256": "660959d2414fd5afbda54c07e18e48dee0c9340cec092c468ad4e3813d897a1f"
+    },
+    {
+      "dataset": "st-george-annual-at-crash-aggregates",
+      "version": "1.1.1",
+      "sha256": "862a80adae1022aefb07857a8199f7af40efe3c0474cee9e24da386156be1b25"
+    },
+    {
+      "dataset": "west-jordan-annual-at-crash-aggregates",
+      "version": "1.1.0",
+      "sha256": "4d5e00eee8976b7307d273a23280f0ba821a1c0752669f18b523cbef3ccde601"
+    },
+    {
+      "dataset": "layton-annual-at-crash-aggregates",
+      "version": "1.1.1",
+      "sha256": "45543d1ade63415bd822c6bc8414c1a486a0c70cb5509ec19a8c49f6d9a8df26"
+    },
+    {
+      "dataset": "sandy-annual-at-crash-aggregates",
+      "version": "1.1.1",
+      "sha256": "1ea628baa1d0d52d98354113c8ad0a66852cba10c90e0ddca70b8be5f5900f25"
+    },
+    {
+      "dataset": "bountiful-annual-at-crash-aggregates",
+      "version": "1.1.1",
+      "sha256": "14c96d83e0eeec8a984146aabc4bb862c416a18713a72b3dcdbefe7c075f3752"
+    },
+    {
+      "dataset": "millcreek-annual-at-crash-aggregates",
+      "version": "1.1.1",
+      "sha256": "bbf0b32175f50fa5a63aa3c72b362b7a862a8daa7a309036df746093eb8bd8b8"
+    },
+    {
+      "dataset": "murray-annual-at-crash-aggregates",
+      "version": "1.1.0",
+      "sha256": "7875ef00c4d3ce88b7f79d9bfd4d931d046094b2a97ea2487b40a568209266a4"
+    },
+    {
+      "dataset": "orem-annual-at-crash-aggregates",
+      "version": "1.1.1",
+      "sha256": "e947b6cbcefcd40d2cbdeb28f225f5cda07023af45b04e7feac3435ab8e96fd4"
+    },
+    {
+      "dataset": "lehi-annual-at-crash-aggregates",
+      "version": "1.1.0",
+      "sha256": "a864c5db9ca422ebebe134cf4ffa13cd3c020add7c49106e8831b43300b065cc"
+    },
+    {
+      "dataset": "springville-annual-at-crash-aggregates",
+      "version": "1.1.1",
+      "sha256": "593e5e719c7456bea79352d9877e8843f9abfade40f3f0a2831165b197bc638c"
+    },
+    {
+      "dataset": "spanish-fork-annual-at-crash-aggregates",
+      "version": "1.1.0",
+      "sha256": "3bd8b016877edf453fe0ec9cdae993a43bdb6a2f798cf76ec32421cc0e66a779"
+    },
+    {
+      "dataset": "south-jordan-annual-at-crash-aggregates",
+      "version": "1.1.1",
+      "sha256": "389c5ace19046516d13415751c98fa5a0d46a195230b9b03b52059c3a06d37ce"
+    },
+    {
+      "dataset": "south-salt-lake-annual-at-crash-aggregates",
+      "version": "1.1.1",
+      "sha256": "5c5868f772655411b0ff5121ddfaa6173d3465f5abd2ec1026ec497dfa5b79f7"
     }
   ],
   "publicCityReleases": [
@@ -705,6 +835,62 @@
     {
       "dataset": "south-salt-lake-annual-at-crash-aggregates",
       "version": "1.1.0"
+    },
+    {
+      "dataset": "salt-lake-city-annual-at-crash-aggregates",
+      "version": "1.1.2"
+    },
+    {
+      "dataset": "west-valley-city-annual-at-crash-aggregates",
+      "version": "1.1.2"
+    },
+    {
+      "dataset": "logan-annual-at-crash-aggregates",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "kearns-annual-at-crash-aggregates",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "clearfield-annual-at-crash-aggregates",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "st-george-annual-at-crash-aggregates",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "layton-annual-at-crash-aggregates",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "sandy-annual-at-crash-aggregates",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "bountiful-annual-at-crash-aggregates",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "millcreek-annual-at-crash-aggregates",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "orem-annual-at-crash-aggregates",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "springville-annual-at-crash-aggregates",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "south-jordan-annual-at-crash-aggregates",
+      "version": "1.1.1"
+    },
+    {
+      "dataset": "south-salt-lake-annual-at-crash-aggregates",
+      "version": "1.1.1"
     }
   ],
   "retired": [

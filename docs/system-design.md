@@ -514,3 +514,9 @@ The December 20 releases are live. Projects serves annual AT 2.0.4. Streets Watc
 ### December 21 weekly crash refresh
 
 The [December 21 refresh](operations/crash-updates-and-recovery.md#december-21-2026-weekly-refresh) prepares annual AT 2.0.5, street membership and occurrence time 1.2.14 and road locations 1.15.0. One UDOT pedestrian crash adds a Provo map point and increases the integrated annual count while Portal-only Trends stays unchanged. Both map layers share the accepted workbook. The motorist source remains private. Consumer deployment requires independent verification.
+
+## December 23, 2026 crash refresh
+
+The managed update checked UDOT, the Provo road network and FARS online, then incorporated the December 22 Portal export and reviewed the changed summary. The coordinator reused those verified inputs offline. Annual AT 2.0.5 is unchanged. Street membership and occurrence time 1.2.15 and road locations 1.16.0 accompany the revised map snapshot. See the [refresh record](operations/crash-updates-and-recovery.md#december-23-2026-refresh).
+
+The same all-mode Provo workbook, UDOT capture and roads feed a separate warrant assessment 1.1.2. Its publisher assembles the shared catalog once after registration of the map and city packages, verifies staged and promoted resources and starts warrant adoption. Streets Watch applies the sealed map and concern changes separately. The city reassigned all segment IDs, with 4,484 exact one-to-one physical geometry matches. Streets Watch redirects older warrant segment links by that correspondence. The county CollisionCam workbook and aggregate ranking process remain separate in Streets Watch.

@@ -520,3 +520,9 @@ The paired preview retains 1,368 active transportation points, with one location
 December 24 verification confirmed all 1,349 files on staging and production for Hub release commit `0b7c3f8` and deployment `dpl_6Nugri5xMcVQKrSxAAjK59a41xNk`. [Projects PR 11](https://github.com/bpj-repos/bikewalk-provo/pull/11) merged. Deployment `dpl_HfjLHiXgCbmxKqdb3oeJSfKLsErz` passed the live smoke test and nine browser checks. All 14 linked city ZIPs matched the built files.
 
 [Streets Watch PR 500](https://github.com/bpj-repos/streets.watch/pull/500) merged. Deployment `dpl_2SFxFVMohUjuLexZMrzk6UrmT4Pg` passed 15 production browser cases. Verification covered both map layers, 41 warrant files, and all 213 public headings across 16 concerns after 15 concern updates. CollisionCam matched 115,926 unique Utah County reports across 11,832 ranking views in the independent local check. The full county series includes 6,248 reports without assigned locations.
+
+## December 27, 2026 refresh
+
+The managed run checked UDOT, roads and FARS and ingested the Provo Portal export through December 25. No new police delivery was found. One UDOT bicycle summary required review. The existing ambiguous identifier remains separate. Provo has 97 provisional 2026 active transportation crashes in the integrated annual series and 91 in the Portal-only series.
+
+The reviewed map retains all 1,368 active transportation points. Six additions and one revision bring the motorist-only layer to 24,990 points. The layers share no state IDs. Across 16 concerns the preview changes only the release ID on 211 of 213 entries. Preserve the December 23 pins and concern backup for recovery. Verify all three public map dependencies and the paired motorist receipt before adoption, then check production map details, concern headings and warrant resources.

@@ -29,27 +29,27 @@ Dataset `annual-at-crash-aggregates` is the Provo annual series. Other cities ha
 <!-- city-crash-data:start -->
 | City | Portal crashes | Portal years | Latest portal crash | UDOT crashes | UDOT years | Latest UDOT crash | Dataset |
 |---|---:|---|---|---:|---|---|---|
-| Salt Lake City | 3,992 | 2010–2026 | 2026-11-12 | 2,060 | 2018–2026 | 2026-12-17 | [Generated ZIP](../../releases/datasets/salt-lake-city-annual-at-crash-aggregates/1.1.2/salt-lake-city-annual-at-crash-aggregates-1.1.2.zip) |
-| West Valley City | 1,625 | 2010–2026 | 2026-12-01 | 854 | 2018–2026 | 2026-12-19 | [Generated ZIP](../../releases/datasets/west-valley-city-annual-at-crash-aggregates/1.1.2/west-valley-city-annual-at-crash-aggregates-1.1.2.zip) |
+| Salt Lake City | 3,993 | 2010–2026 | 2026-11-13 | 2,060 | 2018–2026 | 2026-12-17 | [Generated ZIP](../../releases/datasets/salt-lake-city-annual-at-crash-aggregates/1.1.3/salt-lake-city-annual-at-crash-aggregates-1.1.3.zip) |
+| West Valley City | 1,625 | 2010–2026 | 2026-12-01 | 855 | 2018–2026 | 2026-12-19 | [Generated ZIP](../../releases/datasets/west-valley-city-annual-at-crash-aggregates/1.1.3/west-valley-city-annual-at-crash-aggregates-1.1.3.zip) |
 | Provo | 1,345 | 2010–2026 | 2026-11-12 | 702 | 2018–2026 | 2026-12-16 | [Generated ZIP](https://bikewalk-provo-data-hub.vercel.app/downloads/annual-at-crash-aggregates/2.0.5/annual-at-crash-aggregates-2.0.5.zip) |
 | Ogden | 1,340 | 2010–2026 | 2026-10-23 | 754 | 2018–2026 | 2026-12-19 | Not yet available |
-| St. George | 884 | 2010–2026 | 2026-11-07 | 604 | 2018–2026 | 2026-12-21 | [Generated ZIP](../../releases/datasets/st-george-annual-at-crash-aggregates/1.1.1/st-george-annual-at-crash-aggregates-1.1.1.zip) |
-| Orem | 850 | 2010–2026 | 2026-11-11 | 488 | 2018–2026 | 2026-12-15 | [Generated ZIP](../../releases/datasets/orem-annual-at-crash-aggregates/1.1.1/orem-annual-at-crash-aggregates-1.1.1.zip) |
-| Sandy | 774 | 2010–2026 | 2026-11-04 | 412 | 2018–2026 | 2026-12-15 | [Generated ZIP](../../releases/datasets/sandy-annual-at-crash-aggregates/1.1.1/sandy-annual-at-crash-aggregates-1.1.1.zip) |
+| St. George | 884 | 2010–2026 | 2026-11-07 | 604 | 2018–2026 | 2026-12-21 | [Generated ZIP](../../releases/datasets/st-george-annual-at-crash-aggregates/1.1.2/st-george-annual-at-crash-aggregates-1.1.2.zip) |
+| Orem | 851 | 2010–2026 | 2026-11-13 | 488 | 2018–2026 | 2026-12-15 | [Generated ZIP](../../releases/datasets/orem-annual-at-crash-aggregates/1.1.2/orem-annual-at-crash-aggregates-1.1.2.zip) |
+| Sandy | 774 | 2010–2026 | 2026-11-04 | 413 | 2018–2026 | 2026-12-15 | [Generated ZIP](../../releases/datasets/sandy-annual-at-crash-aggregates/1.1.2/sandy-annual-at-crash-aggregates-1.1.2.zip) |
 | West Jordan | 711 | 2010–2026 | 2026-11-12 | 396 | 2018–2026 | 2026-12-10 | Not yet available |
-| Logan | 689 | 2010–2026 | 2026-11-11 | 393 | 2018–2026 | 2026-12-11 | [Generated ZIP](../../releases/datasets/logan-annual-at-crash-aggregates/1.1.1/logan-annual-at-crash-aggregates-1.1.1.zip) |
-| Millcreek | 687 | 2010–2026 | 2026-11-09 | 361 | 2018–2026 | 2026-12-10 | [Generated ZIP](../../releases/datasets/millcreek-annual-at-crash-aggregates/1.1.1/millcreek-annual-at-crash-aggregates-1.1.1.zip) |
-| Layton | 658 | 2010–2026 | 2026-11-11 | 390 | 2018–2026 | 2026-12-17 | [Generated ZIP](../../releases/datasets/layton-annual-at-crash-aggregates/1.1.1/layton-annual-at-crash-aggregates-1.1.1.zip) |
+| Logan | 689 | 2010–2026 | 2026-11-11 | 393 | 2018–2026 | 2026-12-11 | [Generated ZIP](../../releases/datasets/logan-annual-at-crash-aggregates/1.1.2/logan-annual-at-crash-aggregates-1.1.2.zip) |
+| Millcreek | 687 | 2010–2026 | 2026-11-09 | 360 | 2018–2026 | 2026-12-10 | [Generated ZIP](../../releases/datasets/millcreek-annual-at-crash-aggregates/1.1.2/millcreek-annual-at-crash-aggregates-1.1.2.zip) |
+| Layton | 658 | 2010–2026 | 2026-11-11 | 390 | 2018–2026 | 2026-12-17 | [Generated ZIP](../../releases/datasets/layton-annual-at-crash-aggregates/1.1.2/layton-annual-at-crash-aggregates-1.1.2.zip) |
 | Murray | 637 | 2010–2026 | 2026-11-10 | 293 | 2018–2026 | 2026-12-19 | Not yet available |
 | Taylorsville | 627 | 2010–2026 | 2026-11-11 | 286 | 2018–2026 | 2026-12-20 | Not yet available |
-| South Salt Lake | 596 | 2010–2026 | 2026-11-11 | 309 | 2018–2026 | 2026-12-15 | [Generated ZIP](../../releases/datasets/south-salt-lake-annual-at-crash-aggregates/1.1.1/south-salt-lake-annual-at-crash-aggregates-1.1.1.zip) |
+| South Salt Lake | 597 | 2010–2026 | 2026-11-13 | 310 | 2018–2026 | 2026-12-17 | [Generated ZIP](../../releases/datasets/south-salt-lake-annual-at-crash-aggregates/1.1.2/south-salt-lake-annual-at-crash-aggregates-1.1.2.zip) |
 | Midvale | 480 | 2010–2026 | 2026-11-06 | 260 | 2018–2026 | 2026-11-23 | Not yet available |
-| South Jordan | 382 | 2010–2026 | 2026-10-07 | 232 | 2018–2026 | 2026-12-15 | [Generated ZIP](../../releases/datasets/south-jordan-annual-at-crash-aggregates/1.1.1/south-jordan-annual-at-crash-aggregates-1.1.1.zip) |
-| Clearfield | 370 | 2010–2026 | 2026-11-04 | 200 | 2018–2026 | 2026-11-25 | [Generated ZIP](../../releases/datasets/clearfield-annual-at-crash-aggregates/1.1.1/clearfield-annual-at-crash-aggregates-1.1.1.zip) |
-| Kearns | 326 | 2010–2026 | 2026-10-31 | 161 | 2018–2026 | 2026-12-11 | [Generated ZIP](../../releases/datasets/kearns-annual-at-crash-aggregates/1.1.1/kearns-annual-at-crash-aggregates-1.1.1.zip) |
-| Bountiful | 323 | 2010–2026 | 2026-11-21 | 164 | 2018–2026 | 2026-12-21 | [Generated ZIP](../../releases/datasets/bountiful-annual-at-crash-aggregates/1.1.1/bountiful-annual-at-crash-aggregates-1.1.1.zip) |
+| South Jordan | 382 | 2010–2026 | 2026-10-07 | 232 | 2018–2026 | 2026-12-15 | [Generated ZIP](../../releases/datasets/south-jordan-annual-at-crash-aggregates/1.1.2/south-jordan-annual-at-crash-aggregates-1.1.2.zip) |
+| Clearfield | 370 | 2010–2026 | 2026-11-04 | 200 | 2018–2026 | 2026-11-25 | [Generated ZIP](../../releases/datasets/clearfield-annual-at-crash-aggregates/1.1.2/clearfield-annual-at-crash-aggregates-1.1.2.zip) |
+| Kearns | 326 | 2010–2026 | 2026-10-31 | 161 | 2018–2026 | 2026-12-11 | [Generated ZIP](../../releases/datasets/kearns-annual-at-crash-aggregates/1.1.2/kearns-annual-at-crash-aggregates-1.1.2.zip) |
+| Bountiful | 323 | 2010–2026 | 2026-11-21 | 164 | 2018–2026 | 2026-12-21 | [Generated ZIP](../../releases/datasets/bountiful-annual-at-crash-aggregates/1.1.2/bountiful-annual-at-crash-aggregates-1.1.2.zip) |
 | Lehi | 318 | 2010–2026 | 2026-11-13 | 232 | 2018–2026 | 2026-11-13 | Not yet available |
-| Springville | 248 | 2010–2026 | 2026-10-17 | 137 | 2018–2026 | 2026-11-19 | [Generated ZIP](../../releases/datasets/springville-annual-at-crash-aggregates/1.1.1/springville-annual-at-crash-aggregates-1.1.1.zip) |
+| Springville | 248 | 2010–2026 | 2026-10-17 | 137 | 2018–2026 | 2026-11-19 | [Generated ZIP](../../releases/datasets/springville-annual-at-crash-aggregates/1.1.2/springville-annual-at-crash-aggregates-1.1.2.zip) |
 | Spanish Fork | 240 | 2010–2026 | 2026-11-12 | 148 | 2018–2026 | 2026-12-05 | Not yet available |
 <!-- city-crash-data:end -->
 

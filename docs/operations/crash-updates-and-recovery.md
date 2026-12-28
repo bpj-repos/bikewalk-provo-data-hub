@@ -530,3 +530,13 @@ The reviewed map retains all 1,368 active transportation points. Six additions a
 Verification on December 27 confirmed all 1,501 staged and live Hub files for commit `73b4a55` and deployment `dpl_8auVqLNV9bia2RrodLVMJRuPNwQo`. [Projects PR 12](https://github.com/bpj-repos/bikewalk-provo/pull/12) merged. Deployment `dpl_6Pg2rMZPbNjHqzKSuYw1Cw5AyexM` passed the smoke test and nine production browser cases. All 14 linked city ZIPs matched the approved builds.
 
 [Streets Watch PR 501](https://github.com/bpj-repos/streets.watch/pull/501) merged. Deployment `dpl_6oNbk8hER2jMasMot24UM8T5Jbn9` passed 15 production browser cases. Checks confirmed both map layers, 41 warrant files and all 213 public headings after updating 15 concerns. The independent CollisionCam check verified 11,832 views against 116,109 Utah County reports, including 6,278 without assigned locations.
+
+## December 28, 2026 weekly refresh
+
+The online coordinator acquired 26,710 Portal crashes through December 26, fresh UDOT and City data and checked the available FARS archives through 2024. No new police delivery was found. All 1,934 managed records, 87 reviewed links and 19 accepted Provo FARS matches were unchanged. The four missing UDOT observations remain retained. Summary review is ready with one existing ambiguous identity. Annual AT stays at 2.0.5 with 97 provisional 2026 crashes.
+
+Three motorist roadway geometry flags changed. These flags have varied across recent Portal exports, so preserve each receipt and do not infer a physical change or cause. No person, vehicle or crash rows changed after accounting for order.
+
+The first road candidate incorrectly listed 2,330 changed intersections despite byte-identical GeoJSON. It was retained privately and never published. After a regression test reproduced the coordinate representation problem, the comparison was corrected. The verified coordinator replay used the same accepted workbook and collection, retained City capture and the last published road baseline. It verified zero changed intersections, segments or assignments. Use only the verified replay for paired consumer adoption.
+
+The replay seals 1,368 active transportation and 24,990 motorist-only points without overlap, additions or removals. Portal-only Trends counts are unchanged. Street membership and occurrence time 1.2.17 bind unchanged resources to the new paired snapshot. Road locations 1.18.0 updates the source and review metadata and method with unchanged assignment and geometry files. The 16 concern histories retain all 213 listings. Consumer adoption and production verification are separate steps.

@@ -526,3 +526,7 @@ The same all-mode Provo workbook, UDOT capture and roads feed a separate warrant
 The [December 27 refresh](operations/crash-updates-and-recovery.md#december-27-2026-refresh) retains annual AT 2.0.5 and prepares street membership and occurrence time 1.2.16 and road locations 1.17.0. The paired Streets Watch preview uses the December 25 Portal cutoff. The same workbook, road capture and UDOT inputs feed warrant release 1.1.3. All 4,484 city segment IDs changed again. Matching unique physical geometry IDs across retained releases gives 8,968 legacy links to redirect. The separate county workbook feeds CollisionCam. Publication and consumer adoption require live verification.
 
 The December 27 releases are live. Verification covered the complete Hub catalog, the 14 Projects city downloads and the Streets Watch map layers, warrant files and 16 concern histories. Only release references changed in concern histories.
+
+## December 28 intersection comparison
+
+The road release review now compares the canonical JSON of matched intersection features. This prevents a difference between in-memory and stored coordinate types from flagging identical points. Geometry, matching rules, public fields and the private source boundary stay the same. See the [road package contract](datasets/crash-road-segments.md).

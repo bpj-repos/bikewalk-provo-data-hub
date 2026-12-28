@@ -899,6 +899,21 @@
       "dataset": "south-salt-lake-annual-at-crash-aggregates",
       "version": "1.1.2",
       "sha256": "40e1249050473c557907a80487c480087cef1e3034077e2b02a6584597ca9605"
+    },
+    {
+      "dataset": "provo-crash-street-membership",
+      "version": "1.2.17",
+      "sha256": "2b73fe864e05b1a274725dfa4e915bfcd54340cb872253dd482fe3882875eb20"
+    },
+    {
+      "dataset": "provo-crash-occurrence-time",
+      "version": "1.2.17",
+      "sha256": "acebcb86813f6b8f4bd044082e89fc85b5fb68e9b768e69553a50dd9d4535f7d"
+    },
+    {
+      "dataset": "provo-crash-road-segments",
+      "version": "1.18.0",
+      "sha256": "0dc2bf14e56fd2187fb11b6a4601f851da41c95e7f40ea33def34d44aed083a1"
     }
   ],
   "publicCityReleases": [

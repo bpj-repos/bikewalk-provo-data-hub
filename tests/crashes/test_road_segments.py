@@ -109,6 +109,18 @@ class RoadSegmentsTest(unittest.TestCase):
         g=crash();o=deepcopy(g['observations'][0]);o.update(id='utah-crash-portal:1',sourceKey='utah-crash-portal',coordinates=xy(50,100),metadata={'crash':{'roadName':'Center St'}});g['observations'].append(o)
         self.assertNotEqual(run(roads,[g])['assignments.json'][0]['status'],'matched')
 
+    def test_intersection_review_compares_published_geometry(self):
+        feature = {'id': 'crossing', 'geometry': mapping(Point(-111.66, 40.25)), 'properties': {'grade': None}}
+        current = {'assignments.json': [], 'segments.geojson': {'features': []},
+                   'intersections.geojson': {'features': [feature]}}
+        previous = json.loads(encoded(current))
+        self.assertEqual(changes(previous, current)['changedIntersectionIds'], [])
+        feature['geometry'] = mapping(Point(-111.67, 40.25))
+        self.assertEqual(changes(previous, current)['changedIntersectionIds'], ['crossing'])
+        feature['geometry'] = previous['intersections.geojson']['features'][0]['geometry']
+        feature['properties']['grade'] = 'separated'
+        self.assertEqual(changes(previous, current)['changedIntersectionIds'], ['crossing'])
+
     def test_source_splits_and_renumbering_report_reassignment(self):
         old=run([road(1,[(0,0),(100,0)])]);new=run([road(2,[(0,0),(50,0)]),road(3,[(50,0),(100,0)])])
         report=changes(old,new)

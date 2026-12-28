@@ -442,10 +442,11 @@ def changes(previous, current):
     b={s['id']:s for s in current['segments.geojson']['features']}
     old_intersections={f['id']:f for f in previous.get('intersections.geojson',{}).get('features',[])}
     new_intersections={f['id']:f for f in current.get('intersections.geojson',{}).get('features',[])}
+    # Shapely produces coordinate tuples. Published GeoJSON reads back as lists.
     # Explicit reassignment replaces guesses of stable IDs across provider edits.
     return {'addedIntersectionIds':sorted(new_intersections.keys()-old_intersections.keys()),
             'removedIntersectionIds':sorted(old_intersections.keys()-new_intersections.keys()),
-            'changedIntersectionIds':sorted(k for k in old_intersections.keys()&new_intersections.keys() if old_intersections[k]!=new_intersections[k]),
+            'changedIntersectionIds':sorted(k for k in old_intersections.keys()&new_intersections.keys() if encoded(old_intersections[k]) != encoded(new_intersections[k])),
             'addedCrashes':sorted(new.keys()-old.keys()),'removedCrashes':sorted(old.keys()-new.keys()),
             'changedAssignments':[{'crashId':k,'before':{f:old[k].get(f) for f in ('status','assignmentType','segmentId','intersectionId','physicalGeometryId')},
                                    'after':{f:new[k].get(f) for f in ('status','assignmentType','segmentId','intersectionId','physicalGeometryId')}}

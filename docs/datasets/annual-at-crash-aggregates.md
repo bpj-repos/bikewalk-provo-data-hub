@@ -31,7 +31,7 @@ Dataset `annual-at-crash-aggregates` is the Provo annual series. Other cities ha
 |---|---:|---|---|---:|---|---|---|
 | Salt Lake City | 3,993 | 2010–2026 | 2026-11-13 | 2,060 | 2018–2026 | 2026-12-17 | [Generated ZIP](../../releases/datasets/salt-lake-city-annual-at-crash-aggregates/1.1.3/salt-lake-city-annual-at-crash-aggregates-1.1.3.zip) |
 | West Valley City | 1,625 | 2010–2026 | 2026-12-01 | 855 | 2018–2026 | 2026-12-19 | [Generated ZIP](../../releases/datasets/west-valley-city-annual-at-crash-aggregates/1.1.3/west-valley-city-annual-at-crash-aggregates-1.1.3.zip) |
-| Provo | 1,345 | 2010–2026 | 2026-11-12 | 702 | 2018–2026 | 2026-12-16 | [Generated ZIP](https://bikewalk-provo-data-hub.vercel.app/downloads/annual-at-crash-aggregates/2.0.5/annual-at-crash-aggregates-2.0.5.zip) |
+| Provo | 1,345 | 2010–2026 | 2026-11-12 | 702 | 2018–2026 | 2026-12-16 | [Generated ZIP](https://bikewalk-provo-data-hub.vercel.app/downloads/annual-at-crash-aggregates/2.0.6/annual-at-crash-aggregates-2.0.6.zip) |
 | Ogden | 1,340 | 2010–2026 | 2026-10-23 | 754 | 2018–2026 | 2026-12-19 | Not yet available |
 | St. George | 884 | 2010–2026 | 2026-11-07 | 604 | 2018–2026 | 2026-12-21 | [Generated ZIP](../../releases/datasets/st-george-annual-at-crash-aggregates/1.1.2/st-george-annual-at-crash-aggregates-1.1.2.zip) |
 | Orem | 851 | 2010–2026 | 2026-11-13 | 488 | 2018–2026 | 2026-12-15 | [Generated ZIP](../../releases/datasets/orem-annual-at-crash-aggregates/1.1.2/orem-annual-at-crash-aggregates-1.1.2.zip) |

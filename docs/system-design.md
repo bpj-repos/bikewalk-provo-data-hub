@@ -530,3 +530,7 @@ The December 27 releases are live. Verification covered the complete Hub catalog
 ## December 28 intersection comparison
 
 The road release review now compares the canonical JSON of matched intersection features. This prevents a difference between in-memory and stored coordinate types from flagging identical points. Geometry, matching rules, public fields and the private source boundary stay the same. See the [road package contract](datasets/crash-road-segments.md).
+
+## January 1, 2027 crash refresh
+
+The [January refresh](operations/crash-updates-and-recovery.md#january-1-2027-crash-refresh) prepares annual AT 2.0.6, street membership and occurrence time 1.2.18, and road locations 1.19.0. The paired map includes 1,370 active transportation crashes and 25,008 optional motorist-only crashes. The map can include UDOT observations before the Portal supplies the individual records used in Trends. Consumer deployment remains separate.
